@@ -1273,6 +1273,7 @@
     if (v.trim() === ADMIN_PASSWORD) {
       state.admin.ok = true;
       adminModal();
+      pullRemoteQuiet();   // 관리자 화면을 열자마자 원격 기록도 함께 당겨옵니다 (실패하면 조용히 로컬 기록 유지)
     } else {
       toast("비밀번호가 올바르지 않습니다.");
       var pw = $("#pw"); if (pw) { pw.value = ""; pw.focus(); }
@@ -1286,6 +1287,21 @@
   function refreshAdmin() {
     var b = $("#adminBody");
     if (b) b.innerHTML = adminBody();
+  }
+
+  /* 학생 기록 탭을 열거나 새로고침할 때 Supabase 원격 기록도 함께 당겨옵니다.
+     키가 없거나 통신·권한 오류가 나면 아무 안내 없이 이 기기의 기록만 그대로 보여 줍니다. */
+  var remotePullBusy = false;
+  function pullRemoteQuiet() {
+    var cfg = getSupa();
+    if (!cfg.url || !cfg.key || remotePullBusy) return;
+    remotePullBusy = true;
+    supaPull().then(function () {
+      remotePullBusy = false;
+      refreshAdmin();
+    }).catch(function () {
+      remotePullBusy = false;
+    });
   }
 
   function csvDownload() {
@@ -1515,6 +1531,7 @@
       case "refresh":
         refreshAdmin();
         toast("새로고침했습니다.");
+        pullRemoteQuiet();   // 원격 기록까지 함께 당겨와 화면을 다시 그립니다
         break;
       case "csv":
         csvDownload();

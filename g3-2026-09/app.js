@@ -1,4 +1,4 @@
-/* ===== EPIC QUIZ app · 2026년 9월 고3 모의고사 영어 29~42번 ===== */
+/* ===== EPIC QUIZ app · 2026년 9월 고3 모의고사 영어 29~36번 ===== */
 (function () {
   "use strict";
 
@@ -597,7 +597,7 @@
       '<section class="hero">' +
         '<span class="kicker">' + esc(m.kicker || ((m.year || "") + " " + (m.month || "") + " " + (m.grade || "") + " 학평")) + "</span>" +
         "<h1>" + esc(m.subject || "영어 변형문제") + "</h1>" +
-        "<p>" + esc((m.range || "29~42번") + " 지문으로 만든 어법·독해 변형문제") + "</p>" +
+        "<p>" + esc((m.range || "29~36번") + " 지문으로 만든 어법·독해 변형문제") + "</p>" +
       "</section>" +
       blockedHTML +
       draftHTML +
@@ -926,7 +926,7 @@
   /* ---------- print ---------- */
   function printModal() {
     var host = $("#modalRoot");
-    var opts = ['<option value="all">전체 (29~42번)</option>'].concat(DATA.categories.map(function (c) {
+    var opts = ['<option value="all">전체 (29~36번)</option>'].concat(DATA.categories.map(function (c) {
       return '<option value="' + c.id + '"' + (state.cat === c.id ? " selected" : "") + ">" + esc(c.name) + "</option>";
     })).join("");
     host.innerHTML = '<div class="modal" data-act="close-modal"><div class="box" data-stop="1" style="max-width:520px">' +
@@ -959,7 +959,7 @@
 
     if (mode === "report") {
       root.innerHTML = '<div class="p-doc">' + head + reportBody() +
-        '<div class="p-foot">EPIC QUIZ · 2026년 9월 고3 모의고사 영어 (29~42번) 변형문제</div></div>';
+        '<div class="p-foot">EPIC QUIZ · 2026년 9월 고3 모의고사 영어 (29~36번) 변형문제</div></div>';
       return;
     }
 
@@ -1277,6 +1277,7 @@
     if (v.trim() === ADMIN_PASSWORD) {
       state.admin.ok = true;
       adminModal();
+      pullRemoteQuiet();   // 관리자 화면을 열자마자 원격 기록도 함께 당겨옵니다 (실패하면 조용히 로컬 기록 유지)
     } else {
       toast("비밀번호가 올바르지 않습니다.");
       var pw = $("#pw"); if (pw) { pw.value = ""; pw.focus(); }
@@ -1290,6 +1291,21 @@
   function refreshAdmin() {
     var b = $("#adminBody");
     if (b) b.innerHTML = adminBody();
+  }
+
+  /* 학생 기록 탭을 열거나 새로고침할 때 Supabase 원격 기록도 함께 당겨옵니다.
+     키가 없거나 통신·권한 오류가 나면 아무 안내 없이 이 기기의 기록만 그대로 보여 줍니다. */
+  var remotePullBusy = false;
+  function pullRemoteQuiet() {
+    var cfg = getSupa();
+    if (!cfg.url || !cfg.key || remotePullBusy) return;
+    remotePullBusy = true;
+    supaPull().then(function () {
+      remotePullBusy = false;
+      refreshAdmin();
+    }).catch(function () {
+      remotePullBusy = false;
+    });
   }
 
   function csvDownload() {
@@ -1519,6 +1535,7 @@
       case "refresh":
         refreshAdmin();
         toast("새로고침했습니다.");
+        pullRemoteQuiet();   // 원격 기록까지 함께 당겨와 화면을 다시 그립니다
         break;
       case "csv":
         csvDownload();
