@@ -20,6 +20,8 @@
   var EXAM_TAG = "2026_g3_09";
   var EXAM_LABEL = "2026 9모 고3 · ";
   var CIRCLE = ["①", "②", "③", "④", "⑤"];
+  /* 문장배열 조각 번호 (인쇄용) */
+  var CIRCLED = ["①", "②", "③", "④", "⑤", "⑥", "⑦", "⑧", "⑨", "⑩", "⑪", "⑫", "⑬", "⑭", "⑮"];
   /* ---------- 학생 명단(allowed_students): 세 사이트가 함께 쓰는 허용/차단 명단 ---------- */
   var STUDENTS_TABLE = "allowed_students";
   var BLOCK_MSG = "허용되지 않았거나 차단된 학생입니다. 원장님께 이름과 코드를 확인해 주세요.";
@@ -209,6 +211,18 @@
         b.opts = opts;
         b.answer = idx.indexOf(b.answer);
       });
+    } else if (item.cat === "scramble") {
+      /* 문장마다 조각의 화면 표시 순서를 정합니다(정답 순서와 같아지지 않게). */
+      item.sentences.forEach(function (s) {
+        var r = rng(hash32(item.id + "#" + s.n + "|" + (item.id.length) + "|scramble"));
+        var idx = s.chunks.map(function (_, i) { return i; });
+        var tries = 0;
+        do {
+          shuffle(idx, r);
+          tries++;
+        } while (idx.length > 1 && idx.every(function (v, i) { return v === i; }) && tries < 12);
+        s.order = idx;
+      });
     } else if (!item.fixed) {
       var idx2 = item.options.map(function (_, i) { return i; });
       shuffle(idx2, rand);
@@ -230,13 +244,24 @@
     if (item.cat === "grammar") {
       return item.blanks.map(function (b) { return { key: item.id + "#" + b.n, label: "(" + b.n + ")", b: b }; });
     }
+    if (item.cat === "scramble") {
+      return item.sentences.map(function (s) { return { key: item.id + "#" + s.n, label: "(" + s.n + ")", s: s }; });
+    }
     return [{ key: item.id + "#q", label: "" }];
+  }
+  function sentenceOf(item, key) {
+    var n = String(key).split("#")[1];
+    return item.sentences.filter(function (x) { return String(x.n) === n; })[0];
   }
   function correctIndex(item, key) {
     if (item.cat === "grammar") {
       var n = key.split("#")[1];
       var b = item.blanks.filter(function (x) { return String(x.n) === n; })[0];
       return b ? b.answer : -1;
+    }
+    if (item.cat === "scramble") {
+      var s = sentenceOf(item, key);
+      return s ? s.chunks.map(function (_, i) { return i; }) : [];
     }
     return item.answer;
   }
@@ -262,7 +287,23 @@
       var n = key.split("#")[1];
       return item.no + "번 (" + n + ")";
     }
+    if (item.cat === "scramble") {
+      var n2 = key.split("#")[1];
+      return item.no + "번 문장 (" + n2 + ")";
+    }
     return item.no + "번";
+  }
+  /* 문장배열: 고른 조각들을 순서대로 이어 붙인 문장 */
+  function scrubSentence(s, arr) {
+    if (!s) return "";
+    if (!arr || !arr.length) return "";
+    var txt = arr.map(function (j) { return s.chunks[j]; }).join(" ");
+    return txt + (arr.length === s.chunks.length ? "." : " …");
+  }
+  function isSolved(item, u) {
+    if (item.cat !== "scramble") return state.answers[u.key] != null;
+    var arr = state.answers[u.key];
+    return Array.isArray(arr) && arr.length === u.s.chunks.length;
   }
 
   /* ---------- storage ---------- */
@@ -502,7 +543,7 @@
         var added = 0;
         (rows || []).forEach(function (row) {
           var ans = row.answers || {};
-          if (ans._exam !== EXAM_TAG) return;   // 다른 시험(2026 10모, 수능판 등) 기록은 이 사이트 관리자에 섮지 않음
+          if (ans._exam !== EXAM_TAG) return;   // 다른 시험(2026 10모, 수능판 등) 기록은 이 사이트 관리자에 섞이지 않음
           if (sids[String(row.id)]) return;
           if (ans._rid && rids[ans._rid]) return;
           var units = (row.wrong_items || []).map(function (w) {
@@ -654,6 +695,8 @@
     var body = "";
     if (item.cat === "grammar") {
       body = head + q + pass;
+    } else if (item.cat === "scramble") {
+      body = head + q + scrambleHTML(item, mode);
     } else {
       var key = unitsOf(item)[0].key;
       var chosen = state.answers[key];
@@ -679,6 +722,8 @@
         } else {
           hint = "빈칸 " + tot + "개 중 " + done + "개 선택";
         }
+      } else if (item.cat === "scramble") {
+        hint = "문장 " + tot + "개 중 " + done + "개 완성" + (state.retry ? " · 이미 맞힌 문장은 잠김" : "");
       } else {
         hint = state.answers[unitsOf(item)[0].key] != null ? "선택 완료" : "보기를 선택하세요";
       }
@@ -726,14 +771,45 @@
     return '<span class="' + cls + '"><span class="bno">(' + n + ")</span>" + pills + "</span>";
   }
 
+  function scrambleHTML(item, mode) {
+    return '<div class="scramble">' + item.sentences.map(function (s) {
+      var key = item.id + "#" + s.n;
+      var arr = Array.isArray(state.answers[key]) ? state.answers[key] : [];
+      var locked = !!state.locked[key];
+      var full = arr.length === s.chunks.length;
+      var cls = "scr-sent" + (locked ? " locked" : "") + (full ? " full" : "");
+      var placed = arr.map(function (j, pos) {
+        return '<button class="scr-chip placed" data-act="scr-unpick" data-unit="' + key + '" data-pos="' + pos + '"' +
+          (locked ? " disabled" : "") + '>' + esc(s.chunks[j]) + "</button>";
+      }).join("");
+      var used = {};
+      arr.forEach(function (j) { used[j] = true; });
+      var bank = (s.order || s.chunks.map(function (_, i) { return i; })).filter(function (j) { return !used[j]; }).map(function (j) {
+        return '<button class="scr-chip" data-act="scr-pick" data-unit="' + key + '" data-j="' + j + '"' +
+          (locked ? " disabled" : "") + '>' + esc(s.chunks[j]) + "</button>";
+      }).join("");
+      var answerLine = placed
+        ? '<div class="scr-line has">' + placed + (full ? '<span class="scr-dot">.</span>' : "") + "</div>"
+        : '<div class="scr-line"><span class="scr-ph">조각을 순서대로 누르세요</span></div>';
+      return '<div class="' + cls + '">' +
+        '<div class="scr-head"><span class="scr-no">(' + s.n + ')</span>' +
+          '<span class="scr-hint">' + (locked ? "정답이 잠겨 있습니다" : (arr.length + " / " + s.chunks.length + " 조각")) + "</span>" +
+          (locked ? "" : '<button class="scr-reset" data-act="scr-reset" data-unit="' + key + '">초기화</button>') +
+        "</div>" +
+        answerLine +
+        '<div class="scr-bank">' + bank + "</div>" +
+      "</div>";
+    }).join("") + "</div>";
+  }
+
   function countAnswered() {
     return state.ids.filter(function (id) {
       var it = ITEMS[id];
-      return unitsOf(it).every(function (u) { return state.answers[u.key] != null; });
+      return unitsOf(it).every(function (u) { return isSolved(it, u); });
     }).length;
   }
   function unitsAnswered(item) {
-    return unitsOf(item).filter(function (u) { return state.answers[u.key] != null; }).length;
+    return unitsOf(item).filter(function (u) { return isSolved(item, u); }).length;
   }
 
   /* ---------- grading ---------- */
@@ -745,6 +821,24 @@
         if (state.retryKeys && !state.retryKeys[u.key]) return;
         var chosen = state.answers[u.key];
         var answer = correctIndex(it, u.key);
+        var ok, chosenText, answerText;
+        if (it.cat === "scramble") {
+          ok = Array.isArray(chosen) && chosen.length === answer.length &&
+            chosen.every(function (v, i) { return v === answer[i]; });
+          chosenText = chosen && chosen.length ? scrubSentence(u.s, chosen) : null;
+          answerText = u.s.sent + ".";
+          units.push({
+            i: it.id, no: it.no, label: u.label, key: u.key,
+            cat: it.cat, title: it.title, type: it.type,
+            chosen: chosenText,
+            chosenIdx: (chosen && chosen.length) ? chosen.slice() : null,
+            answer: answerText,
+            answerIdx: answer,
+            ok: ok,
+            why: "바른 문장: " + answerText + (chosenText ? " / 내가 만든 문장: " + chosenText : "")
+          });
+          return;
+        }
         units.push({
           i: it.id, no: it.no, label: u.label, key: u.key,
           cat: it.cat, title: it.title, type: it.type,
@@ -914,7 +1008,7 @@
       '<div class="grid">' +
       state.ids.map(function (id, i) {
         var it = ITEMS[id];
-        var done = unitsOf(it).every(function (u) { return state.answers[u.key] != null; });
+        var done = unitsOf(it).every(function (u) { return isSolved(it, u); });
         return '<button class="' + (done ? "done " : "") + (i === state.idx ? "cur" : "") + '" data-act="jump" data-i="' + i + '">' +
           esc(it.no) + "<small>" + esc(it.type || "") + "</small></button>";
       }).join("") +
@@ -969,7 +1063,7 @@
     var isAll = !sel || sel.value === "all";
     var parts = "";
     if (isAll) {
-      ["grammar", "multiple", "cloze"].forEach(function (cid) {
+      ["grammar", "multiple", "cloze", "scramble"].forEach(function (cid) {
         var group = items.filter(function (it) { return it.cat === cid; });
         if (!group.length) return;
         parts += '<h2 class="p-sec">' + esc(catMeta(cid).name) + "</h2>" +
@@ -986,6 +1080,9 @@
   function printItem(item, withKey) {
     var h = '<div class="p-item"><h2>[' + esc(item.no) + "] " + esc(item.title || "") + "</h2>" +
       '<div class="p-q">' + esc(item.type) + " · " + esc(item.instruction) + "</div>";
+    if (item.cat === "scramble") {
+      return h + printScramble(item, withKey) + "</div>";
+    }
     var body = (item.paragraphs || []).map(function (p) {
       var t = esc(p).replace(/\[\[([a-e])\]\]/g, "<u>" ).replace(/\[\[\/([a-e])\]\]/g, "</u>");
       if (item.cat === "grammar") {
@@ -1026,13 +1123,17 @@
 
   function answerTable(items) {
     var blocks = "";
-    ["grammar", "multiple", "cloze"].forEach(function (cid) {
+    ["grammar", "multiple", "cloze", "scramble"].forEach(function (cid) {
       var group = items.filter(function (it) { return it.cat === cid; });
       if (!group.length) return;
       var cells = [];
       group.forEach(function (it) {
         if (it.cat === "grammar") {
           it.blanks.forEach(function (b) { cells.push(esc(it.no) + "(" + b.n + ") " + esc(b.opts[b.answer])); });
+        } else if (it.cat === "scramble") {
+          it.sentences.forEach(function (s) {
+            cells.push(esc(it.no) + "(" + s.n + ") " + s.chunks.map(function (_, i) { return CIRCLED[i] || (i + 1); }).join(""));
+          });
         } else {
           cells.push(esc(it.no) + " " + CIRCLE[it.answer]);
         }
@@ -1041,6 +1142,24 @@
         cells.map(function (c) { return "<span>" + c + "</span>"; }).join("") + "</div>";
     });
     return blocks;
+  }
+
+  function printScramble(item, withKey) {
+    /* 문제지: 문장마다 빈 줄 + 번호가 붙은 조각들 / 해설지: 바른 문장과 조각 순서 */
+    return '<div class="p-scr">' + item.sentences.map(function (s) {
+      var order = s.order || s.chunks.map(function (_, i) { return i; });
+      var nums = {};
+      order.forEach(function (j, k) { nums[j] = CIRCLED[k] || String(k + 1); });
+      if (withKey) {
+        return '<div class="p-scr-one"><b>(' + s.n + ')</b> ' + esc(s.sent) + "." +
+          '<div class="p-scr-key">조각 순서: ' + s.chunks.map(function (_, i) { return nums[i]; }).join("-") + "</div></div>";
+      }
+      var shuffled = order.map(function (j) {
+        return '<span class="p-scr-chip">' + nums[j] + " " + esc(s.chunks[j]) + "</span>";
+      }).join(" ");
+      return '<div class="p-scr-one"><b>(' + s.n + ')</b> <span class="p-scr-line"></span>' +
+        '<div class="p-scr-bank">' + shuffled + "</div></div>";
+    }).join("") + "</div>";
   }
 
   function reportBody() {
@@ -1374,6 +1493,39 @@
         saveDraft();
         render();
         break;
+      case "scr-pick": {
+        e.stopPropagation();
+        var sk = t.getAttribute("data-unit");
+        var j = Number(t.getAttribute("data-j"));
+        if (state.locked[sk]) return;
+        var arr = Array.isArray(state.answers[sk]) ? state.answers[sk].slice() : [];
+        if (arr.indexOf(j) < 0) arr.push(j);
+        state.answers[sk] = arr;
+        saveDraft();
+        render();
+        break;
+      }
+      case "scr-unpick": {
+        e.stopPropagation();
+        var uk = t.getAttribute("data-unit");
+        var pos = Number(t.getAttribute("data-pos"));
+        if (state.locked[uk]) return;
+        var ua = Array.isArray(state.answers[uk]) ? state.answers[uk].slice() : [];
+        ua.splice(pos, 1);
+        state.answers[uk] = ua;
+        saveDraft();
+        render();
+        break;
+      }
+      case "scr-reset": {
+        e.stopPropagation();
+        var rk = t.getAttribute("data-unit");
+        if (state.locked[rk]) return;
+        state.answers[rk] = [];
+        saveDraft();
+        render();
+        break;
+      }
       case "next":
         if (state.idx < state.ids.length - 1) { state.idx++; saveDraft(); window.scrollTo(0, 0); render(); }
         break;
