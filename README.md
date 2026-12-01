@@ -26,6 +26,17 @@
 - 문항: 어법 양자택일 8세트·48빈칸 / 객관식 변형 8문항 / 빈칸 객관식 8문항 / **문장배열 63문장** (2026-11-30 시험범위 29~36번에 맞춰 37~42번 제외)
 - 기록 키: `epic_quiz_g3_202609_*` (10모·수능판 기록과 분리), Supabase 행은 category `2026 9모 고3 · <유형>` + answers `_exam` 태그 `2026_g3_09`
 
+## 충북외고 1학년 2학기말 · `cbflhs-1-2f/`
+
+같은 앱 구조로 만든 네 번째 사이트입니다. 충북외고 1학년 2학기말 영어 시험범위 전체를 다룹니다.
+
+- 미리보기: https://raw.githack.com/Epic-English-Deutsch/epic-quiz/main/cbflhs-1-2f/index.html
+- GitHub Pages: https://epic-english-deutsch.github.io/epic-quiz/cbflhs-1-2f/ (Settings → Pages 활성화 후)
+- 시험범위: 교과서 **공통영어2 YBM(박준언) Lesson 4** 89~93쪽(Science for All) · 95쪽(Seokbinggo) · 96쪽(Helping Hands) — 94쪽과 Lesson 3은 제외 / **2026학년도 10월 고1 전국연합학력평가** 18~24, 26, 29~42번 — 25·27·28번과 43~45번 제외
+- 문항: 빈칸 양자택일 24세트·144빈칸 / 객관식 변형 25문항 / 빈칸 객관식 24문항 / **문장배열 224문장** (총 97문항)
+- **모든 지문은 핵심 어휘를 고급·학술 어휘로 교체한 변형 지문**입니다(예: essential → indispensable, invented → devised, cheap → inexpensive). 각 문항 해설에 `원문 → 변형` 어휘를 밝혀 두었습니다.
+- 기록 키: `epic_quiz_cbflhs_1_2f_*` (다른 사이트 기록과 분리), Supabase 행은 category `충북외고1 2학기기말 · <유형>` + answers `_exam` 태그 `2026_cbflhs_g1_2f`, `_site` `cbflhs-1-2f`
+
 ## 구성
 
 | 유형 | 내용 | 문항 수 |
@@ -117,6 +128,7 @@ data/cloze.js       빈칸 객관식 (지문당 1문항)
 data/scramble.js    문장배열 (지문의 모든 문장)
 csat-2026/          같은 구조의 2026 수능 영어 (홀수형) 29~36번 사이트
 g3-2026-09/         같은 구조의 2026년 9월 고3 모의고사 영어 29~36번 사이트
+cbflhs-1-2f/        충북외고 1학년 2학기말 (교과서 4과 + 10월 고1 모의 18~24, 26, 29~42번 · 어휘 변형 지문)
 ```
 
 ## 문항 수정 방법
