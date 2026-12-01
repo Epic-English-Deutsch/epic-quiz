@@ -10,6 +10,9 @@
   /* 고급어휘 시험은 두 개로 나뉘어 있습니다 — 교과서 4과(20문항) / 10월 모의고사(30문항). */
   var VOCAB_CATS = ["vocab-textbook", "vocab-mock"];
   function isVocabCat(cat) { return cat === "vocab" || VOCAB_CATS.indexOf(cat) >= 0; }
+  /* 실전 예상문제 1~3회 (각 30문항 5지선다, data/mock1~3.js) */
+  var MOCK_CATS = ["mock1", "mock2", "mock3"];
+  function isMockCat(cat) { return MOCK_CATS.indexOf(cat) >= 0; }
   var ADMIN_PASSWORD = "0609";
   /* Supabase (user's project). Key stays empty until provided — the app then falls back to localStorage only. */
   var SUPABASE_URL = "https://vxvhushnspkxalabzzjv.supabase.co";
@@ -24,6 +27,10 @@
     /* 고급어휘 시험 두 개는 임시저장 키를 따로 씀(서로 덮어쓰지 않음) */
     draftTextbook: "epic_quiz_cbflhs_1_2f_draft_vocab_textbook_v1",
     draftMock: "epic_quiz_cbflhs_1_2f_draft_vocab_mock_v1",
+    /* 실전 예상문제 1~3회는 회차별로 임시저장 키를 따로 씁니다 */
+    draftMock1: "epic_quiz_cbflhs_1_2f_draft_mock1_v1",
+    draftMock2: "epic_quiz_cbflhs_1_2f_draft_mock2_v1",
+    draftMock3: "epic_quiz_cbflhs_1_2f_draft_mock3_v1",
     code: "epic_quiz_cbflhs_1_2f_code_v1",
     cards: "epic_quiz_cbflhs_1_2f_cards_v1"
   };
@@ -162,6 +169,15 @@
   function esc(s) {
     return String(s == null ? "" : s)
       .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+  /* 실전 예상문제 지문 표시용: 데이터에 든 <u>·<i>·<b>와 빈칸 표시(<span class="blk">)만 허용하고
+     나머지 태그는 모두 글자로 보이게 이스케이프합니다(데이터에 스크립트가 섞여도 실행되지 않음). */
+  function richHTML(s) {
+    var out = esc(s);
+    out = out.replace(/&lt;span class=&quot;blk&quot;&gt;[\s\u00a0]*&lt;\/span&gt;/g, '<span class="blk-slot"></span>');
+    out = out.replace(/&lt;(\/?)(u|i|b|em|strong)&gt;/g, "<$1$2>");
+    out = out.replace(/([\u2460-\u2464])/g, '<b class="mk">$1</b>');
+    return out;
   }
   function $(sel, root) { return (root || document).querySelector(sel); }
   function $all(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
@@ -358,9 +374,17 @@
   function draftKeyOf(cat) {
     if (cat === "vocab-textbook") return KEYS.draftTextbook;
     if (cat === "vocab-mock") return KEYS.draftMock;
+    if (cat === "mock1") return KEYS.draftMock1;
+    if (cat === "mock2") return KEYS.draftMock2;
+    if (cat === "mock3") return KEYS.draftMock3;
     return KEYS.draft;
   }
-  function allDraftKeys() { return [KEYS.draft, KEYS.draftTextbook, KEYS.draftMock]; }
+  function allDraftKeys() { return [KEYS.draft, KEYS.draftTextbook, KEYS.draftMock, KEYS.draftMock1, KEYS.draftMock2, KEYS.draftMock3]; }
+  /* 회차별로 저장된 답안 개수 */
+  function draftCountOf(cat) {
+    var d = loadDraftFrom(draftKeyOf(cat));
+    return d ? Object.keys(cleanAnswers(d.answers)).length : 0;
+  }
   function loadDraftFrom(key) {
     var d;
     try {
@@ -812,7 +836,7 @@
     var blockedHTML = state.blocked
       ? '<div class="notice bad" role="alert" style="margin-top:14px;font-weight:700">' + esc(state.blocked) + "</div>"
       : "";
-    var cats = DATA.categories.filter(function (c) { return !isVocabCat(c.id); }).map(function (c) {
+    var cats = DATA.categories.filter(function (c) { return !isVocabCat(c.id) && !isMockCat(c.id) && !c.mock; }).map(function (c) {
       var n = itemsByCat(c.id).length;
       return '<button class="cat" data-act="pick-cat" data-cat="' + c.id + '" aria-pressed="' + (state.cat === c.id) + '">' +
         '<span class="dot" style="background:' + c.color + '">' + esc(c.name.slice(0, 2)) + "</span>" +
@@ -841,11 +865,32 @@
       '<div class="vp-foot">' + (vOn ? "아래 <b>“시험 시작”</b>을 누르면 이름·학생 코드 확인 후 시작합니다."
         : "어휘는 이름·코드 없이 플래시게임으로 바로 학습할 수 있습니다.") + '</div>' +
     '</div>' : "";
+    /* 실전 예상문제 1~3회 — 홈에서 회차를 바로 골라 응시합니다. */
+    var mOn = isMockCat(state.cat);
+    var mockTotal = MOCK_CATS.reduce(function (s, cid) { return s + itemsByCat(cid).length; }, 0);
+    var mExams = MOCK_CATS.map(function (cid) {
+      var c = catMeta(cid);
+      var n = itemsByCat(cid).length;
+      var on = state.cat === cid;
+      var saved = draftCountOf(cid);
+      return '<button class="vlaunch' + (on ? " sel" : "") + '" data-act="pick-cat" data-cat="' + cid + '" aria-pressed="' + on + '">' +
+        '<span class="vl-ic">📄</span><span class="vl-b"><b>' + esc(c.name) + ' <span class="chip">' + n + '문항</span></b>' +
+          '<small>' + esc(c.sub || "") + (saved ? ' · <b style="color:#1d4ed8">저장된 답안 ' + saved + '개</b>' : "") + '</small></span>' +
+        '<span class="vl-ar">' + (on ? "✓" : "›") + '</span></button>';
+    }).join("");
+    var mockHTML = MOCK_CATS.every(function (cid) { return !itemsByCat(cid).length; }) ? "" :
+      '<div class="vpanel mock' + (mOn ? " on" : "") + '">' +
+      '<div class="vp-head"><span class="vp-tag" style="background:#2563eb">실전</span>' +
+        '<span class="vp-d">실전 예상문제 1~3회 · ' + mockTotal + '문항 (회차당 30문항, 5지선다)</span></div>' +
+      mExams +
+      '<div class="vp-foot">' + (mOn ? "아래 <b>“시험 시작”</b>을 누르면 이름·학생 코드 확인 후 " + itemsByCat(state.cat).length + "문항이 시작됩니다."
+        : "회차를 고르면 주제·제목·요지·밑줄 의미·빈칸·어법·어휘·순서·삽입·내용 일치·요약문 30문항을 풉니다. 답안은 자동 저장됩니다.") + '</div>' +
+    '</div>';
     return '<div class="wrap">' +
       '<section class="hero">' +
         '<span class="kicker">' + esc(m.kicker || ((m.year || "") + " " + (m.month || "") + " " + (m.grade || "") + " 학평")) + "</span>" +
         "<h1>" + esc(m.subject || "영어 변형문제") + "</h1>" +
-        "<p>" + esc((m.range || "29~36번") + " 지문으로 만든 어법·독해 변형문제") + "</p>" +
+        "<p>" + esc((m.range || "29~36번") + " 지문으로 만든 어법·독해 변형문제 · 실전 예상문제 1~3회(각 30문항)") + "</p>" +
       "</section>" +
       blockedHTML +
       draftHTML +
@@ -857,9 +902,10 @@
             '<input id="cd" class="input" type="text" maxlength="20" placeholder="코드" value="' + esc(state.code) + '" autocomplete="off"></div>' +
         '</div>' +
         '<div class="field"><label>문제 유형 선택</label><div class="cat-list">' + cats + "</div></div>" +
+        mockHTML +
         vocabHTML +
         '<button class="btn primary block" data-act="start" style="margin-top:8px">' +
-          (vOn ? esc(catMeta(state.cat).name) + " 시작 (" + itemsByCat(state.cat).length + "문항)" : "문제 풀기 시작") + '</button>' +
+          ((vOn || mOn) ? esc(catMeta(state.cat).name) + " 시작 (" + itemsByCat(state.cat).length + "문항)" : "문제 풀기 시작") + '</button>' +
         '<div class="notice">점수와 오답 기록은 이 기기에 저장되며, 관리자(선생님) 화면에서 확인할 수 있습니다. ' +
           "PDF·인쇄 버튼으로 학생용 문제지와 해설지를 출력할 수 있습니다.</div>" +
         '<div class="meta-row"><span>' + esc(m.school || "") + "</span><span>지문 출처: 한국교육과정평가원 문제지</span></div>" +
@@ -896,6 +942,7 @@
   }
 
   function itemHTML(item, mode) {
+    if (item.mock) return mockItemHTML(item, mode);
     var head = isVocabCat(item.cat)
       ? '<div class="item-head"><div class="no-badge">' + esc(String(item.num != null ? item.num : item.no)) + "</div>" +
         '<div class="h"><div class="t">' + esc(vocabCatShort(item.cat)) + " " + esc(String(item.num != null ? item.num : item.no)) + "번</div>" +
@@ -943,6 +990,50 @@
       foot = '<div class="item-foot"><span class="hint">' + hint + "</span></div>";
     }
     return '<article class="item">' + body + foot + "</article>";
+  }
+
+  /* 실전 예상문제(1~3회) — 지문 블록(문단·주어진 문장 박스·(A)(B)(C) 묶음) + 5지선다 */
+  function mockBlockHTML(item) {
+    return (item.blocks || []).map(function (b) {
+      if (b.t === "box") {
+        var lab = item.type === "요약문 완성" ? "요약문" : "주어진 문장";
+        return '<div class="mbox"><span class="mbox-lab">' + esc(lab) + '</span>' +
+          '<div class="mbox-body">' + richHTML(b.h) + "</div></div>";
+      }
+      if (b.t === "order") {
+        return '<div class="mord">' + (b.list || []).map(function (t, i) {
+          return '<div class="mord-one"><span class="mord-lab">(' + "ABCD".charAt(i) + ')</span>' +
+            '<div class="mord-t">' + richHTML(t) + "</div></div>";
+        }).join("") + "</div>";
+      }
+      return "<p>" + richHTML(b.h) + "</p>";
+    }).join("");
+  }
+
+  function mockItemHTML(item, mode) {
+    var key = item.id + "#q";
+    var chosen = state.answers[key];
+    var head = '<div class="item-head"><div class="no-badge">' + esc(item.no) + '</div>' +
+      '<div class="h"><div class="t">' + esc(item.type) + (item.label ? " · " + esc(item.label) : "") + '</div>' +
+      '<div class="s">' + esc(catMeta(item.cat).name) + " · 5지선다</div></div></div>";
+    var q = '<div class="q-text">' + esc(item.instruction || "") + "</div>";
+    var pass = '<div class="passage mock-passage">' + mockBlockHTML(item) + "</div>";
+    var opts = (item.options || []).map(function (o, i) {
+      var cls = "choice" + (item.bare ? " bare" : "");
+      if (mode === "review") {
+        if (i === item.answer) cls += " ok";
+        else if (chosen === i) cls += " no";
+      } else if (chosen === i) cls += " on";
+      return '<li><button class="' + cls + '" data-act="pick" data-unit="' + key + '" data-i="' + i + '"' +
+        (mode === "review" ? " disabled" : "") + ">" +
+        (item.bare ? "" : '<span class="num">' + CIRCLE[i] + "</span>") +
+        "<span>" + esc(o) + "</span></button></li>";
+    }).join("");
+    var choices = '<ul class="choices' + (item.bare ? " bare" : "") + '">' + opts + "</ul>";
+    var foot = mode === "solve"
+      ? '<div class="item-foot"><span class="hint">' + (chosen != null ? "선택 완료" : "보기를 선택하세요") + "</span></div>"
+      : "";
+    return '<article class="item">' + head + q + pass + choices + foot + "</article>";
   }
 
   /* 고급어휘 시험: 유형별 발문 카드(어휘 / 뜻 / 문맥 빈칸) */
@@ -1072,7 +1163,9 @@
           answer: optionText(it, u.key, answer),
           answerIdx: answer,
           ok: chosen === answer,
-          why: whyOf(it, u.key)
+          why: whyOf(it, u.key),
+          wrong: (it.wrong && it.wrong.length) ? it.wrong : null,
+          set: it.set || 0
         });
       });
     });
@@ -1134,10 +1227,14 @@
       var us = byItem[id];
       var badCount = us.filter(function (u) { return !u.ok; }).length;
       var rows = us.map(function (u) {
+        var wrongHTML = (u.wrong && u.wrong.length)
+          ? '<ul class="mock-wrong">' + u.wrong.map(function (w) { return "<li>" + esc(w) + "</li>"; }).join("") + "</ul>"
+          : "";
         return '<div class="ans-line"><span class="k">' + esc(u.label ? u.no + " " + u.label : u.no + "번") + "</span>" +
           '<span class="' + (u.ok ? "right" : "mine") + '">내 답: ' + esc(u.chosen == null ? "미응답" : u.chosen) + "</span>" +
           (u.ok ? "" : '<span class="right">정답: ' + esc(u.answer) + "</span>") + "</div>" +
-          '<div class="why">' + esc(u.why) + "</div>";
+          '<div class="why">' + (wrongHTML ? '<b class="tag">정답 근거</b><br>' : "") + esc(u.why) +
+          (wrongHTML ? '<div class="mock-wrong-h">오답 소거</div>' + wrongHTML : "") + "</div>";
       }).join("");
       return '<details class="rev"' + (badCount ? " open" : "") + ">" +
         '<summary><span class="no">' + esc(it.no) + "</span>" + esc(it.title || "") +
@@ -1308,6 +1405,7 @@
 
   function printItem(item, withKey) {
     if (isVocabCat(item.cat)) return printVocabItem(item, withKey);
+    if (item.mock) return printMockItem(item, withKey);
     var h = '<div class="p-item"><h2>[' + esc(item.no) + "] " + esc(item.title || "") + "</h2>" +
       '<div class="p-q">' + esc(item.type) + " · " + esc(item.instruction) + "</div>";
     if (item.cat === "scramble") {
@@ -1347,6 +1445,42 @@
         ans = '<div class="p-ans"><b>정답</b> ' + CIRCLE[item.answer] + " " + esc(item.options[item.answer]) +
           "<br><b>해설</b> " + esc(item.why) + "</div>";
       }
+    }
+    return h + '<div class="p-pass">' + body + "</div>" + choices + ans + "</div>";
+  }
+
+  /* 실전 예상문제 인쇄: 지문 블록 + 5지선다 (해설지에는 정답·정답 근거·오답 소거) */
+  function printMockItem(item, withKey) {
+    var h = '<div class="p-item"><h2>[' + esc(item.no) + "] " + esc(item.type) + (item.label ? " · " + esc(item.label) : "") + "</h2>" +
+      '<div class="p-q">' + esc(item.instruction) + "</div>";
+    var body = (item.blocks || []).map(function (b) {
+      if (b.t === "box") {
+        var lab = item.type === "요약문 완성" ? "요약문" : "주어진 문장";
+        return '<div class="p-mbox"><b>[' + esc(lab) + ']</b> ' + richHTML(b.h) + "</div>";
+      }
+      if (b.t === "order") {
+        return '<div class="p-mord">' + (b.list || []).map(function (t, i) {
+          return "<div><b>(" + "ABCD".charAt(i) + ")</b> " + richHTML(t) + "</div>";
+        }).join("") + "</div>";
+      }
+      return "<p>" + richHTML(b.h) + "</p>";
+    }).join("");
+    var choices;
+    if (item.bare) {
+      choices = '<div class="p-choices p-bare">' + CIRCLE.slice(0, 5).map(function (c, i) {
+        return '<span class="' + (withKey && i === item.answer ? "p-opt right" : "") + '">' + c + "</span>";
+      }).join("&nbsp;&nbsp;&nbsp;") + "</div>";
+    } else {
+      choices = '<div class="p-choices">' + item.options.map(function (o, i) {
+        return '<span class="' + (withKey && i === item.answer ? "p-opt right" : "") + '">' + CIRCLE[i] + " " + esc(o) + "</span>";
+      }).join("") + "</div>";
+    }
+    var ans = "";
+    if (withKey) {
+      ans = '<div class="p-ans"><b>정답</b> ' + CIRCLE[item.answer] + " " + esc(item.options[item.answer]) +
+        "<br><b>정답 근거</b> " + esc(item.why) +
+        ((item.wrong && item.wrong.length) ? '<br><b>오답 소거</b><div class="p-wrong">' +
+          item.wrong.map(function (w) { return "<span>" + esc(w) + "</span>"; }).join("") + "</div>" : "") + "</div>";
     }
     return h + '<div class="p-pass">' + body + "</div>" + choices + ans + "</div>";
   }
@@ -1431,19 +1565,24 @@
 
   /* ---------- admin ---------- */
   function isVocabRec(r) { return String(r.catName || r.cat || "").indexOf("고급어휘") >= 0; }
-  /* 기록의 시험 구분: quiz(변형문제) / vocab-textbook(고급어휘·교과서 4과) / vocab-mock(고급어휘·10월 모의) */
+  /* 기록의 시험 구분: quiz(변형문제) / vocab-textbook / vocab-mock / mock1~3(실전 예상문제 1~3회) */
   function recExamKey(r) {
     var s = String(r.catName || r.cat || "");
-    if (s.indexOf("고급어휘") < 0) return "quiz";
-    if (s.indexOf("교과서") >= 0) return "vocab-textbook";
-    if (s.indexOf("모의") >= 0) return "vocab-mock";
-    return "vocab";
+    if (s.indexOf("고급어휘") >= 0) {
+      if (s.indexOf("교과서") >= 0) return "vocab-textbook";
+      if (s.indexOf("모의") >= 0) return "vocab-mock";
+      return "vocab";
+    }
+    var mk = s.match(/실전\s*예상문제\s*([123])\s*회/);
+    if (mk) return "mock" + mk[1];
+    return "quiz";
   }
   function matchFilter(r, f) {
     var k = recExamKey(r);
-    if (f === "vocab") return k !== "quiz";
+    if (f === "vocab") return k !== "quiz" && k.indexOf("mock") !== 0;
     if (f === "quiz") return k === "quiz";
     if (f === "vocab-textbook" || f === "vocab-mock") return k === f;
+    if (f === "mock1" || f === "mock2" || f === "mock3") return k === f;
     return true;
   }
   function adminModal() {
@@ -1496,9 +1635,15 @@
       var vn = recs.filter(isVocabRec).length;
       var vtb = recs.filter(function (r) { return recExamKey(r) === "vocab-textbook"; }).length;
       var vmk = recs.filter(function (r) { return recExamKey(r) === "vocab-mock"; }).length;
+      var m1 = recs.filter(function (r) { return recExamKey(r) === "mock1"; }).length;
+      var m2 = recs.filter(function (r) { return recExamKey(r) === "mock2"; }).length;
+      var m3 = recs.filter(function (r) { return recExamKey(r) === "mock3"; }).length;
       out += '<div class="toolbar">' +
         '<button class="btn ' + (filt === "all" ? "primary" : "") + '" data-act="admin-filter" data-f="all">전체 ' + recs.length + '</button>' +
-        '<button class="btn ' + (filt === "quiz" ? "primary" : "") + '" data-act="admin-filter" data-f="quiz">변형문제 ' + (recs.length - vn) + '</button>' +
+        '<button class="btn ' + (filt === "quiz" ? "primary" : "") + '" data-act="admin-filter" data-f="quiz">변형문제 ' + (recs.length - vn - m1 - m2 - m3) + '</button>' +
+        '<button class="btn ' + (filt === "mock1" ? "primary" : "") + '" data-act="admin-filter" data-f="mock1">실전 예상문제 1회 ' + m1 + '</button>' +
+        '<button class="btn ' + (filt === "mock2" ? "primary" : "") + '" data-act="admin-filter" data-f="mock2">실전 예상문제 2회 ' + m2 + '</button>' +
+        '<button class="btn ' + (filt === "mock3" ? "primary" : "") + '" data-act="admin-filter" data-f="mock3">실전 예상문제 3회 ' + m3 + '</button>' +
         '<button class="btn ' + (filt === "vocab" ? "primary" : "") + '" data-act="admin-filter" data-f="vocab">고급어휘 시험 ' + vn + '</button>' +
         '<button class="btn ' + (filt === "vocab-textbook" ? "primary" : "") + '" data-act="admin-filter" data-f="vocab-textbook">고급어휘 · 교과서 4과 ' + vtb + '</button>' +
         '<button class="btn ' + (filt === "vocab-mock" ? "primary" : "") + '" data-act="admin-filter" data-f="vocab-mock">고급어휘 · 10월 모의 ' + vmk + '</button>' +
@@ -1545,15 +1690,20 @@
 
   function accuracyTable(recs) {
     var map = {};
+    var MOCK_NO = { mock1: 1, mock2: 2, mock3: 3 };
     recs.forEach(function (r) {
+      var ek = recExamKey(r);   // 같은 번호라도 시험(회차)별로 따로 집계합니다.
       (r.units || []).forEach(function (u) {
-        var key = u.no + (u.label ? " " + u.label : "");
-        var row = map[key] || (map[key] = { key: key, no: u.no, label: u.label || "", type: u.type || "", title: "", att: 0, ok: 0 });
+        var key = ek + "|" + u.no + (u.label ? " " + u.label : "");
+        var it = (u.i && ITEMS[u.i]) || null;
+        var row = map[key] || (map[key] = {
+          key: key, i: u.i, ek: ek, no: u.no, label: u.label || "", type: u.type || "",
+          title: it ? (it.title || "") : "", cat: it ? it.cat : "",
+          set: MOCK_NO[ek] || 0,
+          att: 0, ok: 0
+        });
         row.att++; if (u.ok) row.ok++;
-      });
-      (r.units || []).forEach(function (u) {
-        var k = u.no + (u.label ? " " + u.label : "");
-        if (map[k] && !map[k].title && u.i && ITEMS[u.i]) { map[k].title = ITEMS[u.i].title; map[k].cat = ITEMS[u.i].cat; }
+        if (!row.title && it) { row.title = it.title || ""; row.cat = it.cat; }
       });
     });
     var rows = Object.keys(map).map(function (k) {
@@ -1565,7 +1715,8 @@
     rows.sort(function (a, b) {
       if (state.admin.sort === "low") return a.pct - b.pct;
       if (state.admin.sort === "high") return b.pct - a.pct;
-      return String(a.no).localeCompare(String(b.no), "ko", { numeric: true }) ||
+      return (a.set || 0) - (b.set || 0) ||
+        String(a.no).localeCompare(String(b.no), "ko", { numeric: true }) ||
         a.label.localeCompare(b.label);
     });
     var head = '<div class="toolbar">' +
@@ -1575,7 +1726,7 @@
       "</div>";
     var body = rows.map(function (r) {
       var low = r.pct < 60;
-      return "<tr><td class=\"num\"><b>" + esc(r.no) + (r.label ? " " + esc(r.label) : "") + "</b></td>" +
+      return "<tr><td class=\"num\"><b>" + (r.set ? r.set + "회 " : "") + esc(r.no) + (r.label ? " " + esc(r.label) : "") + "</b></td>" +
         "<td>" + esc(r.title || "") + "<br><small style=\"color:#6b7280\">" + esc(r.type) + "</small></td>" +
         '<td class="num">' + r.att + "</td>" +
         '<td class="num"><b>' + r.pct + "%</b></td>" +

@@ -320,6 +320,31 @@ td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
 }
 .toast.show{opacity:1;transform:translateX(-50%)}
 
+/* ---------- 실전 예상문제 1~3회 ---------- */
+.vpanel.mock{margin:14px 0 4px;border:1.5px solid #c7d2fe;border-radius:16px;background:linear-gradient(180deg,#f6f7ff,#fff);padding:12px}
+.vpanel.mock.on{border-color:#2563eb;background:#f3f5ff;box-shadow:0 0 0 3px #e0e7ff inset}
+.vpanel.mock .vlaunch.sel{border-color:#2563eb;box-shadow:0 0 0 2px #dbe3ff inset}
+.mock-passage{padding:12px 18px 0;font-size:16px;line-height:1.95}
+.mock-passage p{margin:0 0 12px}
+.mock-passage p:last-child{margin-bottom:0}
+.mock-passage u{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px;font-weight:600;color:#b91c1c}
+.mock-passage i{font-style:italic}
+.mock-passage .mk{color:#b45309;font-weight:800;font-style:normal}
+.mock-passage .blk-slot{display:inline-block;min-width:120px;border-bottom:2px solid #9aa2b8;margin:0 4px;height:1.1em;vertical-align:-.1em}
+.mbox{border:1.5px solid #cfd5e6;background:#f8f9ff;border-radius:12px;padding:10px 14px;margin:0 0 14px}
+.mbox-lab{display:inline-block;font-size:11px;font-weight:800;color:#fff;background:#64748b;border-radius:6px;padding:1px 7px;margin-bottom:6px}
+.mbox-body{font-size:15.5px;line-height:1.85}
+.mord{display:grid;gap:10px;margin:0 0 4px}
+.mord-one{display:flex;gap:9px;align-items:flex-start}
+.mord-lab{flex:0 0 auto;font-weight:800;color:var(--brand-ink)}
+.mord-t{min-width:0}
+.choices.bare{grid-template-columns:repeat(5,1fr);gap:6px}
+.choice.bare{justify-content:center;padding:12px 4px;font-size:17px;font-weight:700}
+.mock-wrong{margin:8px 0 0;padding-left:18px;font-size:13px;color:#475569;line-height:1.65}
+.mock-wrong li{margin:2px 0}
+.mock-wrong-h{margin:10px 0 0;font-weight:800;font-size:12.5px;color:#b45309}
+.why b.tag{color:var(--brand-ink)}
+
 /* ---------- print ---------- */
 #printRoot{display:none}
 @media print{
@@ -355,6 +380,15 @@ td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
   #printRoot .p-scr-bank{font-size:9pt;line-height:1.65;margin-top:1px}
   #printRoot .p-scr-chip{margin-right:10px;white-space:nowrap}
   #printRoot .p-scr-key{font-size:8.5pt;color:#333;margin-top:1px}
+  #printRoot .p-mbox{border:1px solid #444;background:#f5f5f5;padding:4px 8px;margin:3px 0 5px;font-size:9.8pt;line-height:1.6}
+  #printRoot .p-mbox b{font-weight:800}
+  #printRoot .p-mord{margin:3px 0 5px;font-size:9.6pt;line-height:1.62}
+  #printRoot .p-mord>div{margin:0 0 3px}
+  #printRoot .p-bare span{display:inline-block;margin-right:12px}
+  #printRoot .blk-slot{display:inline-block;min-width:64px;border-bottom:1px solid #000}
+  #printRoot .p-wrong{margin-top:3px}
+  #printRoot .p-wrong>span{display:block;font-size:9pt;margin-top:1px}
+  #printRoot .mock-passage u{text-decoration:underline;font-weight:700}
 }
 
 /* ---------- small screens ---------- */
@@ -364,6 +398,8 @@ td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
   .q-text,.passage,.choices{padding-left:14px;padding-right:14px}
   .item-foot{padding:12px 14px}
   .passage{font-size:15.5px;line-height:1.9}
+  .mock-passage{font-size:15.5px;line-height:1.9}
+  .mock-passage .blk-slot{min-width:88px}
   .brand small{max-width:44vw}
   .score-card{padding:18px}
   .ring{width:94px;height:94px}
