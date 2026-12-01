@@ -7,6 +7,9 @@
   var VOCAB = (window.VOCAB_DATA && window.VOCAB_DATA.words && window.VOCAB_DATA.words.length) ? window.VOCAB_DATA : null;
   var VW = {};
   if (VOCAB) VOCAB.words.forEach(function (w) { VW[w.id] = w; });
+  /* 고급어휘 시험은 두 개로 나뉘어 있습니다 — 교과서 4과(20문항) / 10월 모의고사(30문항). */
+  var VOCAB_CATS = ["vocab-textbook", "vocab-mock"];
+  function isVocabCat(cat) { return cat === "vocab" || VOCAB_CATS.indexOf(cat) >= 0; }
   var ADMIN_PASSWORD = "0609";
   /* Supabase (user's project). Key stays empty until provided — the app then falls back to localStorage only. */
   var SUPABASE_URL = "https://vxvhushnspkxalabzzjv.supabase.co";
@@ -18,6 +21,9 @@
     supa: "epic_quiz_cbflhs_1_2f_supa_v1",
     adminOk: "epic_quiz_cbflhs_1_2f_admin_ok",
     draft: "epic_quiz_cbflhs_1_2f_draft_v1",
+    /* 고급어휘 시험 두 개는 임시저장 키를 따로 씀(서로 덮어쓰지 않음) */
+    draftTextbook: "epic_quiz_cbflhs_1_2f_draft_vocab_textbook_v1",
+    draftMock: "epic_quiz_cbflhs_1_2f_draft_vocab_mock_v1",
     code: "epic_quiz_cbflhs_1_2f_code_v1",
     cards: "epic_quiz_cbflhs_1_2f_cards_v1"
   };
@@ -141,7 +147,8 @@
 
   function beginQuizFlow() {
     if (!state.cat) { toast("문제 유형을 선택해 주세요."); return; }
-    if (state.draft && Object.keys(cleanAnswers(state.draft.answers)).length) {
+    var d = loadDraftFrom(draftKeyOf(state.cat));
+    if (d && Object.keys(cleanAnswers(d.answers)).length) {
       if (!window.confirm("저장된 답안이 있습니다. 새로 시작하면 저장된 답안이 지워집니다. 새로 시작할까요?")) {
         toast("위의 ‘이어서 풀기’를 누르면 저장된 답안으로 이어집니다.");
         return;
@@ -245,6 +252,10 @@
     for (var i = 0; i < DATA.categories.length; i++) if (DATA.categories[i].id === id) return DATA.categories[i];
     return { id: id, name: id, color: "#4f46e5", sub: "" };
   }
+  /* “고급어휘 시험 (교과서 4과)” → “교과서 4과” */
+  function vocabCatShort(id) {
+    return String(catMeta(id).name).replace("고급어휘 시험", "").replace(/[\(\)]/g, "").trim() || "고급어휘";
+  }
   function unitsOf(item) {
     if (item.cat === "grammar") {
       return item.blanks.map(function (b) { return { key: item.id + "#" + b.n, label: "(" + b.n + ")", b: b }; });
@@ -343,10 +354,17 @@
     });
     return out;
   }
-  function loadDraft() {
+  /* 고급어휘 시험(교과서 4과 / 10월 모의고사)은 임시저장 키가 서로 다릅니다. */
+  function draftKeyOf(cat) {
+    if (cat === "vocab-textbook") return KEYS.draftTextbook;
+    if (cat === "vocab-mock") return KEYS.draftMock;
+    return KEYS.draft;
+  }
+  function allDraftKeys() { return [KEYS.draft, KEYS.draftTextbook, KEYS.draftMock]; }
+  function loadDraftFrom(key) {
     var d;
     try {
-      var raw = localStorage.getItem(KEYS.draft);
+      var raw = localStorage.getItem(key);
       if (!raw) return null;
       d = JSON.parse(raw);
     } catch (e) { return null; }
@@ -397,13 +415,25 @@
       name: typeof d.name === "string" ? d.name : "",
       code: typeof d.code === "string" ? d.code : "",
       elapsed: Math.max(0, Number(d.elapsed) || 0),
-      updatedAt: typeof d.updatedAt === "string" ? d.updatedAt : ""
+      updatedAt: typeof d.updatedAt === "string" ? d.updatedAt : "",
+      key: key
     };
   }
+  /* 저장된 답안은 시험(유형)별로 최대 3개까지 따로 남아 있습니다. */
+  function loadDrafts() {
+    var out = [];
+    allDraftKeys().forEach(function (k) {
+      var d = loadDraftFrom(k);
+      if (d && Object.keys(cleanAnswers(d.answers)).length) out.push(d);
+    });
+    out.sort(function (a, b) { return String(b.updatedAt || "").localeCompare(String(a.updatedAt || "")); });
+    return out;
+  }
+  function loadDraft() { return loadDrafts()[0] || null; }
   function saveDraft() {
     if (state.view !== "quiz" || !state.cat || !state.ids.length) return;
     var answers = cleanAnswers(state.answers);
-    if (!Object.keys(answers).length) { clearDraft(); return; }
+    if (!Object.keys(answers).length) { clearDraft(state.cat); return; }
     var retryKeys = null;
     var locked = {};
     if (state.retry && state.retryKeys) {
@@ -425,12 +455,15 @@
       elapsed: Math.round(state.elapsed || 0),
       updatedAt: new Date().toISOString()
     };
-    try { localStorage.setItem(KEYS.draft, JSON.stringify(d)); } catch (e) { return; }
+    var key = draftKeyOf(state.cat);
+    try { localStorage.setItem(key, JSON.stringify(d)); } catch (e) { return; }
+    d.key = key;
     state.draft = d;
   }
-  function clearDraft() {
-    try { localStorage.removeItem(KEYS.draft); } catch (e) {}
-    state.draft = null;
+  function clearDraft(cat) {
+    var c = cat || state.cat;
+    try { localStorage.removeItem(draftKeyOf(c)); } catch (e) {}
+    if (!cat || cat === state.cat) state.draft = null;
   }
   function restoreDraft(d) {
     if (!d || !d.cat || !d.ids || !d.ids.length) return;
@@ -453,22 +486,24 @@
     toast("이전에 풀던 답안을 불러왔습니다 (" + Object.keys(d.answers).length + "개)");
   }
   function draftBannerHTML() {
-    var d = state.draft;
-    if (!d || !d.cat) return "";
-    var n = Object.keys(cleanAnswers(d.answers)).length;
-    if (!n) return "";
-    var dc = catMeta(d.cat);
-    var label = dc.name + " · " + n + "개 답변 저장됨";
+    var list = loadDrafts();
+    if (!list.length) return "";
+    var rows = list.map(function (d) {
+      var n = Object.keys(cleanAnswers(d.answers)).length;
+      var dc = catMeta(d.cat);
+      var label = dc.name + " · " + n + "개 답변 저장됨" +
+        (d.retry ? " · 오답 재풀이" : "") + (d.updatedAt ? " · " + fmtDate(d.updatedAt) : "");
+      return "<div style=\"display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 0;border-top:1px solid #c7d2fe\">" +
+        '<div style="flex:1;min-width:160px;font-size:13px;color:#475569">' + esc(label) + "</div>" +
+        '<button class="btn primary" data-act="resume" data-key="' + esc(d.key) + '">이어서 풀기 (' + esc(dc.name) + ')</button>' +
+        '<button class="btn ghost" data-act="discard-draft" data-key="' + esc(d.key) + '">지우기</button>' +
+        "</div>";
+    }).join("");
     return '<section class="card pad" style="margin-top:14px;border:1.5px solid #a5b4fc;background:#eef2ff">' +
       '<div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">' +
-        '<div style="flex:1;min-width:160px">' +
-          '<div style="font-weight:800;color:#3730a3;font-size:15px">저장된 답안이 있습니다</div>' +
-          '<div style="font-size:13px;color:#475569;margin-top:3px">' + esc(label) +
-            (d.retry ? " · 오답 재풀이" : "") + (d.updatedAt ? " · " + esc(fmtDate(d.updatedAt)) : "") + "</div>" +
-        "</div>" +
-        '<button class="btn primary" data-act="resume">이어서 풀기 (' + esc(label) + ')</button>' +
-        '<button class="btn ghost" data-act="discard-draft">지우기</button>' +
-      "</div></section>";
+        '<div style="flex:1;min-width:160px;font-weight:800;color:#3730a3;font-size:15px">저장된 답안이 있습니다</div>' +
+        (list.length > 1 ? '<div style="font-size:12px;color:#4338ca">' + list.length + '개 시험</div>' : "") +
+      "</div>" + rows + "</section>";
   }
 
   /* ---------- 고급 어휘: 플래시카드 게임 ---------- */
@@ -777,28 +812,34 @@
     var blockedHTML = state.blocked
       ? '<div class="notice bad" role="alert" style="margin-top:14px;font-weight:700">' + esc(state.blocked) + "</div>"
       : "";
-    var cats = DATA.categories.filter(function (c) { return c.id !== "vocab"; }).map(function (c) {
+    var cats = DATA.categories.filter(function (c) { return !isVocabCat(c.id); }).map(function (c) {
       var n = itemsByCat(c.id).length;
       return '<button class="cat" data-act="pick-cat" data-cat="' + c.id + '" aria-pressed="' + (state.cat === c.id) + '">' +
         '<span class="dot" style="background:' + c.color + '">' + esc(c.name.slice(0, 2)) + "</span>" +
         '<span><span class="t">' + esc(c.name) + '<span class="tag">' + n + "세트</span></span>" +
         '<span class="d">' + esc(c.desc || "") + "</span></span></button>";
     }).join("");
-    var vcat = catMeta("vocab");
-    var vOn = state.cat === "vocab";
+    var vOn = isVocabCat(state.cat);
+    var vTotal = VOCAB_CATS.reduce(function (s, cid) { return s + itemsByCat(cid).length; }, 0);
+    var vExams = VOCAB_CATS.map(function (cid) {
+      var c = catMeta(cid);
+      var n = itemsByCat(cid).length;
+      var on = state.cat === cid;
+      return '<button class="vlaunch' + (on ? " sel" : "") + '" data-act="pick-cat" data-cat="' + cid + '" aria-pressed="' + on + '">' +
+        '<span class="vl-ic">📝</span><span class="vl-b"><b>' + esc(c.name) + '</b>' +
+          '<small>' + esc(c.sub || "") + ' · 어휘→뜻 · 뜻·원문→어휘 · 문맥 빈칸</small></span>' +
+        '<span class="vl-ar">' + (on ? "✓" : "›") + '</span></button>';
+    }).join("");
     var vocabHTML = VOCAB ? '<div class="vpanel' + (vOn ? " on" : "") + '">' +
-      '<div class="vp-head"><span class="vp-tag" style="background:' + vcat.color + '">어휘</span>' +
-        '<span class="vp-d">' + esc(vcat.name) + ' · 고급·학술 어휘 ' + VOCAB.words.length + '개 / 시험 ' + itemsByCat("vocab").length + '문항</span></div>' +
+      '<div class="vp-head"><span class="vp-tag" style="background:' + catMeta(VOCAB_CATS[0]).color + '">어휘</span>' +
+        '<span class="vp-d">고급·학술 어휘 ' + VOCAB.words.length + '개 · 고급어휘 시험 2종(' + vTotal + '문항, 5지선다)</span></div>' +
       '<button class="vlaunch" data-act="open-cards" aria-pressed="false">' +
         '<span class="vl-ic">🃏</span><span class="vl-b"><b>고급어휘 플래시게임</b>' +
           '<small>카드를 눌러 뜻·원문 어휘를 확인하고, ‘다시 볼 단어’만 모아 반복합니다.</small></span>' +
         '<span class="vl-ar">›</span></button>' +
-      '<button class="vlaunch' + (vOn ? " sel" : "") + '" data-act="pick-cat" data-cat="vocab" aria-pressed="' + vOn + '">' +
-        '<span class="vl-ic">📝</span><span class="vl-b"><b>고급어휘 시험 (5지선다)</b>' +
-          '<small>어휘→뜻 · 뜻·원문→어휘 · 문맥 빈칸 혼합 ' + itemsByCat("vocab").length + '문항 · 타이머·자동저장·오답 재풀이</small></span>' +
-        '<span class="vl-ar">' + (vOn ? "✓" : "›") + '</span></button>' +
-      '<div class="vp-foot">' + (vOn ? "아래 <b>고급어휘 시험 시작</b>을 누르면 이름·학생 코드 확인 후 시작합니다."
-        : "어휘는 이름·코드 없이 바로 학습할 수 있습니다.") + '</div>' +
+      vExams +
+      '<div class="vp-foot">' + (vOn ? "아래 <b>“시험 시작”</b>을 누르면 이름·학생 코드 확인 후 시작합니다."
+        : "어휘는 이름·코드 없이 플래시게임으로 바로 학습할 수 있습니다.") + '</div>' +
     '</div>' : "";
     return '<div class="wrap">' +
       '<section class="hero">' +
@@ -818,7 +859,7 @@
         '<div class="field"><label>문제 유형 선택</label><div class="cat-list">' + cats + "</div></div>" +
         vocabHTML +
         '<button class="btn primary block" data-act="start" style="margin-top:8px">' +
-          (vOn ? "고급어휘 시험 시작 (" + itemsByCat("vocab").length + "문항)" : "문제 풀기 시작") + '</button>' +
+          (vOn ? esc(catMeta(state.cat).name) + " 시작 (" + itemsByCat(state.cat).length + "문항)" : "문제 풀기 시작") + '</button>' +
         '<div class="notice">점수와 오답 기록은 이 기기에 저장되며, 관리자(선생님) 화면에서 확인할 수 있습니다. ' +
           "PDF·인쇄 버튼으로 학생용 문제지와 해설지를 출력할 수 있습니다.</div>" +
         '<div class="meta-row"><span>' + esc(m.school || "") + "</span><span>지문 출처: 한국교육과정평가원 문제지</span></div>" +
@@ -855,15 +896,15 @@
   }
 
   function itemHTML(item, mode) {
-    var head = item.cat === "vocab"
+    var head = isVocabCat(item.cat)
       ? '<div class="item-head"><div class="no-badge">' + esc(String(item.num != null ? item.num : item.no)) + "</div>" +
-        '<div class="h"><div class="t">고급어휘 ' + esc(String(item.num != null ? item.num : item.no)) + "번</div>" +
-        '<div class="s">' + esc(item.type || "") + " · " + esc(item.passage || "") + " 출제</div></div></div>"
+        '<div class="h"><div class="t">' + esc(vocabCatShort(item.cat)) + " " + esc(String(item.num != null ? item.num : item.no)) + "번</div>" +
+        '<div class="s">' + esc(String(item.type || "").replace(/^고급어휘\s*·\s*/, "")) + " · " + esc(item.passage || "") + " 출제</div></div></div>"
       : '<div class="item-head"><div class="no-badge">' + esc(item.no) + "</div>" +
         '<div class="h"><div class="t">' + esc(item.title || "") + "</div>" +
         '<div class="s">' + esc(item.type || "") + (item.cat === "grammar" ? " · " + item.blanks.length + "문항" : "") + "</div></div></div>";
     var q = '<div class="q-text">' + esc(item.instruction || "") + "</div>";
-    var pass = item.cat === "vocab" ? vocabPromptHTML(item) : '<div class="passage">' + passageHTML(item, mode) + "</div>";
+    var pass = isVocabCat(item.cat) ? vocabPromptHTML(item) : '<div class="passage">' + passageHTML(item, mode) + "</div>";
     var body = "";
     if (item.cat === "grammar") {
       body = head + q + pass;
@@ -905,8 +946,7 @@
   }
 
   /* 고급어휘 시험: 유형별 발문 카드(어휘 / 뜻 / 문맥 빈칸) */
-  function vocabPromptHTML(item) {
-    if (item.vtype === "context") {
+  function vocabPromptHTML(item) {    if (item.vtype === "context") {
       return '<div class="vprompt vctx"><p>' + esc(item.blanked || "") + "</p></div>";
     }
     if (item.vtype === "meaning") {
@@ -1134,7 +1174,7 @@
 
   /* ---------- quiz flow ---------- */
   function startQuiz(cat) {
-    clearDraft();
+    clearDraft(cat);
     state.cat = cat;
     state.retry = false;
     state.retryOriginScore = null;
@@ -1206,7 +1246,9 @@
   function printModal() {
     var host = $("#modalRoot");
     var opts = ['<option value="all">전체 (변형문제 4개 유형)</option>'].concat(DATA.categories.map(function (c) {
-      return '<option value="' + c.id + '"' + (state.cat === c.id ? " selected" : "") + ">" + esc(c.name) + "</option>";
+      var n = itemsByCat(c.id).length;
+      var label = c.name + (isVocabCat(c.id) ? " · " + n + "문항" : "");
+      return '<option value="' + c.id + '"' + (state.cat === c.id ? " selected" : "") + ">" + esc(label) + "</option>";
     })).join("");
     host.innerHTML = '<div class="modal" data-act="close-modal"><div class="box" data-stop="1" style="max-width:520px">' +
       '<div class="box-head"><h2>PDF 출력 / 인쇄</h2><button class="x" data-act="close-modal">✕</button></div>' +
@@ -1230,8 +1272,10 @@
     var root = $("#printRoot");
     var meta = DATA.meta || {};
     var now = new Date();
+    var scopeEl = $("#printScope");
+    var scopeName = (scopeEl && scopeEl.value && scopeEl.value !== "all") ? catMeta(scopeEl.value).name : "";
     var head = '<div class="p-head"><h1>' + esc(meta.title || (meta.school + " " + meta.subject)) + "</h1>" +
-      '<div class="sub">' + esc(meta.range) + " · " + (mode === "key" ? "해설지" : mode === "report" ? "성적표" : "학생용 문제지") + "</div>" +
+      '<div class="sub">' + esc(meta.range) + (scopeName ? " · " + esc(scopeName) : "") + " · " + (mode === "key" ? "해설지" : mode === "report" ? "성적표" : "학생용 문제지") + "</div>" +
       '<div class="p-info"><span>이름: ' + (mode === "report" ? esc(state.name || "") : "________________") + "</span>" +
       "<span>날짜: " + now.getFullYear() + "." + pad(now.getMonth() + 1) + "." + pad(now.getDate()) + "</span>" +
       "<span>출처: " + esc(meta.sourceShort || meta.source || "") + "</span></div></div>";
@@ -1257,13 +1301,13 @@
     } else {
       parts = items.map(function (it) { return printItem(it, withKey); }).join("");
     }
-    var keyTable = withKey ? answerTable(items) : "";
+    var keyTable = withKey ? answerTable(isAll ? items.filter(function (it) { return !isVocabCat(it.cat); }) : items) : "";
     root.innerHTML = '<div class="p-doc">' + head + keyTable + parts +
       '<div class="p-foot">EPIC QUIZ · ' + esc(meta.sourceShort || meta.source || "") + "</div></div>";
   }
 
   function printItem(item, withKey) {
-    if (item.cat === "vocab") return printVocabItem(item, withKey);
+    if (isVocabCat(item.cat)) return printVocabItem(item, withKey);
     var h = '<div class="p-item"><h2>[' + esc(item.no) + "] " + esc(item.title || "") + "</h2>" +
       '<div class="p-q">' + esc(item.type) + " · " + esc(item.instruction) + "</div>";
     if (item.cat === "scramble") {
@@ -1309,7 +1353,8 @@
 
   function answerTable(items) {
     var blocks = "";
-    ["grammar", "multiple", "cloze", "scramble", "vocab"].forEach(function (cid) {
+    DATA.categories.forEach(function (c) {
+      var cid = c.id;
       var group = items.filter(function (it) { return it.cat === cid; });
       if (!group.length) return;
       var cells = [];
@@ -1385,6 +1430,22 @@
   }
 
   /* ---------- admin ---------- */
+  function isVocabRec(r) { return String(r.catName || r.cat || "").indexOf("고급어휘") >= 0; }
+  /* 기록의 시험 구분: quiz(변형문제) / vocab-textbook(고급어휘·교과서 4과) / vocab-mock(고급어휘·10월 모의) */
+  function recExamKey(r) {
+    var s = String(r.catName || r.cat || "");
+    if (s.indexOf("고급어휘") < 0) return "quiz";
+    if (s.indexOf("교과서") >= 0) return "vocab-textbook";
+    if (s.indexOf("모의") >= 0) return "vocab-mock";
+    return "vocab";
+  }
+  function matchFilter(r, f) {
+    var k = recExamKey(r);
+    if (f === "vocab") return k !== "quiz";
+    if (f === "quiz") return k === "quiz";
+    if (f === "vocab-textbook" || f === "vocab-mock") return k === f;
+    return true;
+  }
   function adminModal() {
     var host = $("#modalRoot");
     if (!state.admin.ok) {
@@ -1431,17 +1492,16 @@
 
     if (tab === "records") {
       var filt = state.admin.filter || "all";
-      function isVocabRec(r) { return String(r.catName || r.cat || "").indexOf("고급어휘") >= 0; }
-      var shown = recs.filter(function (r) {
-        if (filt === "vocab") return isVocabRec(r);
-        if (filt === "quiz") return !isVocabRec(r);
-        return true;
-      });
+      var shown = recs.filter(function (r) { return matchFilter(r, filt); });
       var vn = recs.filter(isVocabRec).length;
+      var vtb = recs.filter(function (r) { return recExamKey(r) === "vocab-textbook"; }).length;
+      var vmk = recs.filter(function (r) { return recExamKey(r) === "vocab-mock"; }).length;
       out += '<div class="toolbar">' +
         '<button class="btn ' + (filt === "all" ? "primary" : "") + '" data-act="admin-filter" data-f="all">전체 ' + recs.length + '</button>' +
         '<button class="btn ' + (filt === "quiz" ? "primary" : "") + '" data-act="admin-filter" data-f="quiz">변형문제 ' + (recs.length - vn) + '</button>' +
         '<button class="btn ' + (filt === "vocab" ? "primary" : "") + '" data-act="admin-filter" data-f="vocab">고급어휘 시험 ' + vn + '</button>' +
+        '<button class="btn ' + (filt === "vocab-textbook" ? "primary" : "") + '" data-act="admin-filter" data-f="vocab-textbook">고급어휘 · 교과서 4과 ' + vtb + '</button>' +
+        '<button class="btn ' + (filt === "vocab-mock" ? "primary" : "") + '" data-act="admin-filter" data-f="vocab-mock">고급어휘 · 10월 모의 ' + vmk + '</button>' +
       "</div>";
       out += '<div class="toolbar">' +
         '<button class="btn" data-act="csv">CSV 내려받기</button>' +
@@ -1770,10 +1830,12 @@
         retryWrong();
         break;
       case "resume": {
-        if (!state.draft) break;
+        var rkey = t.getAttribute("data-key") || draftKeyOf(state.cat);
+        var rd = loadDraftFrom(rkey);
+        if (!rd) { toast("저장된 답안을 찾지 못했습니다."); render(); break; }
         var rn = (($("#nm") || {}).value || state.name || "").trim();
         var rc = (($("#cd") || {}).value || state.code || "").trim();
-        var dName = String(state.draft.name || "").trim();
+        var dName = String(rd.name || "").trim();
         if (dName && rn && dName !== rn) {
           toast("저장된 답안은 ‘" + dName + "’ 학생의 것입니다. 이름을 확인해 주세요.");
           return;
@@ -1787,10 +1849,10 @@
           if (res.status === "invalid") return;
           if (res.status === "unavailable") toast(gatePassMessage());
           if (res.status === "ok" || res.status === "unavailable") {
-            if (state.draft) restoreDraft(state.draft);
+            restoreDraft(rd);
             return;
           }
-          clearDraft();
+          clearDraft(rd.cat);
           setBlocked(BLOCK_MSG);
           render();
         });
@@ -1798,7 +1860,13 @@
       }
       case "discard-draft":
         if (window.confirm("저장된 답안을 지울까요? 되돌릴 수 없습니다.")) {
-          clearDraft();
+          var dkey = t.getAttribute("data-key");
+          if (dkey) {
+            try { localStorage.removeItem(dkey); } catch (e3) {}
+            if (state.draft && state.draft.key === dkey) state.draft = null;
+          } else {
+            clearDraft();
+          }
           render();
           toast("저장된 답안을 지웠습니다.");
         }
