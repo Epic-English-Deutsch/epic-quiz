@@ -17,7 +17,7 @@ QUIZ_DATA.items.push({
   "blanks": [
     {
       "n": 1,
-      "choices": [
+      "opts": [
         "invented",
         "inventing"
       ],
@@ -26,7 +26,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 2,
-      "choices": [
+      "opts": [
         "discovered",
         "discovering"
       ],
@@ -35,7 +35,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 3,
-      "choices": [
+      "opts": [
         "are",
         "is"
       ],
@@ -44,7 +44,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 4,
-      "choices": [
+      "opts": [
         "was",
         "were"
       ],
@@ -53,7 +53,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 5,
-      "choices": [
+      "opts": [
         "that",
         "what"
       ],
@@ -62,7 +62,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 6,
-      "choices": [
+      "opts": [
         "invented",
         "inventing"
       ],
@@ -86,7 +86,7 @@ QUIZ_DATA.items.push({
   "blanks": [
     {
       "n": 1,
-      "choices": [
+      "opts": [
         "used",
         "using"
       ],
@@ -95,7 +95,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 2,
-      "choices": [
+      "opts": [
         "designed",
         "designing"
       ],
@@ -104,7 +104,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 3,
-      "choices": [
+      "opts": [
         "used",
         "using"
       ],
@@ -113,7 +113,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 4,
-      "choices": [
+      "opts": [
         "making",
         "made"
       ],
@@ -122,7 +122,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 5,
-      "choices": [
+      "opts": [
         "positioned",
         "positioning"
       ],
@@ -131,7 +131,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 6,
-      "choices": [
+      "opts": [
         "allowing",
         "allowed"
       ],
@@ -155,7 +155,7 @@ QUIZ_DATA.items.push({
   "blanks": [
     {
       "n": 1,
-      "choices": [
+      "opts": [
         "who",
         "which"
       ],
@@ -164,7 +164,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 2,
-      "choices": [
+      "opts": [
         "themselves",
         "them"
       ],
@@ -173,7 +173,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 3,
-      "choices": [
+      "opts": [
         "who",
         "which"
       ],
@@ -182,7 +182,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 4,
-      "choices": [
+      "opts": [
         "established",
         "establishing"
       ],
@@ -191,7 +191,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 5,
-      "choices": [
+      "opts": [
         "using",
         "used"
       ],
@@ -200,7 +200,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 6,
-      "choices": [
+      "opts": [
         "expanding",
         "expanded"
       ],
@@ -224,7 +224,7 @@ QUIZ_DATA.items.push({
   "blanks": [
     {
       "n": 1,
-      "choices": [
+      "opts": [
         "to contribute",
         "contributing"
       ],
@@ -233,7 +233,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 2,
-      "choices": [
+      "opts": [
         "to receive",
         "receiving"
       ],
@@ -242,7 +242,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 3,
-      "choices": [
+      "opts": [
         "that",
         "what"
       ],
@@ -251,7 +251,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 4,
-      "choices": [
+      "opts": [
         "have",
         "has"
       ],
@@ -260,7 +260,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 5,
-      "choices": [
+      "opts": [
         "recently",
         "recent"
       ],
@@ -269,7 +269,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 6,
-      "choices": [
+      "opts": [
         "found",
         "finding"
       ],
@@ -293,7 +293,7 @@ QUIZ_DATA.items.push({
   "blanks": [
     {
       "n": 1,
-      "choices": [
+      "opts": [
         "was",
         "were"
       ],
@@ -302,7 +302,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 2,
-      "choices": [
+      "opts": [
         "to leave",
         "leaving"
       ],
@@ -311,7 +311,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 3,
-      "choices": [
+      "opts": [
         "cleaning",
         "cleaned"
       ],
@@ -320,7 +320,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 4,
-      "choices": [
+      "opts": [
         "to leave",
         "leaving"
       ],
@@ -329,7 +329,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 5,
-      "choices": [
+      "opts": [
         "called",
         "calling"
       ],
@@ -338,7 +338,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 6,
-      "choices": [
+      "opts": [
         "was",
         "were"
       ],
@@ -362,7 +362,7 @@ QUIZ_DATA.items.push({
   "blanks": [
     {
       "n": 1,
-      "choices": [
+      "opts": [
         "ourselves",
         "us"
       ],
@@ -371,7 +371,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 2,
-      "choices": [
+      "opts": [
         "to do",
         "doing"
       ],
@@ -380,7 +380,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 3,
-      "choices": [
+      "opts": [
         "are",
         "is"
       ],
@@ -389,7 +389,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 4,
-      "choices": [
+      "opts": [
         "themselves",
         "them"
       ],
@@ -398,7 +398,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 5,
-      "choices": [
+      "opts": [
         "has",
         "have"
       ],
@@ -407,7 +407,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 6,
-      "choices": [
+      "opts": [
         "to add",
         "adding"
       ],
@@ -431,7 +431,7 @@ QUIZ_DATA.items.push({
   "blanks": [
     {
       "n": 1,
-      "choices": [
+      "opts": [
         "that",
         "what"
       ],
@@ -440,7 +440,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 2,
-      "choices": [
+      "opts": [
         "hoping",
         "hoped"
       ],
@@ -449,7 +449,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 3,
-      "choices": [
+      "opts": [
         "that",
         "what"
       ],
@@ -458,7 +458,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 4,
-      "choices": [
+      "opts": [
         "themselves",
         "them"
       ],
@@ -467,7 +467,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 5,
-      "choices": [
+      "opts": [
         "playing",
         "played"
       ],
@@ -476,7 +476,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 6,
-      "choices": [
+      "opts": [
         "making",
         "made"
       ],
@@ -500,7 +500,7 @@ QUIZ_DATA.items.push({
   "blanks": [
     {
       "n": 1,
-      "choices": [
+      "opts": [
         "that",
         "what"
       ],
@@ -509,7 +509,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 2,
-      "choices": [
+      "opts": [
         "are",
         "is"
       ],
@@ -518,7 +518,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 3,
-      "choices": [
+      "opts": [
         "are",
         "is"
       ],
@@ -527,7 +527,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 4,
-      "choices": [
+      "opts": [
         "is",
         "are"
       ],
@@ -536,7 +536,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 5,
-      "choices": [
+      "opts": [
         "shaped",
         "shaping"
       ],
@@ -545,7 +545,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 6,
-      "choices": [
+      "opts": [
         "that",
         "what"
       ],
@@ -569,7 +569,7 @@ QUIZ_DATA.items.push({
   "blanks": [
     {
       "n": 1,
-      "choices": [
+      "opts": [
         "has",
         "have"
       ],
@@ -578,7 +578,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 2,
-      "choices": [
+      "opts": [
         "exposed",
         "exposing"
       ],
@@ -587,7 +587,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 3,
-      "choices": [
+      "opts": [
         "because",
         "because of"
       ],
@@ -596,7 +596,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 4,
-      "choices": [
+      "opts": [
         "to put",
         "puting"
       ],
@@ -605,7 +605,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 5,
-      "choices": [
+      "opts": [
         "is",
         "are"
       ],
@@ -614,7 +614,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 6,
-      "choices": [
+      "opts": [
         "to become",
         "becoming"
       ],
@@ -638,7 +638,7 @@ QUIZ_DATA.items.push({
   "blanks": [
     {
       "n": 1,
-      "choices": [
+      "opts": [
         "is",
         "are"
       ],
@@ -647,7 +647,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 2,
-      "choices": [
+      "opts": [
         "what",
         "that"
       ],
@@ -656,7 +656,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 3,
-      "choices": [
+      "opts": [
         "to achieve",
         "achieving"
       ],
@@ -665,7 +665,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 4,
-      "choices": [
+      "opts": [
         "pushing",
         "pushed"
       ],
@@ -674,7 +674,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 5,
-      "choices": [
+      "opts": [
         "is",
         "are"
       ],
@@ -683,7 +683,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 6,
-      "choices": [
+      "opts": [
         "is",
         "are"
       ],
@@ -707,7 +707,7 @@ QUIZ_DATA.items.push({
   "blanks": [
     {
       "n": 1,
-      "choices": [
+      "opts": [
         "who",
         "which"
       ],
@@ -716,7 +716,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 2,
-      "choices": [
+      "opts": [
         "born",
         "bearing"
       ],
@@ -725,7 +725,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 3,
-      "choices": [
+      "opts": [
         "that",
         "what"
       ],
@@ -734,7 +734,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 4,
-      "choices": [
+      "opts": [
         "using",
         "used"
       ],
@@ -743,7 +743,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 5,
-      "choices": [
+      "opts": [
         "where",
         "which"
       ],
@@ -752,7 +752,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 6,
-      "choices": [
+      "opts": [
         "which",
         "what"
       ],
@@ -776,7 +776,7 @@ QUIZ_DATA.items.push({
   "blanks": [
     {
       "n": 1,
-      "choices": [
+      "opts": [
         "are",
         "is"
       ],
@@ -785,7 +785,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 2,
-      "choices": [
+      "opts": [
         "called",
         "calling"
       ],
@@ -794,7 +794,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 3,
-      "choices": [
+      "opts": [
         "that",
         "what"
       ],
@@ -803,7 +803,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 4,
-      "choices": [
+      "opts": [
         "making",
         "made"
       ],
@@ -812,7 +812,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 5,
-      "choices": [
+      "opts": [
         "which",
         "what"
       ],
@@ -821,7 +821,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 6,
-      "choices": [
+      "opts": [
         "gained",
         "gaining"
       ],
@@ -845,7 +845,7 @@ QUIZ_DATA.items.push({
   "blanks": [
     {
       "n": 1,
-      "choices": [
+      "opts": [
         "making",
         "made"
       ],
@@ -854,7 +854,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 2,
-      "choices": [
+      "opts": [
         "taking",
         "taken"
       ],
@@ -863,7 +863,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 3,
-      "choices": [
+      "opts": [
         "is",
         "are"
       ],
@@ -872,7 +872,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 4,
-      "choices": [
+      "opts": [
         "themselves",
         "them"
       ],
@@ -881,7 +881,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 5,
-      "choices": [
+      "opts": [
         "is",
         "are"
       ],
@@ -890,7 +890,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 6,
-      "choices": [
+      "opts": [
         "what",
         "that"
       ],
@@ -914,7 +914,7 @@ QUIZ_DATA.items.push({
   "blanks": [
     {
       "n": 1,
-      "choices": [
+      "opts": [
         "based",
         "basing"
       ],
@@ -923,7 +923,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 2,
-      "choices": [
+      "opts": [
         "that",
         "what"
       ],
@@ -932,7 +932,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 3,
-      "choices": [
+      "opts": [
         "where",
         "which"
       ],
@@ -941,7 +941,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 4,
-      "choices": [
+      "opts": [
         "themselves",
         "them"
       ],
@@ -950,7 +950,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 5,
-      "choices": [
+      "opts": [
         "educated",
         "educating"
       ],
@@ -959,7 +959,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 6,
-      "choices": [
+      "opts": [
         "that",
         "what"
       ],
@@ -983,7 +983,7 @@ QUIZ_DATA.items.push({
   "blanks": [
     {
       "n": 1,
-      "choices": [
+      "opts": [
         "heard",
         "hearing"
       ],
@@ -992,7 +992,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 2,
-      "choices": [
+      "opts": [
         "is",
         "are"
       ],
@@ -1001,7 +1001,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 3,
-      "choices": [
+      "opts": [
         "heard",
         "hearing"
       ],
@@ -1010,7 +1010,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 4,
-      "choices": [
+      "opts": [
         "what",
         "that"
       ],
@@ -1019,7 +1019,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 5,
-      "choices": [
+      "opts": [
         "what",
         "that"
       ],
@@ -1028,7 +1028,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 6,
-      "choices": [
+      "opts": [
         "that",
         "what"
       ],
@@ -1052,7 +1052,7 @@ QUIZ_DATA.items.push({
   "blanks": [
     {
       "n": 1,
-      "choices": [
+      "opts": [
         "that",
         "what"
       ],
@@ -1061,7 +1061,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 2,
-      "choices": [
+      "opts": [
         "what",
         "that"
       ],
@@ -1070,7 +1070,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 3,
-      "choices": [
+      "opts": [
         "that",
         "what"
       ],
@@ -1079,7 +1079,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 4,
-      "choices": [
+      "opts": [
         "themselves",
         "them"
       ],
@@ -1088,7 +1088,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 5,
-      "choices": [
+      "opts": [
         "where",
         "which"
       ],
@@ -1097,7 +1097,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 6,
-      "choices": [
+      "opts": [
         "that",
         "what"
       ],
@@ -1121,7 +1121,7 @@ QUIZ_DATA.items.push({
   "blanks": [
     {
       "n": 1,
-      "choices": [
+      "opts": [
         "given",
         "giving"
       ],
@@ -1130,7 +1130,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 2,
-      "choices": [
+      "opts": [
         "that",
         "what"
       ],
@@ -1139,7 +1139,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 3,
-      "choices": [
+      "opts": [
         "given",
         "giving"
       ],
@@ -1148,7 +1148,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 4,
-      "choices": [
+      "opts": [
         "that",
         "what"
       ],
@@ -1157,7 +1157,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 5,
-      "choices": [
+      "opts": [
         "given",
         "giving"
       ],
@@ -1166,7 +1166,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 6,
-      "choices": [
+      "opts": [
         "that",
         "what"
       ],
@@ -1190,7 +1190,7 @@ QUIZ_DATA.items.push({
   "blanks": [
     {
       "n": 1,
-      "choices": [
+      "opts": [
         "shifting",
         "shifted"
       ],
@@ -1199,7 +1199,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 2,
-      "choices": [
+      "opts": [
         "relying",
         "relied"
       ],
@@ -1208,7 +1208,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 3,
-      "choices": [
+      "opts": [
         "themselves",
         "them"
       ],
@@ -1217,7 +1217,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 4,
-      "choices": [
+      "opts": [
         "understanding",
         "understood"
       ],
@@ -1226,7 +1226,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 5,
-      "choices": [
+      "opts": [
         "rooted",
         "rooting"
       ],
@@ -1235,7 +1235,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 6,
-      "choices": [
+      "opts": [
         "placing",
         "placed"
       ],
@@ -1259,7 +1259,7 @@ QUIZ_DATA.items.push({
   "blanks": [
     {
       "n": 1,
-      "choices": [
+      "opts": [
         "are",
         "is"
       ],
@@ -1268,7 +1268,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 2,
-      "choices": [
+      "opts": [
         "is",
         "are"
       ],
@@ -1277,7 +1277,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 3,
-      "choices": [
+      "opts": [
         "is",
         "are"
       ],
@@ -1286,7 +1286,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 4,
-      "choices": [
+      "opts": [
         "is",
         "are"
       ],
@@ -1295,7 +1295,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 5,
-      "choices": [
+      "opts": [
         "heard",
         "hearing"
       ],
@@ -1304,7 +1304,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 6,
-      "choices": [
+      "opts": [
         "made",
         "making"
       ],
@@ -1328,7 +1328,7 @@ QUIZ_DATA.items.push({
   "blanks": [
     {
       "n": 1,
-      "choices": [
+      "opts": [
         "are",
         "is"
       ],
@@ -1337,7 +1337,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 2,
-      "choices": [
+      "opts": [
         "used",
         "using"
       ],
@@ -1346,7 +1346,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 3,
-      "choices": [
+      "opts": [
         "working",
         "worked"
       ],
@@ -1355,7 +1355,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 4,
-      "choices": [
+      "opts": [
         "looking",
         "looked"
       ],
@@ -1364,7 +1364,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 5,
-      "choices": [
+      "opts": [
         "shared",
         "sharing"
       ],
@@ -1373,7 +1373,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 6,
-      "choices": [
+      "opts": [
         "looking",
         "looked"
       ],
@@ -1397,7 +1397,7 @@ QUIZ_DATA.items.push({
   "blanks": [
     {
       "n": 1,
-      "choices": [
+      "opts": [
         "were",
         "was"
       ],
@@ -1406,7 +1406,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 2,
-      "choices": [
+      "opts": [
         "repeated",
         "repeating"
       ],
@@ -1415,7 +1415,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 3,
-      "choices": [
+      "opts": [
         "repeated",
         "repeating"
       ],
@@ -1424,7 +1424,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 4,
-      "choices": [
+      "opts": [
         "repeated",
         "repeating"
       ],
@@ -1433,7 +1433,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 5,
-      "choices": [
+      "opts": [
         "found",
         "finding"
       ],
@@ -1442,7 +1442,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 6,
-      "choices": [
+      "opts": [
         "known",
         "knowing"
       ],
@@ -1466,7 +1466,7 @@ QUIZ_DATA.items.push({
   "blanks": [
     {
       "n": 1,
-      "choices": [
+      "opts": [
         "is",
         "are"
       ],
@@ -1475,7 +1475,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 2,
-      "choices": [
+      "opts": [
         "is",
         "are"
       ],
@@ -1484,7 +1484,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 3,
-      "choices": [
+      "opts": [
         "submerged",
         "submerging"
       ],
@@ -1493,7 +1493,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 4,
-      "choices": [
+      "opts": [
         "feeling",
         "felt"
       ],
@@ -1502,7 +1502,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 5,
-      "choices": [
+      "opts": [
         "that",
         "what"
       ],
@@ -1511,7 +1511,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 6,
-      "choices": [
+      "opts": [
         "required",
         "requiring"
       ],
@@ -1535,7 +1535,7 @@ QUIZ_DATA.items.push({
   "blanks": [
     {
       "n": 1,
-      "choices": [
+      "opts": [
         "found",
         "finding"
       ],
@@ -1544,7 +1544,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 2,
-      "choices": [
+      "opts": [
         "their",
         "its"
       ],
@@ -1553,7 +1553,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 3,
-      "choices": [
+      "opts": [
         "where",
         "which"
       ],
@@ -1562,7 +1562,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 4,
-      "choices": [
+      "opts": [
         "have",
         "has"
       ],
@@ -1571,7 +1571,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 5,
-      "choices": [
+      "opts": [
         "their",
         "its"
       ],
@@ -1580,7 +1580,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 6,
-      "choices": [
+      "opts": [
         "is",
         "are"
       ],
@@ -1604,7 +1604,7 @@ QUIZ_DATA.items.push({
   "blanks": [
     {
       "n": 1,
-      "choices": [
+      "opts": [
         "requiring",
         "required"
       ],
@@ -1613,7 +1613,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 2,
-      "choices": [
+      "opts": [
         "is",
         "are"
       ],
@@ -1622,7 +1622,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 3,
-      "choices": [
+      "opts": [
         "is",
         "are"
       ],
@@ -1631,7 +1631,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 4,
-      "choices": [
+      "opts": [
         "that",
         "what"
       ],
@@ -1640,7 +1640,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 5,
-      "choices": [
+      "opts": [
         "are",
         "is"
       ],
@@ -1649,7 +1649,7 @@ QUIZ_DATA.items.push({
     },
     {
       "n": 6,
-      "choices": [
+      "opts": [
         "is",
         "are"
       ],

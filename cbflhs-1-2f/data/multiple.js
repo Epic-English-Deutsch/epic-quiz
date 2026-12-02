@@ -74,7 +74,9 @@ QUIZ_DATA.items.push(
   "title": "10월 모의 18번 · 글의 순서",
   "type": "글의 순서",
   "instruction": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
-  "paragraphs": [],
+  "paragraphs": [
+    "Dear Ms. Palmer, My name is Karen Whitfield, a marketing assistant in the marketing department. As part of my efforts to contribute more to the department, I would like to receive additional training to further develop my skills. Over the last quarter, I noticed our department needs to better attract potential customers for our products online. For this reason, I’m requesting that the company cover part of my training cost. I have recently searched for training courses and found Smart Growth Training’s two-week course that focuses on digital marketing strategies. It costs $1,600, and I strongly believe it would be helpful for my current work. I hope you will consider my request positively. Sincerely, Karen Whitfield"
+  ],
   "options": [
     "(A)-(B)-(C)",
     "(B)-(A)-(C)",
@@ -416,7 +418,9 @@ QUIZ_DATA.items.push(
   "title": "10월 모의 36번 · 글의 순서",
   "type": "글의 순서",
   "instruction": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
-  "paragraphs": [],
+  "paragraphs": [
+    "All sound begins with some kind of motion, something that disturbs molecules in air, water, steel, wood, or other medium. Isaac Newton noted that light waves are colorless; the perception of color only occurs in the brain of a living organism. The same is true of sound. Thus perception of sound begins at our eardrums — before it hits our eardrums, it is nothing more than the disturbance of molecules. We can measure that disturbance with gauges and instruments, but until it hits a brain, it is not sound. You may have heard the old philosophical riddle, “If a tree falls in the forest and no one is there to hear it, does it make a sound?” No, because sound is a psychological concept, a product of brains. That tree will disturb molecules and make a mess, but if no creature hears it, no bird, fox, or human, it has not made sound."
+  ],
   "options": [
     "(A)-(B)-(C)",
     "(A)-(C)-(B)",
@@ -504,7 +508,9 @@ QUIZ_DATA.items.push(
   "title": "10월 모의 39번 · 글의 순서",
   "type": "글의 순서",
   "instruction": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
-  "paragraphs": [],
+  "paragraphs": [
+    "The human body on the Earth’s surface experiences constant air pressure equal to 16-18 tons per square meter of its body surface. However, this pressure is not felt because external pressure is balanced by internal pressure in the lungs and air cavities of the body. During dives, in addition to atmospheric pressure, the pressure of the water also acts on the human body. When submerged underwater, to avoid feeling the pressure of the surrounding environment, it is necessary to maintain the condition of equal external and internal pressure. To achieve this, air or a breathing mixture is supplied to the diver under pressure equal to the pressure applied by the surrounding water. Water pressure increases proportionally with depth. It increases by 1 bar for every 10 meters. It follows that a diver at a depth of 10 meters experiences a pressure of 2 bar, and to stabilize pressure, the supply of a breathing mixture under a pressure of 2 atmospheres is required."
+  ],
   "options": [
     "(A)-(B)-(C)",
     "(B)-(A)-(C)",

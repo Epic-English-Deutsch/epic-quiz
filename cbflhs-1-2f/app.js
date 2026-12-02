@@ -207,7 +207,8 @@
       item.blanks.forEach(function (b) {
         var idx = [0, 1];
         shuffle(idx, rand);
-        var opts = idx.map(function (i) { return b.opts[i]; });
+        var sourceOpts = b.opts || b.choices || [];
+        var opts = idx.map(function (i) { return sourceOpts[i]; });
         b.opts = opts;
         b.answer = idx.indexOf(b.answer);
       });
