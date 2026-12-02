@@ -1,525 +1,1661 @@
-/* 빈칸 양자택일 (어법) — 지문당 6빈칸 */
-QUIZ_DATA.items.push(
-{
-  id: "gT1",
-  cat: "grammar",
-  no: "T1",
-  num: 1,
-  title: "교과서 4과 89~93쪽 · 종이 현미경 Science for All",
-  type: "어법 양자택일",
-  instruction: "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
-  paragraphs: [
-    "Microscopes have constituted an indispensable instrument for science for over four centuries. Had microscopes not {{1}}, we might never have {{2}} bacteria or the microscopic architectures of living organisms. In certain regions of the world, however, even rudimentary light microscopes remain {{3}} owing to their expense. It was the Foldscope {{4}} Manu Prakash and Jim Cybulski proffered as a remedy for this predicament. The Foldscope, a paper microscope they devised, attained formidable magnification {{5}} less than a dollar in components. “The ambition has been to render science accessible to everybody,” remarked Prakash.",
-    "While investigating methods for detecting infectious diseases in Thailand in 2011, Prakash encountered a costly microscope that had been intended for malaria testing but lay unused. Malaria claims over half a million lives annually, so prompt diagnosis is indispensable to curbing its transmission. Why, then, was the microscope left idle?",
-    "Prakash discovered several reasons. The device was cumbersome and awkward to transport, {{6}} training to operate, and proved difficult to maintain. Being a fragile and expensive apparatus, it made even seasoned laboratory workers uneasy about handling it. Prakash began to ponder: an inexpensive, robust microscope could salvage thousands of lives. Having returned to Stanford University, where he held a professorship, he started to contemplate the concept.",
-    "It was not until he encountered Jim Cybulski that his vision of an affordable and accessible microscope began to materialize. A graduate student at Stanford, Cybulski was seeking ways to apply his engineering background to effect a difference in the real world. Upon hearing Prakash’s vision, Cybulski swiftly grasped its potential and was eager to contribute.",
-    "For a microscope to function properly, it must satisfy certain minimal specifications. These encompass an eyepiece, a tube through which the observer peers, and a lens for magnification. The instrument must likewise possess a component capable of holding a specimen and shifting it from side to side to survey different regions of the specimen. Furthermore, a mechanism for bringing the specimen into focus, usually achieved by moving it nearer to or farther from the lens, is required. Finally, a light source is needed to illuminate the specimen.",
-    "An ideal microscope would be constructed from the finest materials and mechanisms for each component. Such an instrument, however, would presumably prove prohibitively expensive. Conversely, an inexpensive microscope may fail to deliver high performance. Prakash and Cybulski experimented with assorted designs and materials in order to arrive at a workable compromise. Whereas many manufacturers might have settled for a middle ground between these two extremes, Prakash and Cybulski were resolved to design a microscope that was both inexpensive and high-performing while remaining accessible to all.",
-    "Having drafted assorted designs on paper, Prakash and Cybulski realized that paper could serve as an excellent medium for their microscope. It was inexpensive, readily cut and folded with precision, and widely obtainable. They confronted numerous obstacles in their attempts to refine the design. Ultimately, they settled upon waterproof cardboard paper fitted with a small glass ball lens and christened their invention the Foldscope.",
-    "The Foldscope yields a magnification of 140 times, rendering it capable of scrutinizing blood cells, bacteria, and single-celled organisms. It is astonishingly portable, weighs a mere 8 grams, slips easily into a pocket, and requires no external power source. Moreover, the Foldscope is engineered to endure, capable of surviving a three-story fall. Its utility is further augmented by its compatibility with phone cameras, permitting users to capture photographs and record images of the specimen. It is likewise feasible to project a high-resolution image onto a wall using the phone light. It comes as no surprise that over 1.8 million Foldscopes have been disseminated across more than 160 countries, rendering it an invaluable instrument for scientists worldwide.",
-    "The Foldscope has been employed for diverse purposes beyond malaria diagnosis. In Nigeria, it has likewise proven instrumental in exposing counterfeit antimalarial drugs. Such drugs account for over 100,000 deaths annually in sub-Saharan Africa, chiefly among children under five. Once crushed into powder and inspected under a Foldscope, authentic drugs appear as uniform particles, whereas counterfeit drugs appear as mere powder. Furthermore, more than 400 scientific papers have been published drawing upon Foldscope data, and roughly 1,200 projects are presently underway in India. In the United States, Foldscope programs in public libraries have acquainted numerous children with the marvels of science. Had Prakash and Cybulski abandoned their idea of the Foldscope, none of these achievements could have materialized.",
-    "As billions of people lack access to health care and thousands of preventable deaths occur, science is assuming a pivotal role in devising solutions to these challenges. Instruments like the Foldscope, which render science accessible to everyone, are growing increasingly vital.",
+/* 빈칸 양자택일 (어법) — 원문 기준 새 문항 (지문당 6빈칸) */
+QUIZ_DATA.items.push({
+  "id": "gT1",
+  "cat": "grammar",
+  "no": "T1",
+  "num": 1,
+  "title": "교과서 4과 89~93쪽 · 종이 현미경 Science for All",
+  "type": "어법 양자택일",
+  "instruction": "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
+  "paragraphs": [
+    "Microscopes have been an essential tool for science for over 400 years. If microscopes had not been {{1}}, we might not have {{2}} bacteria or the microscopic structures of living organisms. In certain areas of the world, however, even basic light microscopes {{3}} not accessible due to their cost. It {{4}} the Foldscope {{5}} Manu Prakash and Jim Cybulski presented as a solution to the problem. The Foldscope, a paper microscope they {{6}}, achieved powerful magnification, and cost less than a dollar in parts. “The idea has been to make science accessible to everybody,” said Prakash.",
+    "While researching methods for identifying infectious diseases in Thailand in 2011, Prakash came across an expensive microscope that was meant for malaria testing but was unused. Malaria takes over half a million lives annually, so early diagnosis is crucial in preventing its spread. But then, why was the microscope sitting unused?\n\nPrakash found that there were multiple reasons. The microscope was bulky and awkward to transport, required training to operate, and was difficult to maintain. As it was a delicate and expensive instrument, even trained lab workers felt nervous about using it. Prakash began wondering. A cheap, strong microscope could save thousands of lives. After he returned to Stanford University, where he was a professor, he started to reflect on the idea.\n\nIt was not until he met Jim Cybulski that his idea of an affordable and accessible microscope began to take shape. A graduate student at Stanford, Cybulski was looking for ways to apply his engineering background to make a difference in the real world. After hearing Prakash’s vision, Cybulski quickly recognized its potential and was eager to contribute.",
+    "For a microscope to function properly, it must meet certain minimum requirements. These include an eyepiece, a tube through which the viewer looks, and a lens for magnification. The microscope must also have a component that can hold a specimen and move from side to side to explore different areas of the specimen. Furthermore, a mechanism to bring the specimen into focus, usually accomplished by moving it closer to or farther from the lens, is necessary. Finally, a light source is required to illuminate the specimen.\n\nAn ideal microscope would be made with the best performing materials and mechanisms for each component. However, such a microscope would likely be enormously expensive. On the other hand, a cheap microscope may not be able to deliver high performance. Prakash and Cybulski experimented with various designs and materials in order to find a suitable compromise. While many manufacturers might have settled for a middle ground between these two extremes, Prakash and Cybulski were determined to create a microscope that was both inexpensive and high-performing, while remaining accessible to all.",
+    "After drawing various designs on paper, Prakash and Cybulski realized that paper could be an excellent medium for their microscope. It was cheap, easy to cut and fold with precision, and widely available. They faced many challenges during their attempts to develop the perfect design. Ultimately, they settled on waterproof cardboard paper with a small glass ball lens and named their invention the Foldscope.\n\nThe Foldscope provides a magnification of 140 times, making it capable of examining blood cells, bacteria, and single-celled organisms. It is incredibly portable, weighs just 8 grams, fits easily in a pocket, and requires no external power source. Moreover, the Foldscope is built to last, capable of surviving a three-story fall. Its usefulness is further enhanced by its compatibility with phone cameras, allowing users to take pictures and record images of the specimen. It is also possible to project a high-resolution image on a wall using the phone light. It is no surprise that over 1.8 million Foldscopes have been distributed in over 160 countries, making it an invaluable tool for scientists worldwide.",
+    "The Foldscope has been utilized for various purposes beyond malaria diagnosis. In Nigeria, it has also been instrumental in detecting fake antimalarial drugs. The drugs are responsible for over 100,000 deaths annually in sub-Saharan Africa, mostly among children under five. When crushed into powder and examined under a Foldscope, real drugs appear as uniform particles, while fake drugs appear as mere powder. Furthermore, over 400 scientific papers have been published using Foldscope data, and around 1,200 projects are currently in progress in India. In the United States, Foldscope programs in public libraries have introduced many children to the wonders of science. If Prakash and Cybulski had given up on their idea of the Foldscope, these achievements could not have occurred.\n\nAs billions of people lack access to health care and thousands of preventable deaths occur, science is playing a crucial role in finding solutions to these challenges. Tools like the Foldscope, which make science accessible to everyone, are becoming increasingly important."
   ],
-  blanks: [
-    { n: 1, opts: ["been devised", "be devised"], answer: 0, why: "「Had + 주어 + p.p. ~」로 시작하는 가정법 과거완료 도치 구문입니다. 주어 microscopes가 ‘발명되는’ 대상이므로 수동태 been devised가 맞습니다. 원문 invented → 변형 devised(고안하다)." },
-    { n: 2, opts: ["identified", "identify"], answer: 0, why: "조동사 might 뒤에 「have + p.p.」가 와서 과거 사실에 대한 추측(…했을지도 모른다)을 나타냅니다. 원문 discovered → 변형 identified(found out)." },
-    { n: 3, opts: ["inaccessible", "inaccessibly"], answer: 0, why: "remain 뒤에는 주격 보어로 형용사가 와야 합니다. 원문 「not accessible」 → 변형 inaccessible(접근할 수 없는)로 어휘를 한 단계 올렸습니다." },
-    { n: 4, opts: ["that", "what"], answer: 0, why: "「It was + 강조 대상 + that ~」의 강조 구문(분열문)이므로 관계대명사 what이 아니라 that을 씁니다. 원문 presented → 변형 proffered(제시했다)." },
-    { n: 5, opts: ["while costing", "while costed"], answer: 0, why: "주어 The Foldscope와 능동 관계이므로 「while + 현재분사」의 분사구문을 씁니다. cost의 과거분사는 costed가 아닙니다. 원문 achieved → 변형 attained, powerful → formidable." },
-    { n: 6, opts: ["demanded", "demanding"], answer: 0, why: "and로 연결된 세 동사구(was ~, demanded ~, proved ~)의 병렬 구조이므로 정동사 demanded가 맞습니다. 원문 required → 변형 demanded, bulky → cumbersome." },
+  "blanks": [
+    {
+      "n": 1,
+      "choices": [
+        "invented",
+        "inventing"
+      ],
+      "answer": 0,
+      "why": "수동 관계(또는 완료형)이므로 과거분사(p.p.) 형태가 알맞습니다."
+    },
+    {
+      "n": 2,
+      "choices": [
+        "discovered",
+        "discovering"
+      ],
+      "answer": 0,
+      "why": "수동 관계(또는 완료형)이므로 과거분사(p.p.) 형태가 알맞습니다."
+    },
+    {
+      "n": 3,
+      "choices": [
+        "are",
+        "is"
+      ],
+      "answer": 0,
+      "why": "주어와 동사의 수일치를 확인해야 하는 자리입니다."
+    },
+    {
+      "n": 4,
+      "choices": [
+        "was",
+        "were"
+      ],
+      "answer": 0,
+      "why": "주어의 수에 일치하는 be동사를 써야 합니다."
+    },
+    {
+      "n": 5,
+      "choices": [
+        "that",
+        "what"
+      ],
+      "answer": 0,
+      "why": "선행사 또는 접속사 자리이므로 관계대명사 what이 아니라 that이 알맞습니다."
+    },
+    {
+      "n": 6,
+      "choices": [
+        "invented",
+        "inventing"
+      ],
+      "answer": 0,
+      "why": "수동 관계(또는 완료형)이므로 과거분사(p.p.) 형태가 알맞습니다."
+    }
+  ]
+});
+
+QUIZ_DATA.items.push({
+  "id": "gT2",
+  "cat": "grammar",
+  "no": "T2",
+  "num": 2,
+  "title": "교과서 4과 95쪽 · 석빙고 Seokbinggo",
+  "type": "어법 양자택일",
+  "instruction": "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
+  "paragraphs": [
+    "Nowadays, it is easy to get ice by simply opening the refrigerator, but ice was extremely scarce in the past. To store ice, people {{1}} Seokbinggo, a stone storage freezer {{2}} to keep ice from melting for a long period. There are still some Seokbinggos remaining in South Korea.\n\nThere were some scientific principles {{3}} in the design and construction of Seokbinggo. Around half of each Seokbinggo was constructed below the surface of the earth, {{4}} it possible to maintain a lower temperature. Moreover, the entrance of Seokbinggo is {{5}} to face the wind, {{6}} the natural air current to enter. In the past, Seokbinggo improved the lives of many people thanks to the implementation of basic scientific principles."
   ],
-  summary: "값비싼 현미경 대신 종이로 만든 Foldscope를 개발해 과학을 모든 사람의 것으로 만든 Prakash와 Cybulski의 이야기. 핵심 어휘를 고급 어휘로 바꾸어 출제했다(예: essential → indispensable, invented → devised, cheap → inexpensive)."
-},
-{
-  id: "gT2",
-  cat: "grammar",
-  no: "T2",
-  num: 2,
-  title: "교과서 4과 95쪽 · 석빙고 Seokbinggo",
-  type: "어법 양자택일",
-  instruction: "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
-  paragraphs: [
-    "Nowadays, ice is easily obtained simply by opening a refrigerator, yet ice was {{1}} scarce in the past. To preserve ice, people {{2}} Seokbinggo, a stone storage freezer engineered {{3}} ice from melting over extended periods. Several Seokbinggos still survive in South Korea.",
-    "Scientific principles underpinned the design and construction of Seokbinggo. Roughly half of each structure {{4}} built beneath the surface of the earth, which made {{5}} possible to sustain a lower temperature. Moreover, the entrance of Seokbinggo is {{6}} to face the wind, permitting natural air currents to enter. In the past, Seokbinggo enhanced the lives of many people through the application of elementary scientific principles.",
+  "blanks": [
+    {
+      "n": 1,
+      "choices": [
+        "used",
+        "using"
+      ],
+      "answer": 0,
+      "why": "수동 관계(또는 완료형)이므로 과거분사(p.p.) 형태가 알맞습니다."
+    },
+    {
+      "n": 2,
+      "choices": [
+        "designed",
+        "designing"
+      ],
+      "answer": 0,
+      "why": "수동 관계(또는 완료형)이므로 과거분사(p.p.) 형태가 알맞습니다."
+    },
+    {
+      "n": 3,
+      "choices": [
+        "used",
+        "using"
+      ],
+      "answer": 0,
+      "why": "수동 관계(또는 완료형)이므로 과거분사(p.p.) 형태가 알맞습니다."
+    },
+    {
+      "n": 4,
+      "choices": [
+        "making",
+        "made"
+      ],
+      "answer": 0,
+      "why": "능동 관계의 현재분사/동명사 자리이므로 과거분사가 아니라 ~ing 형태가 맞습니다."
+    },
+    {
+      "n": 5,
+      "choices": [
+        "positioned",
+        "positioning"
+      ],
+      "answer": 0,
+      "why": "수동 관계(또는 완료형)이므로 과거분사(p.p.) 형태가 알맞습니다."
+    },
+    {
+      "n": 6,
+      "choices": [
+        "allowing",
+        "allowed"
+      ],
+      "answer": 0,
+      "why": "능동 관계의 현재분사/동명사 자리이므로 과거분사가 아니라 ~ing 형태가 맞습니다."
+    }
+  ]
+});
+
+QUIZ_DATA.items.push({
+  "id": "gT3",
+  "cat": "grammar",
+  "no": "T3",
+  "num": 3,
+  "title": "교과서 4과 96쪽 · Helping Hands",
+  "type": "어법 양자택일",
+  "instruction": "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
+  "paragraphs": [
+    "Whenever a new technology emerges, there are people {{1}} want to use it for the benefit of the community rather than just for {{2}}. When 3D printing began to be more affordable, some scientists and engineers wanted to use this technology to create artificial arms and legs for people {{3}} could not afford to buy the traditional ones. In 2014, a global community of volunteers was {{4}} for this purpose. They create artificial hands and arms for children and adults at a very low cost. They also allow anyone to access their website and download the codes for free to create hands and arms on their own {{5}} 3D printing technology. They provide resources and training, too. Scientists’ efforts to use science and technology for the benefit of people are now {{6}} to include animals. Recently they have used 3D printing technology to design artificial legs for animals."
   ],
-  blanks: [
-    { n: 1, opts: ["exceedingly", "exceeded"], answer: 0, why: "scarce(부족한)를 수식하는 부사가 필요합니다. 원문 extremely → 변형 exceedingly." },
-    { n: 2, opts: ["resorted to", "resorted in"], answer: 0, why: "「resort to + 명사(~에 의지하다)」로 전치사 to를 씁니다. 원문 used → 변형 resorted to." },
-    { n: 3, opts: ["to prevent", "preventing"], answer: 0, why: "「be engineered to + 동사원형(~하도록 설계되다)」이므로 to부정사가 맞습니다. 원문 designed to keep ~ from → 변형 engineered to prevent ~ from." },
-    { n: 4, opts: ["was", "were"], answer: 0, why: "주어 중심은 half(단수 취급)이므로 단수 동사 was가 맞습니다." },
-    { n: 5, opts: ["it", "that"], answer: 0, why: "to부정사를 진목적어로 받는 가목적어 it이 필요합니다(「make it possible to ~」)." },
-    { n: 6, opts: ["oriented", "orienting"], answer: 0, why: "entrance는 ‘바람을 향하도록 배치되는’ 대상이므로 수동태(과거분사) oriented가 맞습니다. 원문 positioned → 변형 oriented." },
+  "blanks": [
+    {
+      "n": 1,
+      "choices": [
+        "who",
+        "which"
+      ],
+      "answer": 0,
+      "why": "선행사가 사람이므로 관계대명사 which가 아니라 who가 알맞습니다."
+    },
+    {
+      "n": 2,
+      "choices": [
+        "themselves",
+        "them"
+      ],
+      "answer": 0,
+      "why": "주어와 목적어가 같은 대상을 가리키므로 재귀대명사가 알맞습니다."
+    },
+    {
+      "n": 3,
+      "choices": [
+        "who",
+        "which"
+      ],
+      "answer": 0,
+      "why": "선행사가 사람이므로 관계대명사 which가 아니라 who가 알맞습니다."
+    },
+    {
+      "n": 4,
+      "choices": [
+        "established",
+        "establishing"
+      ],
+      "answer": 0,
+      "why": "수동 관계(또는 완료형)이므로 과거분사(p.p.) 형태가 알맞습니다."
+    },
+    {
+      "n": 5,
+      "choices": [
+        "using",
+        "used"
+      ],
+      "answer": 0,
+      "why": "능동 관계의 현재분사/동명사 자리이므로 과거분사가 아니라 ~ing 형태가 맞습니다."
+    },
+    {
+      "n": 6,
+      "choices": [
+        "expanding",
+        "expanded"
+      ],
+      "answer": 0,
+      "why": "능동 관계의 현재분사/동명사 자리이므로 과거분사가 아니라 ~ing 형태가 맞습니다."
+    }
+  ]
+});
+
+QUIZ_DATA.items.push({
+  "id": "g18",
+  "cat": "grammar",
+  "no": "18",
+  "num": 4,
+  "title": "18번 · 연수 비용 지원 요청",
+  "type": "어법 양자택일",
+  "instruction": "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
+  "paragraphs": [
+    "Dear Ms. Palmer, My name is Karen Whitfield, a marketing assistant in the marketing department. As part of my efforts {{1}} more to the department, I would like {{2}} additional training to further develop my skills. Over the last quarter, I noticed our department needs to better attract potential customers for our products online. For this reason, I’m requesting {{3}} the company cover part of my training cost. I {{4}} {{5}} searched for training courses and {{6}} Smart Growth Training’s two-week course that focuses on digital marketing strategies. It costs $1,600, and I strongly believe it would be helpful for my current work. I hope you will consider my request positively. Sincerely, Karen Whitfield"
   ],
-  summary: "얼음을 오래 저장하기 위해 땅속에 절반을 묻고 입구를 바람 방향으로 낸 석빙고에 담긴 과학 원리. 핵심 어휘를 고급 어휘로 바꾸어 출제했다(예: store → preserve, keep … from melting → prevent … from melting, improved → enhanced)."
-},
-{
-  id: "gT3",
-  cat: "grammar",
-  no: "T3",
-  num: 3,
-  title: "교과서 4과 96쪽 · Helping Hands",
-  type: "어법 양자택일",
-  instruction: "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
-  paragraphs: [
-    "Whenever a novel technology {{1}}, some individuals seek to {{2}} it for the welfare of the community rather than for their own gain. When 3D printing grew more affordable, certain scientists and engineers wished to deploy the technology to fabricate artificial arms and legs for those {{3}} conventional prosthetics. In 2014, a global community of volunteers was {{4}} for this purpose. They manufacture artificial hands and arms for children and adults at minimal cost. They also permit anyone {{5}} their website and download the codes free of charge in order to fabricate hands and arms independently using 3D printing technology. They furnish resources and training as well. Scientists’ endeavors to employ science and technology for the benefit of people are now {{6}} to encompass animals. Recently they have utilized 3D printing technology to design artificial legs for animals.",
+  "blanks": [
+    {
+      "n": 1,
+      "choices": [
+        "to contribute",
+        "contributing"
+      ],
+      "answer": 0,
+      "why": "문맥상 to부정사 자리가 알맞습니다."
+    },
+    {
+      "n": 2,
+      "choices": [
+        "to receive",
+        "receiving"
+      ],
+      "answer": 0,
+      "why": "문맥상 to부정사 자리가 알맞습니다."
+    },
+    {
+      "n": 3,
+      "choices": [
+        "that",
+        "what"
+      ],
+      "answer": 0,
+      "why": "선행사 또는 접속사 자리이므로 관계대명사 what이 아니라 that이 알맞습니다."
+    },
+    {
+      "n": 4,
+      "choices": [
+        "have",
+        "has"
+      ],
+      "answer": 0,
+      "why": "주어의 단·복수에 따른 동사 수일치 자리입니다."
+    },
+    {
+      "n": 5,
+      "choices": [
+        "recently",
+        "recent"
+      ],
+      "answer": 0,
+      "why": "동사·형용사 또는 문장 전체를 수식하는 부사 자리입니다."
+    },
+    {
+      "n": 6,
+      "choices": [
+        "found",
+        "finding"
+      ],
+      "answer": 0,
+      "why": "수동 관계(또는 완료형)이므로 과거분사(p.p.) 형태가 알맞습니다."
+    }
+  ]
+});
+
+QUIZ_DATA.items.push({
+  "id": "g19",
+  "cat": "grammar",
+  "no": "19",
+  "num": 5,
+  "title": "19번 · 여름방학 첫날의 심경 변화",
+  "type": "어법 양자택일",
+  "instruction": "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
+  "paragraphs": [
+    "It {{1}} the last day of school before summer vacation. After months of quizzes and assignments, I couldn’t wait {{2}} everything behind. Could anything be sweeter? I practically danced while {{3}} out my locker, and nothing could ruin my mood. As I zipped up my backpack, ready {{4}}, my science teacher, Mr. Manta, {{5}} me aside. “Rafe,” he said, “you haven’t turned in your final lab report, despite all my warnings this past month.” The words hit me like cold water. He {{6}} right, but I totally forgot about it. “To make up for it, you must attend summer school,” he added. Instead of lazy mornings and endless free time, I’d be spending my vacation at a lab table — the last thing I wanted to do with my precious summer. excited →disappointed satisfied →jealous nervous →pleased frustrated →hopeful indifferent →worried"
   ],
-  blanks: [
-    { n: 1, opts: ["emerges", "emerge"], answer: 0, why: "주어 a novel technology가 단수이므로 단수 동사 emerges가 맞습니다. 원문 a new technology → 변형 a novel technology." },
-    { n: 2, opts: ["harness", "harnesses"], answer: 0, why: "「seek to + 동사원형」이므로 원형 harness가 맞습니다. 원문 use → 변형 harness(활용하다)." },
-    { n: 3, opts: ["unable to purchase", "unable purchasing"], answer: 0, why: "「be unable to + 동사원형」에서 to부정사가 필요합니다. 원문 cannot afford to buy → 변형 unable to purchase." },
-    { n: 4, opts: ["founded", "founding"], answer: 0, why: "community는 ‘설립되는’ 대상이므로 수동태 was founded가 맞습니다. 원문 was established → 변형 was founded." },
-    { n: 5, opts: ["to visit", "visiting"], answer: 0, why: "「permit + 목적어 + to부정사(~가 …하도록 허락하다)」 구문입니다. 원문 allow anyone to access → 변형 permit anyone to visit." },
-    { n: 6, opts: ["extending", "extended"], answer: 0, why: "are now와 함께 진행 중인 확장을 나타내므로 현재분사 extending이 맞습니다. 원문 are now expanding → 변형 are now extending, include → encompass." },
+  "blanks": [
+    {
+      "n": 1,
+      "choices": [
+        "was",
+        "were"
+      ],
+      "answer": 0,
+      "why": "주어의 수에 일치하는 be동사를 써야 합니다."
+    },
+    {
+      "n": 2,
+      "choices": [
+        "to leave",
+        "leaving"
+      ],
+      "answer": 0,
+      "why": "문맥상 to부정사 자리가 알맞습니다."
+    },
+    {
+      "n": 3,
+      "choices": [
+        "cleaning",
+        "cleaned"
+      ],
+      "answer": 0,
+      "why": "능동 관계의 현재분사/동명사 자리이므로 과거분사가 아니라 ~ing 형태가 맞습니다."
+    },
+    {
+      "n": 4,
+      "choices": [
+        "to leave",
+        "leaving"
+      ],
+      "answer": 0,
+      "why": "문맥상 to부정사 자리가 알맞습니다."
+    },
+    {
+      "n": 5,
+      "choices": [
+        "called",
+        "calling"
+      ],
+      "answer": 0,
+      "why": "수동 관계(또는 완료형)이므로 과거분사(p.p.) 형태가 알맞습니다."
+    },
+    {
+      "n": 6,
+      "choices": [
+        "was",
+        "were"
+      ],
+      "answer": 0,
+      "why": "주어의 수에 일치하는 be동사를 써야 합니다."
+    }
+  ]
+});
+
+QUIZ_DATA.items.push({
+  "id": "g20",
+  "cat": "grammar",
+  "no": "20",
+  "num": 6,
+  "title": "20번 · 세계 시민 정체성",
+  "type": "어법 양자택일",
+  "instruction": "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
+  "paragraphs": [
+    "We might not think of {{1}} as global citizens yet, but it’s both necessary and possible {{2}} so. Some people {{3}} skeptical about the idea of global citizenship, but for most of human history, people didn’t think of {{4}} as citizens of nation-states. After all, for most of human history, nation-states didn’t exist. The rise of nation-states over the last few centuries {{5}} led people {{6}} state citizenship to other identities, such as family, people group, or religion. Given the connections between people around the world and the common challenges we face, we need to layer global citizenship on to these other identities. This doesn’t mean that global citizenship replaces these other identities. There’s not a single story about our identities. Instead, it’s precisely because we have obligations to our families, those in our community, and those around the world."
   ],
-  summary: "3D 프린팅으로 값비싼 의수를 살 수 없는 사람들을 위해 저렴한 의수를 만드는 세계 자원봉사 공동체와, 그 기술이 동물에게까지 확장되는 흐름. 핵심 어휘를 고급 어휘로 바꾸어 출제했다(예: create → fabricate, allow → permit, provide → furnish)."
-},
-{
-  id: "g18",
-  cat: "grammar",
-  no: "18",
-  num: 4,
-  title: "18번 · 연수 비용 지원 요청",
-  type: "어법 양자택일",
-  instruction: "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
-  paragraphs: [
-    "Dear Ms. Palmer, my name is Karen Whitfield, and I am a marketing assistant in the marketing department.",
-    "As part of my endeavors to contribute more substantially to the department, I would like {{1}} additional training to further hone my skills. Over the last quarter, I have observed {{2}} our department must attract potential customers for our products online more effectively. For this reason, I am requesting that the company {{3}} part of my training cost. I have recently browsed training courses and identified Smart Growth Training’s two-week course, {{4}} concentrates on digital marketing strategies. It costs $1,600, and I firmly believe it {{5}} beneficial to my current work. I hope you will consider my request {{6}}.",
+  "blanks": [
+    {
+      "n": 1,
+      "choices": [
+        "ourselves",
+        "us"
+      ],
+      "answer": 0,
+      "why": "주어와 목적어가 같은 대상을 가리키므로 재귀대명사가 알맞습니다."
+    },
+    {
+      "n": 2,
+      "choices": [
+        "to do",
+        "doing"
+      ],
+      "answer": 0,
+      "why": "문맥상 to부정사 자리가 알맞습니다."
+    },
+    {
+      "n": 3,
+      "choices": [
+        "are",
+        "is"
+      ],
+      "answer": 0,
+      "why": "주어와 동사의 수일치를 확인해야 하는 자리입니다."
+    },
+    {
+      "n": 4,
+      "choices": [
+        "themselves",
+        "them"
+      ],
+      "answer": 0,
+      "why": "주어와 목적어가 같은 대상을 가리키므로 재귀대명사가 알맞습니다."
+    },
+    {
+      "n": 5,
+      "choices": [
+        "has",
+        "have"
+      ],
+      "answer": 0,
+      "why": "주어의 단·복수에 따른 동사 수일치 자리입니다."
+    },
+    {
+      "n": 6,
+      "choices": [
+        "to add",
+        "adding"
+      ],
+      "answer": 0,
+      "why": "문맥상 to부정사 자리가 알맞습니다."
+    }
+  ]
+});
+
+QUIZ_DATA.items.push({
+  "id": "g21",
+  "cat": "grammar",
+  "no": "21",
+  "num": 7,
+  "title": "21번 · 커리어와 타이타닉 갑판 의자",
+  "type": "어법 양자택일",
+  "instruction": "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
+  "paragraphs": [
+    "Among unsatisfied professionals, there’s a repeating theme — the belief {{1}} someday (a mysterious day in the future) things will miraculously change and they’ll stumble into the perfect job or career. At the same time, they (typically) do little to meaningfully alter their current situation. They don’t like their job, so what do they do? They head to job boards and search for roles with a similar job title, {{2}} {{3}} the universe will sprinkle a bit of magic on their career if they just hit the refresh button in a different department or company. Efforts like this make professionals feel like they are doing something, when really they’re just setting {{4}} up to take a new role and quickly become just as disenchanted as they were before. It’s like rearranging deck chairs on the Titanic. You’ve got to completely switch up your approach. If you keep {{5}} the same game, you’ll win the same prizes. {{6}} useless actions that fail to improve an unsatisfactory career pushing oneself to stay competent in a changing job market keeping the current satisfactory office environment as it is following others instead of pursuing the career they want maintaining career stability despite workplace challenges"
   ],
-  blanks: [
-    { n: 1, opts: ["to undertake", "undertaking"], answer: 0, why: "「would like to + 동사원형」이므로 to부정사가 맞습니다. 원문 receive → 변형 undertake." },
-    { n: 2, opts: ["that", "what"], answer: 0, why: "앞의 타동사 observed의 목적어로 완전한 절이 이어지므로 접속사 that이 필요합니다." },
-    { n: 3, opts: ["defray", "defrays"], answer: 0, why: "「request that + 주어 + (should) + 동사원형」의 가정법 현재 구문이므로 원형 defray가 맞습니다. 원문 cover → 변형 defray(비용을 부담하다)." },
-    { n: 4, opts: ["which", "what"], answer: 0, why: "앞의 명사 course를 선행사로 하는 계속적 관계대명사 which가 필요합니다. 원문 focuses on → 변형 concentrates on." },
-    { n: 5, opts: ["would prove", "will proved"], answer: 0, why: "조동사 would 뒤에는 동사원형이 와야 하므로 would prove가 맞습니다. 원문 would be helpful → 변형 would prove beneficial." },
-    { n: 6, opts: ["favorably", "favorable"], answer: 0, why: "동사 consider를 수식하는 부사 favorably가 필요합니다. 원문 consider ~ positively → 변형 favorably." },
+  "blanks": [
+    {
+      "n": 1,
+      "choices": [
+        "that",
+        "what"
+      ],
+      "answer": 0,
+      "why": "선행사 또는 접속사 자리이므로 관계대명사 what이 아니라 that이 알맞습니다."
+    },
+    {
+      "n": 2,
+      "choices": [
+        "hoping",
+        "hoped"
+      ],
+      "answer": 0,
+      "why": "능동 관계의 현재분사/동명사 자리이므로 과거분사가 아니라 ~ing 형태가 맞습니다."
+    },
+    {
+      "n": 3,
+      "choices": [
+        "that",
+        "what"
+      ],
+      "answer": 0,
+      "why": "선행사 또는 접속사 자리이므로 관계대명사 what이 아니라 that이 알맞습니다."
+    },
+    {
+      "n": 4,
+      "choices": [
+        "themselves",
+        "them"
+      ],
+      "answer": 0,
+      "why": "주어와 목적어가 같은 대상을 가리키므로 재귀대명사가 알맞습니다."
+    },
+    {
+      "n": 5,
+      "choices": [
+        "playing",
+        "played"
+      ],
+      "answer": 0,
+      "why": "능동 관계의 현재분사/동명사 자리이므로 과거분사가 아니라 ~ing 형태가 맞습니다."
+    },
+    {
+      "n": 6,
+      "choices": [
+        "making",
+        "made"
+      ],
+      "answer": 0,
+      "why": "능동 관계의 현재분사/동명사 자리이므로 과거분사가 아니라 ~ing 형태가 맞습니다."
+    }
+  ]
+});
+
+QUIZ_DATA.items.push({
+  "id": "g22",
+  "cat": "grammar",
+  "no": "22",
+  "num": 8,
+  "title": "22번 · 시간 인식의 사회적 구성",
+  "type": "어법 양자택일",
+  "instruction": "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
+  "paragraphs": [
+    "Sociologists argue {{1}} our perception and usage of time {{2}} not just basic properties of nature, like a clock ticking away in the background, nor {{3}} they simply psychological phenomena of individual experience. Instead, how we perceive and understand time {{4}} to a large degree {{5}} by tradition and cultural norms. Eviatar Zerubavel’s work, The Seven Day Circle: The History and Meaning of the Week, demonstrates how the week, a fundamental unit of time, is a social invention that varies across cultures, influencing how people structure their activities and rhythms of life. Why do we consider a nine-to-five job routine? Why don’t many of us work on the weekends? Why do we usually pay our bills at the end of the month? Why is the retirement age sixty-five? These numbers and patterns aren’t really dictated by nature or any essential human characteristic, but are rather social creations {{6}} we internalize and come to accept as “normal.”"
   ],
-  summary: "마케팅 부서 직원 Karen이 온라인 고객 유치를 위해 디지털 마케팅 연수를 받고자 회사에 연수비 일부 부담을 요청하는 편지. 핵심 어휘를 고급 어휘로 바꾸어 출제했다(예: efforts → endeavors, develop → hone, cover → defray, focuses on → concentrates on)."
-},
-{
-  id: "g19",
-  cat: "grammar",
-  no: "19",
-  num: 5,
-  title: "19번 · 여름방학 첫날의 심경 변화",
-  type: "어법 양자택일",
-  instruction: "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
-  paragraphs: [
-    "It was the final day of school before summer vacation. After months of quizzes and assignments, I could hardly wait {{1}} everything. Could anything {{2}} sweeter? I practically danced while clearing out my locker, and nothing could {{3}} my spirits. As I zipped up my backpack, {{4}} to depart, my science teacher, Mr. Manta, summoned me aside. “Rafe,” he said, “you haven’t {{5}} your final lab report, despite all my warnings this past month.” The words struck me like cold water. He was right, but I had utterly forgotten about it. “To compensate, you must attend summer school,” he added. Instead of {{6}} mornings and boundless free time, I would be spending my vacation at a lab table — the last thing I wished to do with my precious summer.",
+  "blanks": [
+    {
+      "n": 1,
+      "choices": [
+        "that",
+        "what"
+      ],
+      "answer": 0,
+      "why": "선행사 또는 접속사 자리이므로 관계대명사 what이 아니라 that이 알맞습니다."
+    },
+    {
+      "n": 2,
+      "choices": [
+        "are",
+        "is"
+      ],
+      "answer": 0,
+      "why": "주어와 동사의 수일치를 확인해야 하는 자리입니다."
+    },
+    {
+      "n": 3,
+      "choices": [
+        "are",
+        "is"
+      ],
+      "answer": 0,
+      "why": "주어와 동사의 수일치를 확인해야 하는 자리입니다."
+    },
+    {
+      "n": 4,
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answer": 0,
+      "why": "주어와 동사의 수일치를 확인해야 하는 자리입니다."
+    },
+    {
+      "n": 5,
+      "choices": [
+        "shaped",
+        "shaping"
+      ],
+      "answer": 0,
+      "why": "수동 관계(또는 완료형)이므로 과거분사(p.p.) 형태가 알맞습니다."
+    },
+    {
+      "n": 6,
+      "choices": [
+        "that",
+        "what"
+      ],
+      "answer": 0,
+      "why": "선행사 또는 접속사 자리이므로 관계대명사 what이 아니라 that이 알맞습니다."
+    }
+  ]
+});
+
+QUIZ_DATA.items.push({
+  "id": "g23",
+  "cat": "grammar",
+  "no": "23",
+  "num": 9,
+  "title": "23번 · 내부 고발자 보호",
+  "type": "어법 양자택일",
+  "instruction": "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
+  "paragraphs": [
+    "In recent years, the number of illegal actions in particular at the corporate level {{1}} grown, or at least the number of cases that came to light, increased. Such misconduct has often only been {{2}} {{3}} brave informants have risked a great deal in order {{4}} an end to it. Hence, it {{5}} no surprise that whistleblower protection has come into focus. If violations of law and order go undetected and unpunished for years because employees of a company fear to report illegal activities for fear of reprisals or consequences, it can have several negative effects. It can harm the company itself, but also third-parties, the economy in general, the general public, and even the rule of law could be affected. Protecting those who would assist in reducing unlawful or even criminal behaviour has two main functions: Protecting the individual’s actions as well as protecting the public good. A well-balanced whistleblower protection may have positive effects on both of these. difficulties in protecting whistleblowers’ rights importance of punishment for unlawful corporate activities causes of individuals’ hesitation {{6}} a whistleblower effects of raising public awareness on reducing corporate corruption need of whistleblower protection to guard their actions and the public good"
   ],
-  blanks: [
-    { n: 1, opts: ["to abandon", "abandoning"], answer: 0, why: "「can hardly wait to + 동사원형(…하고 싶어 견딜 수 없다)」 구문입니다. 원문 leave everything behind → 변형 abandon everything." },
-    { n: 2, opts: ["have been", "be"], answer: 0, why: "과거 상황에 대한 가정적 의문이므로 「조동사 + have + p.p.」가 필요합니다." },
-    { n: 3, opts: ["dampen", "dampens"], answer: 0, why: "조동사 could 뒤에는 동사원형이 와야 합니다. 원문 ruin my mood → 변형 dampen my spirits." },
-    { n: 4, opts: ["poised", "poising"], answer: 0, why: "주어 I가 ‘막 떠나려는’ 상태이므로 수동의 의미를 지닌 과거분사 poised가 맞습니다. 원문 ready to leave → 변형 poised to depart." },
-    { n: 5, opts: ["submitted", "submitting"], answer: 0, why: "현재완료 「have + p.p.」이므로 과거분사 submitted가 맞습니다. 원문 turned in → 변형 submitted." },
-    { n: 6, opts: ["leisurely", "leisure"], answer: 0, why: "명사 mornings를 수식하는 형용사 leisurely(느긋한)가 필요합니다. 원문 lazy → 변형 leisurely, endless → boundless." },
+  "blanks": [
+    {
+      "n": 1,
+      "choices": [
+        "has",
+        "have"
+      ],
+      "answer": 0,
+      "why": "주어의 단·복수에 따른 동사 수일치 자리입니다."
+    },
+    {
+      "n": 2,
+      "choices": [
+        "exposed",
+        "exposing"
+      ],
+      "answer": 0,
+      "why": "수동 관계(또는 완료형)이므로 과거분사(p.p.) 형태가 알맞습니다."
+    },
+    {
+      "n": 3,
+      "choices": [
+        "because",
+        "because of"
+      ],
+      "answer": 0,
+      "why": "뒤에 절(주어+동사)이 오므로 전치사구 because of가 아니라 접속사 because가 맞습니다."
+    },
+    {
+      "n": 4,
+      "choices": [
+        "to put",
+        "puting"
+      ],
+      "answer": 0,
+      "why": "문맥상 to부정사 자리가 알맞습니다."
+    },
+    {
+      "n": 5,
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answer": 0,
+      "why": "주어와 동사의 수일치를 확인해야 하는 자리입니다."
+    },
+    {
+      "n": 6,
+      "choices": [
+        "to become",
+        "becoming"
+      ],
+      "answer": 0,
+      "why": "문맥상 to부정사 자리가 알맞습니다."
+    }
+  ]
+});
+
+QUIZ_DATA.items.push({
+  "id": "g24",
+  "cat": "grammar",
+  "no": "24",
+  "num": 10,
+  "title": "24번 · 목표에 대한 환상",
+  "type": "어법 양자택일",
+  "instruction": "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
+  "paragraphs": [
+    "Unfortunately, sometimes the idea of a goal {{1}} disconnected from the daily reality of {{2}} it will take {{3}} it. We fall in love with the idea of a goal, {{4}} out of mind how different our day-to-day will need to be for us to make it happen. In fact, research even suggests that positive fantasies about our future can lead us to put less effort into our goals because our fantasies provide us with a false and premature sense of accomplishment. We romanticize a goal — falling in love with the idea of a change. In the process, we gloss over the intricacies and challenges of integrating a complex new behavior into our life. As one study nicely summed it up, fantasizing about a positive future “seduces a person to mentally enjoy the desired future in the here and now” — and because we don’t reflect on why our fantasy {{5}} not yet our future, “a necessity to act {{6}} not induced.” Love Yourself to Better Your Future! When an Ambitious Goal Brings Stress How Can We Plan Good Daily Routines? Fantasizing About the Future: A Barrier to Action Too Many Goals, Too Little Time: A Recipe for Failure"
   ],
-  summary: "방학 첫날 들뜬 마음으로 짐을 싸던 ‘나’가 실험 보고서를 내지 않아 여름학교에 가야 한다는 말을 듣고 절망하는 장면. 핵심 어휘를 고급 어휘로 바꾸어 출제했다(예: leave behind → abandon, ruin → dampen, called me aside → summoned me aside, forgot → forgotten)."
-},
-{
-  id: "g20",
-  cat: "grammar",
-  no: "20",
-  num: 6,
-  title: "20번 · 세계 시민 정체성",
-  type: "어법 양자택일",
-  instruction: "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
-  paragraphs: [
-    "We may not yet regard ourselves as global citizens, but doing so is both imperative and {{1}}. Some remain skeptical {{2}} the notion of global citizenship, yet for most of human history people did not regard themselves as citizens of nation-states. After all, for most of human history, nation-states did not exist. The ascent of nation-states over the past few centuries has {{3}} people to add state citizenship to other identities, such as family, people group, or religion. Given the ties among people around the world and the shared challenges we {{4}}, we need to superimpose global citizenship upon these other identities. This does not {{5}} that global citizenship supplants these other identities. There is no single narrative of our identities. Rather, it is precisely {{6}} we bear obligations to our families, to those in our community, and to those around the world.",
+  "blanks": [
+    {
+      "n": 1,
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answer": 0,
+      "why": "주어와 동사의 수일치를 확인해야 하는 자리입니다."
+    },
+    {
+      "n": 2,
+      "choices": [
+        "what",
+        "that"
+      ],
+      "answer": 0,
+      "why": "선행사를 포함하여 '~하는 것'을 뜻하는 관계대명사 what이 알맞습니다."
+    },
+    {
+      "n": 3,
+      "choices": [
+        "to achieve",
+        "achieving"
+      ],
+      "answer": 0,
+      "why": "문맥상 to부정사 자리가 알맞습니다."
+    },
+    {
+      "n": 4,
+      "choices": [
+        "pushing",
+        "pushed"
+      ],
+      "answer": 0,
+      "why": "능동 관계의 현재분사/동명사 자리이므로 과거분사가 아니라 ~ing 형태가 맞습니다."
+    },
+    {
+      "n": 5,
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answer": 0,
+      "why": "주어와 동사의 수일치를 확인해야 하는 자리입니다."
+    },
+    {
+      "n": 6,
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answer": 0,
+      "why": "주어와 동사의 수일치를 확인해야 하는 자리입니다."
+    }
+  ]
+});
+
+QUIZ_DATA.items.push({
+  "id": "g26",
+  "cat": "grammar",
+  "no": "26",
+  "num": 11,
+  "title": "26번 · Douglas Engelbart",
+  "type": "어법 양자택일",
+  "instruction": "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
+  "paragraphs": [
+    "Douglas Carl Engelbart was an American engineer and inventor {{1}} transformed the field of human-computer interaction. He was {{2}} in Portland, Oregon, in 1925 to a European immigrant family. During World War II, he served as a radar technician in the U.S. Navy in the Philippines. It was during this time {{3}} he read an article that influenced his vision of {{4}} computers to enhance human abilities and solve complex problems. After serving, he earned master’s and doctoral degrees in electrical engineering from the University of California, Berkeley, {{5}} he focused on computer-related research. In the 1968 Fall Joint Computer Conference held in San Francisco, he demonstrated his technologies including the computer mouse, {{6}} became a monumental event in computer history. For his contributions to computer science, he received the Turing Award in 1997 and the National Medal of Technology three years later."
   ],
-  blanks: [
-    { n: 1, opts: ["feasible", "feasibility"], answer: 0, why: "both A and B에서 A가 형용사 imperative이므로 B도 형용사 feasible(실현 가능한)이 와야 합니다. 원문 possible → 변형 feasible." },
-    { n: 2, opts: ["of", "to"], answer: 0, why: "「be skeptical of ~(~에 회의적이다)」로 전치사 of를 씁니다. 원문 idea → 변형 notion." },
-    { n: 3, opts: ["prompted", "prompting"], answer: 0, why: "주어 The ascent가 정동사를 필요로 하므로 has prompted(현재완료)가 맞습니다. 원문 led people to → 변형 prompted people to." },
-    { n: 4, opts: ["confront", "confronts"], answer: 0, why: "관계사절 안에서 주어 we에 맞춰 원형 confront가 맞습니다. 원문 face → 변형 confront." },
-    { n: 5, opts: ["imply", "implies"], answer: 0, why: "조동사 does 뒤에는 동사원형이 와야 합니다. 원문 mean → 변형 imply, replaces → supplants." },
-    { n: 6, opts: ["because", "because of"], answer: 0, why: "뒤에 절(we bear obligations)이 이어지므로 접속사 because가 필요합니다. 원문 have obligations → 변형 bear obligations." },
+  "blanks": [
+    {
+      "n": 1,
+      "choices": [
+        "who",
+        "which"
+      ],
+      "answer": 0,
+      "why": "선행사가 사람이므로 관계대명사 which가 아니라 who가 알맞습니다."
+    },
+    {
+      "n": 2,
+      "choices": [
+        "born",
+        "bearing"
+      ],
+      "answer": 0,
+      "why": "수동 관계(또는 완료형)이므로 과거분사(p.p.) 형태가 알맞습니다."
+    },
+    {
+      "n": 3,
+      "choices": [
+        "that",
+        "what"
+      ],
+      "answer": 0,
+      "why": "선행사 또는 접속사 자리이므로 관계대명사 what이 아니라 that이 알맞습니다."
+    },
+    {
+      "n": 4,
+      "choices": [
+        "using",
+        "used"
+      ],
+      "answer": 0,
+      "why": "능동 관계의 현재분사/동명사 자리이므로 과거분사가 아니라 ~ing 형태가 맞습니다."
+    },
+    {
+      "n": 5,
+      "choices": [
+        "where",
+        "which"
+      ],
+      "answer": 0,
+      "why": "뒤에 완전한 절이 이어지는 관계부사 자리이므로 which가 아니라 where가 맞습니다."
+    },
+    {
+      "n": 6,
+      "choices": [
+        "which",
+        "what"
+      ],
+      "answer": 0,
+      "why": "선행사를 받는 관계대명사 자리이므로 what이 아니라 which가 맞습니다."
+    }
+  ]
+});
+
+QUIZ_DATA.items.push({
+  "id": "g29",
+  "cat": "grammar",
+  "no": "29",
+  "num": 12,
+  "title": "29번 · 불멸의 히드라와 해파리",
+  "type": "어법 양자택일",
+  "instruction": "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
+  "paragraphs": [
+    "Since hydra and the immortal jellyfish don’t exhibit obvious signs of aging, they {{1}} often {{2}} biologically immortal. This doesn’t mean they don’t die. Nor does it even mean {{3}} they cannot die of biological causes. But, unlike most every animal, their likelihood of dying does not increase with age. Species such as hydra and the immortal jellyfish excite gerontologists because they may provide clues about how to defeat the aging process. But their property of being able to regenerate entire body parts, or even a whole organism, {{4}} them more similar to trees than to us. Although we may learn some fascinating things about their lack of apparent aging, it is not at all clear how relevant those findings will be to human aging. Sometimes biology is universal, especially if it relates to fundamental mechanisms. But in other cases, even discoveries in rats or mice, {{5}} are mammals and biologically much closer to us, are difficult to translate into humans. It may be a very long time before any findings {{6}} from hydra or jellyfish are useful to us."
   ],
-  summary: "세계 시민 정체성은 국가 정체성을 대체하는 것이 아니라 가족·공동체·세계에 대한 의무 때문에 기존 정체성 위에 더해져야 한다는 주장. 핵심 어휘를 고급 어휘로 바꾸어 출제했다(예: necessary → imperative, rise → ascent, layer on to → superimpose upon, replaces → supplants)."
-},
-{
-  id: "g21",
-  cat: "grammar",
-  no: "21",
-  num: 7,
-  title: "21번 · 커리어와 타이타닉 갑판 의자",
-  type: "어법 양자택일",
-  instruction: "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
-  paragraphs: [
-    "Among dissatisfied professionals, a recurring theme {{1}} — the conviction that someday (a mysterious day in the future) circumstances will miraculously {{2}} and they will stumble upon the perfect job or career. Meanwhile, they (typically) do little to meaningfully alter their present situation. They dislike their job, so what do they do? They head to job boards and hunt for roles {{3}} a similar title, hoping that the universe will sprinkle a bit of magic on their career if only they press the refresh button in a different department or company. Efforts of this sort delude professionals {{4}} that they are doing something, when in truth they are merely setting themselves up to assume a new role and swiftly grow just as {{5}} as before. It is like rearranging deck chairs on the Titanic. You must {{6}} your approach entirely. If you keep playing the same game, you will win the same prizes.",
+  "blanks": [
+    {
+      "n": 1,
+      "choices": [
+        "are",
+        "is"
+      ],
+      "answer": 0,
+      "why": "주어와 동사의 수일치를 확인해야 하는 자리입니다."
+    },
+    {
+      "n": 2,
+      "choices": [
+        "called",
+        "calling"
+      ],
+      "answer": 0,
+      "why": "수동 관계(또는 완료형)이므로 과거분사(p.p.) 형태가 알맞습니다."
+    },
+    {
+      "n": 3,
+      "choices": [
+        "that",
+        "what"
+      ],
+      "answer": 0,
+      "why": "선행사 또는 접속사 자리이므로 관계대명사 what이 아니라 that이 알맞습니다."
+    },
+    {
+      "n": 4,
+      "choices": [
+        "making",
+        "made"
+      ],
+      "answer": 0,
+      "why": "능동 관계의 현재분사/동명사 자리이므로 과거분사가 아니라 ~ing 형태가 맞습니다."
+    },
+    {
+      "n": 5,
+      "choices": [
+        "which",
+        "what"
+      ],
+      "answer": 0,
+      "why": "선행사를 받는 관계대명사 자리이므로 what이 아니라 which가 맞습니다."
+    },
+    {
+      "n": 6,
+      "choices": [
+        "gained",
+        "gaining"
+      ],
+      "answer": 0,
+      "why": "수동 관계(또는 완료형)이므로 과거분사(p.p.) 형태가 알맞습니다."
+    }
+  ]
+});
+
+QUIZ_DATA.items.push({
+  "id": "g30",
+  "cat": "grammar",
+  "no": "30",
+  "num": 13,
+  "title": "30번 · 보조금과 전력회사의 자유",
+  "type": "어법 양자택일",
+  "instruction": "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
+  "paragraphs": [
+    "Subsidies, taxes, and regulations can all lead to power plants that pollute less by switching away from coal. In all cases, profits can be higher from {{1}} the transition, even {{2}} the related costs into account. The power plants prefer subsidies over regulations or taxes. The reason {{3}} obvious. They prefer to receive money from the government rather than pay the costs {{4}}. But the “expansion” of their opportunity set through subsidies has to be matched by the contraction of the opportunity set of others. The electricity companies’ “freedom” {{5}} decreased at the expense of the ordinary individual, who must suffer from increased taxation to pay for the subsidy. Moreover, from the perspective of pure efficiency, the subsidy distorts the economy because the electricity company is not facing the full costs of {{6}} it does, even if it is successful in limiting emissions. Indeed, electricity prices may end up lower than they should be and electricity consumption higher, which will worsen global warming, even though the emissions per unit of electricity have been reduced."
   ],
-  blanks: [
-    { n: 1, opts: ["persists", "persist"], answer: 0, why: "주어 a recurring theme가 단수이므로 단수 동사 persists가 맞습니다. 원문 a repeating theme → 변형 a recurring theme." },
-    { n: 2, opts: ["shift", "shifting"], answer: 0, why: "조동사 will 뒤에는 동사원형이 와야 합니다. 원문 change → 변형 shift." },
-    { n: 3, opts: ["bearing", "borne"], answer: 0, why: "roles가 ‘지닌’ 주체이므로 능동의 현재분사 bearing이 맞습니다. 원문 with a similar job title → 변형 bearing a similar title." },
-    { n: 4, opts: ["into feeling", "to feel"], answer: 0, why: "「delude A into -ing(A를 부추겨 …하게 만들다)」 구문입니다. 원문 make professionals feel → 변형 delude professionals into feeling." },
-    { n: 5, opts: ["disillusioned", "disillusioning"], answer: 0, why: "주어 they가 ‘환상이 깨진’ 상태가 되므로 과거분사 disillusioned가 맞습니다. 원문 disenchanted → 변형 disillusioned." },
-    { n: 6, opts: ["overhaul", "overhauled"], answer: 0, why: "조동사 must 뒤에는 동사원형이 와야 합니다. 원문 switch up → 변형 overhaul." },
+  "blanks": [
+    {
+      "n": 1,
+      "choices": [
+        "making",
+        "made"
+      ],
+      "answer": 0,
+      "why": "능동 관계의 현재분사/동명사 자리이므로 과거분사가 아니라 ~ing 형태가 맞습니다."
+    },
+    {
+      "n": 2,
+      "choices": [
+        "taking",
+        "taken"
+      ],
+      "answer": 0,
+      "why": "능동 관계의 현재분사/동명사 자리이므로 과거분사가 아니라 ~ing 형태가 맞습니다."
+    },
+    {
+      "n": 3,
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answer": 0,
+      "why": "주어와 동사의 수일치를 확인해야 하는 자리입니다."
+    },
+    {
+      "n": 4,
+      "choices": [
+        "themselves",
+        "them"
+      ],
+      "answer": 0,
+      "why": "주어와 목적어가 같은 대상을 가리키므로 재귀대명사가 알맞습니다."
+    },
+    {
+      "n": 5,
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answer": 0,
+      "why": "주어와 동사의 수일치를 확인해야 하는 자리입니다."
+    },
+    {
+      "n": 6,
+      "choices": [
+        "what",
+        "that"
+      ],
+      "answer": 0,
+      "why": "선행사를 포함하여 '~하는 것'을 뜻하는 관계대명사 what이 알맞습니다."
+    }
+  ]
+});
+
+QUIZ_DATA.items.push({
+  "id": "g31",
+  "cat": "grammar",
+  "no": "31",
+  "num": 14,
+  "title": "31번 · 스타트렉 경제와 희소성",
+  "type": "어법 양자택일",
+  "instruction": "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
+  "paragraphs": [
+    "Few people may view the Star Trek universe through an economic lens, but doing so provides a window into a world that might soon be upon us. All of classical economics is {{1}} on the notion {{2}} there isn’t usually enough of anything to give everyone everything they want or need. Because of that, we use markets and pricing to allocate those goods, services, and resources to {{3}} they might result in the highest benefit. In Star Trek, however, there isn’t much . Technology has allowed that society to reproduce any food they want, transport {{4}} thousands of miles in the blink of an eye, communicate over light-years, and travel among the stars. All of humanity in that world has been fully {{5}} so {{6}} they can participate in this prosperity. Everyone is an explorer, researcher, engineer, artist, doctor, or counselor. Generative AI has the potential to allow many dimensions of our own society to be similarly highly abundant. bias scarcity pollution diversity efficiency"
   ],
-  summary: "불만족한 직장인들이 하는 일은 상황을 실질적으로 바꾸지 못하는 무의미한 행동이며, 접근 방식 자체를 바꾸어야 한다는 내용. 핵심 어휘를 고급 어휘로 바꾸어 출제했다(예: belief → conviction, change → shift, stumble into → stumble upon, disenchanted → disillusioned, switch up → overhaul)."
-},
-{
-  id: "g22",
-  cat: "grammar",
-  no: "22",
-  num: 8,
-  title: "22번 · 시간 인식의 사회적 구성",
-  type: "어법 양자택일",
-  instruction: "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
-  paragraphs: [
-    "Sociologists contend that our perception and use of time {{1}} not merely elementary properties of nature, like a clock ticking away in the background, nor are they simply psychological phenomena of individual experience. Rather, how we perceive and comprehend time is to a considerable degree {{2}} by tradition and cultural norms. Eviatar Zerubavel’s work, The Seven Day Circle: The History and Meaning of the Week, illustrates how the week, a fundamental unit of time, is a social invention that {{3}} across cultures, shaping how people organize their activities and rhythms of life. Why do we regard a nine-to-five job as routine? Why do so {{4}} of us work on weekends? Why do we usually settle our bills at the end of the month? Why is the retirement age sixty-five? These figures and patterns are not truly {{5}} by nature or by any essential human trait, but are instead social constructs that we internalize and {{6}} to accept as “normal.”",
+  "blanks": [
+    {
+      "n": 1,
+      "choices": [
+        "based",
+        "basing"
+      ],
+      "answer": 0,
+      "why": "수동 관계(또는 완료형)이므로 과거분사(p.p.) 형태가 알맞습니다."
+    },
+    {
+      "n": 2,
+      "choices": [
+        "that",
+        "what"
+      ],
+      "answer": 0,
+      "why": "선행사 또는 접속사 자리이므로 관계대명사 what이 아니라 that이 알맞습니다."
+    },
+    {
+      "n": 3,
+      "choices": [
+        "where",
+        "which"
+      ],
+      "answer": 0,
+      "why": "뒤에 완전한 절이 이어지는 관계부사 자리이므로 which가 아니라 where가 맞습니다."
+    },
+    {
+      "n": 4,
+      "choices": [
+        "themselves",
+        "them"
+      ],
+      "answer": 0,
+      "why": "주어와 목적어가 같은 대상을 가리키므로 재귀대명사가 알맞습니다."
+    },
+    {
+      "n": 5,
+      "choices": [
+        "educated",
+        "educating"
+      ],
+      "answer": 0,
+      "why": "수동 관계(또는 완료형)이므로 과거분사(p.p.) 형태가 알맞습니다."
+    },
+    {
+      "n": 6,
+      "choices": [
+        "that",
+        "what"
+      ],
+      "answer": 0,
+      "why": "선행사 또는 접속사 자리이므로 관계대명사 what이 아니라 that이 알맞습니다."
+    }
+  ]
+});
+
+QUIZ_DATA.items.push({
+  "id": "g32",
+  "cat": "grammar",
+  "no": "32",
+  "num": 15,
+  "title": "32번 · 들린다는 느낌의 세 조건",
+  "type": "어법 양자택일",
+  "instruction": "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
+  "paragraphs": [
+    "People, whether customers or otherwise, want to feel {{1}}. When someone calls customer service, asks to speak to a manager, or comes into your office with something on their mind, they want to feel like someone {{2}} listening to their concerns and going to address them. But for someone to feel {{3}}, three things have to happen. First, they have to feel like the other person paid attention to {{4}} they said. Second, they have to feel like the other person understood {{5}} they said. And third, the other person has to demonstrate {{6}} they listened. This last part is key. Imagine talking to someone who provided no response. They might have attended to everything we said. They might even have understood it completely. But without some sort of outward signal that indicates they listened, it’s impossible to know whether or not they actually did."
   ],
-  blanks: [
-    { n: 1, opts: ["are", "is"], answer: 0, why: "주어가 「our perception and use」의 복수이므로 are가 맞습니다. 원문 basic properties → 변형 elementary properties." },
-    { n: 2, opts: ["fashioned", "fashioning"], answer: 0, why: "time은 전통에 의해 ‘형성되는’ 대상이므로 수동태(과거분사) fashioned가 맞습니다. 원문 shaped by → 변형 fashioned by." },
-    { n: 3, opts: ["differs", "differ"], answer: 0, why: "관계사절의 주어 a social invention이 단수이므로 differs가 맞습니다. 원문 varies → 변형 differs." },
-    { n: 4, opts: ["few", "little"], answer: 0, why: "셀 수 있는 복수 명사(us)를 꾸미므로 few가 맞습니다." },
-    { n: 5, opts: ["dictated", "dictating"], answer: 0, why: "patterns는 자연에 의해 ‘규정되는’ 대상이므로 수동태 dictated가 맞습니다. 원문 numbers → 변형 figures." },
-    { n: 6, opts: ["come", "coming"], answer: 0, why: "and로 연결된 두 정동사(internalize, come)의 병렬 구조입니다. 원문 social creations → 변형 social constructs." },
+  "blanks": [
+    {
+      "n": 1,
+      "choices": [
+        "heard",
+        "hearing"
+      ],
+      "answer": 0,
+      "why": "수동 관계(또는 완료형)이므로 과거분사(p.p.) 형태가 알맞습니다."
+    },
+    {
+      "n": 2,
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answer": 0,
+      "why": "주어와 동사의 수일치를 확인해야 하는 자리입니다."
+    },
+    {
+      "n": 3,
+      "choices": [
+        "heard",
+        "hearing"
+      ],
+      "answer": 0,
+      "why": "수동 관계(또는 완료형)이므로 과거분사(p.p.) 형태가 알맞습니다."
+    },
+    {
+      "n": 4,
+      "choices": [
+        "what",
+        "that"
+      ],
+      "answer": 0,
+      "why": "선행사를 포함하여 '~하는 것'을 뜻하는 관계대명사 what이 알맞습니다."
+    },
+    {
+      "n": 5,
+      "choices": [
+        "what",
+        "that"
+      ],
+      "answer": 0,
+      "why": "선행사를 포함하여 '~하는 것'을 뜻하는 관계대명사 what이 알맞습니다."
+    },
+    {
+      "n": 6,
+      "choices": [
+        "that",
+        "what"
+      ],
+      "answer": 0,
+      "why": "선행사 또는 접속사 자리이므로 관계대명사 what이 아니라 that이 알맞습니다."
+    }
+  ]
+});
+
+QUIZ_DATA.items.push({
+  "id": "g33",
+  "cat": "grammar",
+  "no": "33",
+  "num": 16,
+  "title": "33번 · 공간과 장소, 경험의 매개",
+  "type": "어법 양자택일",
+  "instruction": "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
+  "paragraphs": [
+    "The very fact {{1}} all of our experiences “take place” in a physical space makes the space inseparable from what defines it, from the event that took place in it. The tree and the ground beneath are inseparable from {{2}} took place there. This intertwining of space, place, and experience . If place and space are central to the very heart of experience, we must accept the possibility {{3}} the spatial framework is the medium of all experiences — actions, thoughts, memories, and feelings of every place — not merely a background or context exterior to experience (as commonly supposed). Belgian literary critic Georges Poulet made the point elegantly, writing of the space created in Marcel Proust’s great novel In Search of Lost Time: “Beings surround {{4}} with the places {{5}} they find themselves, the way one wraps oneself up in a garment {{6}} is at one and the same time a disguise and a characterization. Without places, beings would be only abstractions.” [3] limits our ability to recall past events explains how actions influence thoughts shows how time settings work in literature makes it difficult for us to define our feelings challenges the idea of place as passive backdrop"
   ],
-  summary: "시간을 인식하고 사용하는 방식은 자연의 속성이 아니라 전통과 문화 규범이 만들어 낸 사회적 산물이라는 내용. 핵심 어휘를 고급 어휘로 바꾸어 출제했다(예: argue → contend, shaped by → fashioned by, demonstrates → illustrates, social creations → social constructs)."
-},
-{
-  id: "g23",
-  cat: "grammar",
-  no: "23",
-  num: 9,
-  title: "23번 · 내부 고발자 보호",
-  type: "어법 양자택일",
-  instruction: "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
-  paragraphs: [
-    "In recent years, the incidence of illegal conduct, particularly at the corporate level, has {{1}} — or at least the number of cases brought to light has increased. Such misconduct has often {{2}} only because courageous informants risked a great deal in order to {{3}} it. Hence, it comes as no surprise that whistleblower protection has moved into focus. If violations of law and order remain undetected and unpunished for years because employees {{4}} reporting illegal activities for fear of reprisals or repercussions, several detrimental effects can {{5}}. Harm may befall the company itself, but third parties, the economy at large, the general public, and even the rule of law may likewise suffer. Safeguarding those who would help {{6}} unlawful or even criminal behavior serves two principal functions: protecting the individual’s actions and protecting the public good. A well-balanced system of whistleblower protection may yield positive effects on both.",
+  "blanks": [
+    {
+      "n": 1,
+      "choices": [
+        "that",
+        "what"
+      ],
+      "answer": 0,
+      "why": "선행사 또는 접속사 자리이므로 관계대명사 what이 아니라 that이 알맞습니다."
+    },
+    {
+      "n": 2,
+      "choices": [
+        "what",
+        "that"
+      ],
+      "answer": 0,
+      "why": "선행사를 포함하여 '~하는 것'을 뜻하는 관계대명사 what이 알맞습니다."
+    },
+    {
+      "n": 3,
+      "choices": [
+        "that",
+        "what"
+      ],
+      "answer": 0,
+      "why": "선행사 또는 접속사 자리이므로 관계대명사 what이 아니라 that이 알맞습니다."
+    },
+    {
+      "n": 4,
+      "choices": [
+        "themselves",
+        "them"
+      ],
+      "answer": 0,
+      "why": "주어와 목적어가 같은 대상을 가리키므로 재귀대명사가 알맞습니다."
+    },
+    {
+      "n": 5,
+      "choices": [
+        "where",
+        "which"
+      ],
+      "answer": 0,
+      "why": "뒤에 완전한 절이 이어지는 관계부사 자리이므로 which가 아니라 where가 맞습니다."
+    },
+    {
+      "n": 6,
+      "choices": [
+        "that",
+        "what"
+      ],
+      "answer": 0,
+      "why": "선행사 또는 접속사 자리이므로 관계대명사 what이 아니라 that이 알맞습니다."
+    }
+  ]
+});
+
+QUIZ_DATA.items.push({
+  "id": "g34",
+  "cat": "grammar",
+  "no": "34",
+  "num": 17,
+  "title": "34번 · 모델과 단순화 가정",
+  "type": "어법 양자택일",
+  "instruction": "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
+  "paragraphs": [
+    "No matter how you choose to delineate your evolutionary system of interest — let’s say it’s cell phones — there will be some things that your model just needs to take as a {{1}}, such as the fact {{2}} new ideas emerge at particular times. Indeed, all models must make simplifying assumptions of this nature. When Wallace and Darwin presented their verbal model of biological evolution, there was little knowledge of how variation generation and inheritance worked. They just took as a {{3}} {{4}} these things happened somehow. Even at the finest level of detail, we need simplifying assumptions. Physicists, for example, must take as a {{5}} the mass and charge of fundamental particles. In a model of atomic bonds, physicists don’t attempt to explain why electrons have their particular mass and charge, they just accept the measured values and move on. The key point is {{6}} we can build useful models at one level of analysis without a complete accounting of what’s happening."
   ],
-  blanks: [
-    { n: 1, opts: ["risen", "rose"], answer: 0, why: "has와 함께 쓰인 현재완료이므로 과거분사 risen이 맞습니다. 원문 has grown → 변형 has risen." },
-    { n: 2, opts: ["been exposed", "been exposing"], answer: 0, why: "misconduct는 ‘폭로되는’ 대상이므로 수동태 been exposed가 맞습니다. 원문 has been exposed → 변형 has been brought to light의 뜻을 살렸습니다." },
-    { n: 3, opts: ["halt", "halting"], answer: 0, why: "「in order to + 동사원형」이므로 원형 halt가 맞습니다. 원문 put an end to → 변형 halt." },
-    { n: 4, opts: ["dread", "dreads"], answer: 0, why: "주어 employees가 복수이므로 원형 dread가 맞습니다. 원문 fear → 변형 dread." },
-    { n: 5, opts: ["ensue", "ensuing"], answer: 0, why: "조동사 can 뒤에는 동사원형이 와야 합니다. 원문 it can have several negative effects → 변형 detrimental effects can ensue." },
-    { n: 6, opts: ["curtail", "curtailing"], answer: 0, why: "help 뒤에 동사원형이 이어지는 구조이므로 curtail이 맞습니다. 원문 reducing → 변형 curtailing의 뜻을 help + 원형으로 재구성했습니다." },
+  "blanks": [
+    {
+      "n": 1,
+      "choices": [
+        "given",
+        "giving"
+      ],
+      "answer": 0,
+      "why": "수동 관계(또는 완료형)이므로 과거분사(p.p.) 형태가 알맞습니다."
+    },
+    {
+      "n": 2,
+      "choices": [
+        "that",
+        "what"
+      ],
+      "answer": 0,
+      "why": "선행사 또는 접속사 자리이므로 관계대명사 what이 아니라 that이 알맞습니다."
+    },
+    {
+      "n": 3,
+      "choices": [
+        "given",
+        "giving"
+      ],
+      "answer": 0,
+      "why": "수동 관계(또는 완료형)이므로 과거분사(p.p.) 형태가 알맞습니다."
+    },
+    {
+      "n": 4,
+      "choices": [
+        "that",
+        "what"
+      ],
+      "answer": 0,
+      "why": "선행사 또는 접속사 자리이므로 관계대명사 what이 아니라 that이 알맞습니다."
+    },
+    {
+      "n": 5,
+      "choices": [
+        "given",
+        "giving"
+      ],
+      "answer": 0,
+      "why": "수동 관계(또는 완료형)이므로 과거분사(p.p.) 형태가 알맞습니다."
+    },
+    {
+      "n": 6,
+      "choices": [
+        "that",
+        "what"
+      ],
+      "answer": 0,
+      "why": "선행사 또는 접속사 자리이므로 관계대명사 what이 아니라 that이 알맞습니다."
+    }
+  ]
+});
+
+QUIZ_DATA.items.push({
+  "id": "g35",
+  "cat": "grammar",
+  "no": "35",
+  "num": 18,
+  "title": "35번 · 번아웃의 구조적 재정의",
+  "type": "어법 양자택일",
+  "instruction": "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
+  "paragraphs": [
+    "The recognition of burnout as an occupational phenomenon by the WHO in 2019 marked an important moment in the discourse on workplace mental health. This designation reframes clinical assessment and organizational responsibility, {{1}} attention to systemic prevention. It invites employers to adopt structural interventions rather than {{2}} solely on individual-level remedies. In practice, this means clinicians should collaborate with occupational health and leadership to address root causes. Individuals can help {{3}} recover from burnout by changing patterns that contribute to stress. It signaled a shift away from viewing burnout as a personal failing or a matter of individual resilience, toward {{4}} it as a structural issue {{5}} in organizational culture, leadership practices, and the broader socio-economic context of work. This reframing is essential, as it opens the door to systemic interventions and policy-level changes rather than {{6}} the burden solely on individuals to cope or adapt."
   ],
-  summary: "기업의 위법 행위를 알리려는 내부 고발자들이 보복을 두려워하면 사회 전체가 해를 입으므로, 개인의 행동과 공공의 이익을 함께 지키는 내부 고발자 보호가 필요하다는 내용. 핵심 어휘를 고급 어휘로 바꾸어 출제했다(예: grown → risen, exposed → brought to light, fear → dread, negative effects → detrimental effects, reduce → curtail)."
-},
-{
-  id: "g24",
-  cat: "grammar",
-  no: "24",
-  num: 10,
-  title: "24번 · 목표에 대한 환상",
-  type: "어법 양자택일",
-  instruction: "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
-  paragraphs: [
-    "Unfortunately, the conception of a goal is sometimes {{1}} from the daily reality of what attaining it will demand. We become enamored of the idea of a goal, {{2}} from mind how drastically our day-to-day routine must change for us to accomplish it. Indeed, research even {{3}} that positive fantasies about our future can prompt us to {{4}} less effort on our goals, because such fantasies furnish us {{5}} a false and premature sense of accomplishment. We romanticize a goal — falling in love with the notion of a change. In the process, we gloss over the intricacies and challenges of integrating a complex new behavior into our life. As one study aptly put it, fantasizing about a positive future “seduces a person to mentally enjoy the desired future in the here and now” — and because we do not reflect on why our fantasy has not yet {{6}} our future, “a necessity to act is not induced.”",
+  "blanks": [
+    {
+      "n": 1,
+      "choices": [
+        "shifting",
+        "shifted"
+      ],
+      "answer": 0,
+      "why": "능동 관계의 현재분사/동명사 자리이므로 과거분사가 아니라 ~ing 형태가 맞습니다."
+    },
+    {
+      "n": 2,
+      "choices": [
+        "relying",
+        "relied"
+      ],
+      "answer": 0,
+      "why": "능동 관계의 현재분사/동명사 자리이므로 과거분사가 아니라 ~ing 형태가 맞습니다."
+    },
+    {
+      "n": 3,
+      "choices": [
+        "themselves",
+        "them"
+      ],
+      "answer": 0,
+      "why": "주어와 목적어가 같은 대상을 가리키므로 재귀대명사가 알맞습니다."
+    },
+    {
+      "n": 4,
+      "choices": [
+        "understanding",
+        "understood"
+      ],
+      "answer": 0,
+      "why": "능동 관계의 현재분사/동명사 자리이므로 과거분사가 아니라 ~ing 형태가 맞습니다."
+    },
+    {
+      "n": 5,
+      "choices": [
+        "rooted",
+        "rooting"
+      ],
+      "answer": 0,
+      "why": "수동 관계(또는 완료형)이므로 과거분사(p.p.) 형태가 알맞습니다."
+    },
+    {
+      "n": 6,
+      "choices": [
+        "placing",
+        "placed"
+      ],
+      "answer": 0,
+      "why": "능동 관계의 현재분사/동명사 자리이므로 과거분사가 아니라 ~ing 형태가 맞습니다."
+    }
+  ]
+});
+
+QUIZ_DATA.items.push({
+  "id": "g36",
+  "cat": "grammar",
+  "no": "36",
+  "num": 19,
+  "title": "36번 · 소리는 뇌에서 시작된다",
+  "type": "어법 양자택일",
+  "instruction": "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
+  "paragraphs": [
+    "All sound begins with some kind of motion, something that disturbs molecules in air, water, steel, wood, or other medium. Isaac Newton noted that light waves {{1}} colorless; the perception of color only occurs in the brain of a living organism. The same {{2}} true of sound. Thus perception of sound begins at our eardrums — before it hits our eardrums, it {{3}} nothing more than the disturbance of molecules. We can measure that disturbance with gauges and instruments, but until it hits a brain, it {{4}} not sound. You may have {{5}} the old philosophical riddle, “If a tree falls in the forest and no one is there to hear it, does it make a sound?” No, because sound is a psychological concept, a product of brains. That tree will disturb molecules and make a mess, but if no creature hears it, no bird, fox, or human, it has not {{6}} sound."
   ],
-  blanks: [
-    { n: 1, opts: ["severed", "severing"], answer: 0, why: "conception은 현실로부터 ‘분리되는’ 대상이므로 수동의 과거분사 severed가 맞습니다. 원문 disconnected → 변형 severed." },
-    { n: 2, opts: ["banishing", "banished"], answer: 0, why: "주어 We와 능동 관계인 분사구문이므로 현재분사 banishing이 맞습니다. 원문 pushing out of mind → 변형 banishing from mind." },
-    { n: 3, opts: ["indicates", "indicate"], answer: 0, why: "주어 research가 단수 취급되므로 indicates가 맞습니다. 원문 suggests → 변형 indicates." },
-    { n: 4, opts: ["expend", "expending"], answer: 0, why: "「prompt + 목적어 + to부정사」 구문이므로 to expend가 맞습니다. 원문 put less effort → 변형 expend less effort." },
-    { n: 5, opts: ["with", "to"], answer: 0, why: "「furnish A with B(A에게 B를 제공하다)」로 전치사 with를 씁니다. 원문 provide us with → 변형 furnish us with." },
-    { n: 6, opts: ["become", "became"], answer: 0, why: "현재완료 「has not yet + p.p.」이므로 과거분사 become이 맞습니다." },
+  "blanks": [
+    {
+      "n": 1,
+      "choices": [
+        "are",
+        "is"
+      ],
+      "answer": 0,
+      "why": "주어와 동사의 수일치를 확인해야 하는 자리입니다."
+    },
+    {
+      "n": 2,
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answer": 0,
+      "why": "주어와 동사의 수일치를 확인해야 하는 자리입니다."
+    },
+    {
+      "n": 3,
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answer": 0,
+      "why": "주어와 동사의 수일치를 확인해야 하는 자리입니다."
+    },
+    {
+      "n": 4,
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answer": 0,
+      "why": "주어와 동사의 수일치를 확인해야 하는 자리입니다."
+    },
+    {
+      "n": 5,
+      "choices": [
+        "heard",
+        "hearing"
+      ],
+      "answer": 0,
+      "why": "수동 관계(또는 완료형)이므로 과거분사(p.p.) 형태가 알맞습니다."
+    },
+    {
+      "n": 6,
+      "choices": [
+        "made",
+        "making"
+      ],
+      "answer": 0,
+      "why": "수동 관계(또는 완료형)이므로 과거분사(p.p.) 형태가 알맞습니다."
+    }
+  ]
+});
+
+QUIZ_DATA.items.push({
+  "id": "g37",
+  "cat": "grammar",
+  "no": "37",
+  "num": 20,
+  "title": "37번 · 원격 협업의 이음새",
+  "type": "어법 양자택일",
+  "instruction": "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
+  "paragraphs": [
+    "When people {{1}} collaborating face to face they can easily see each other and the range of different communication cues being {{2}}, so the task space is a subset of the communication space. Ishii, a professor at the MIT Media Lab, describes this as seamless communication because there is no functional separation between the task and communication space. However, when people are {{3}} remotely, the task space is often separated from the communication space. For example, when video conferencing, people may have the face of their collaborator on one screen, while {{4}} at a {{5}} document on another. In this case, it is impossible to see many of the remote collaborator’s communication cues at the same time as {{6}} at the task space. So, there is an artificial seam between the communication space and task space. This is the type of impact of remote communication technology that needs to be predicted through communication models."
   ],
-  summary: "목표를 이루는 일상의 현실을 외면한 긍정적 환상은 성취감을 미리 느끼게 해 오히려 행동을 막는다는 내용. 핵심 어휘를 고급 어휘로 바꾸어 출제했다(예: disconnected → severed, fall in love with → become enamored of, suggests → indicates, provide → furnish, summed up → put it)."
-},
-{
-  id: "g26",
-  cat: "grammar",
-  no: "26",
-  num: 11,
-  title: "26번 · Douglas Engelbart",
-  type: "어법 양자택일",
-  instruction: "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
-  paragraphs: [
-    "Douglas Carl Engelbart was an American engineer and inventor who revolutionized the field of human-computer interaction. He was born in Portland, Oregon, in 1925 to a family of European immigrants. During World War II, he served {{1}} a radar technician in the U.S. Navy in the Philippines. It was during this period {{2}} he read an article which {{3}} his vision of employing computers to augment human abilities and resolve complex problems. After his service, he {{4}} master’s and doctoral degrees in electrical engineering from the University of California, Berkeley, where he {{5}} on computer-related research. At the 1968 Fall Joint Computer Conference held in San Francisco, he demonstrated his technologies, including the computer mouse, which became a monumental event in computer history. For his contributions to computer science, he received the Turing Award in 1997 and the National Medal of Technology three years {{6}}.",
+  "blanks": [
+    {
+      "n": 1,
+      "choices": [
+        "are",
+        "is"
+      ],
+      "answer": 0,
+      "why": "주어와 동사의 수일치를 확인해야 하는 자리입니다."
+    },
+    {
+      "n": 2,
+      "choices": [
+        "used",
+        "using"
+      ],
+      "answer": 0,
+      "why": "수동 관계(또는 완료형)이므로 과거분사(p.p.) 형태가 알맞습니다."
+    },
+    {
+      "n": 3,
+      "choices": [
+        "working",
+        "worked"
+      ],
+      "answer": 0,
+      "why": "능동 관계의 현재분사/동명사 자리이므로 과거분사가 아니라 ~ing 형태가 맞습니다."
+    },
+    {
+      "n": 4,
+      "choices": [
+        "looking",
+        "looked"
+      ],
+      "answer": 0,
+      "why": "능동 관계의 현재분사/동명사 자리이므로 과거분사가 아니라 ~ing 형태가 맞습니다."
+    },
+    {
+      "n": 5,
+      "choices": [
+        "shared",
+        "sharing"
+      ],
+      "answer": 0,
+      "why": "수동 관계(또는 완료형)이므로 과거분사(p.p.) 형태가 알맞습니다."
+    },
+    {
+      "n": 6,
+      "choices": [
+        "looking",
+        "looked"
+      ],
+      "answer": 0,
+      "why": "능동 관계의 현재분사/동명사 자리이므로 과거분사가 아니라 ~ing 형태가 맞습니다."
+    }
+  ]
+});
+
+QUIZ_DATA.items.push({
+  "id": "g38",
+  "cat": "grammar",
+  "no": "38",
+  "num": 21,
+  "title": "38번 · 반복이 만드는 환상적 진실",
+  "type": "어법 양자택일",
+  "instruction": "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
+  "paragraphs": [
+    "In 1977, psychologists Lynn Hasher and David Goldstein asked a group of college students how certain they {{1}} that sixty general-knowledge trivia-like statements were either true or false. The students were asked to evaluate the sixty statements three times, at two-week intervals. Crucially, only twenty of the statements were {{2}} each time; the other forty were new. The researchers then compared the ‘truth-ratings’ of the {{3}} versus non-{{4}} statements. What they {{5}} was astonishing. Regardless of whether the statement was true or false, belief in the truth of the claim went up as a function of repetition. In other words, the more often you hear a statement, the more ‘true’ it sounds. This became {{6}} as the illusory truth effect."
   ],
-  blanks: [
-    { n: 1, opts: ["as", "like"], answer: 0, why: "「serve as + 명사(~로 복무하다)」의 역할을 나타내는 전치사 as가 맞습니다." },
-    { n: 2, opts: ["that", "when"], answer: 0, why: "「It was + 강조 대상 + that ~」의 강조 구문이므로 that을 씁니다. 원문 during this time → 변형 during this period." },
-    { n: 3, opts: ["shaped", "shaping"], answer: 0, why: "관계사절의 주어 an article이 ‘형성한’ 주체이므로 과거 동사 shaped가 맞습니다. 원문 influenced → 변형 shaped, using → employing." },
-    { n: 4, opts: ["obtained", "obtaining"], answer: 0, why: "주어 he에 대한 정동사가 필요하므로 obtained가 맞습니다. 원문 earned → 변형 obtained." },
-    { n: 5, opts: ["concentrated", "concentrating"], answer: 0, why: "관계부사 where 뒤에 정동사가 필요하므로 concentrated가 맞습니다. 원문 focused on → 변형 concentrated on." },
-    { n: 6, opts: ["afterward", "after"], answer: 0, why: "명사구 뒤에서 ‘그로부터 3년 후에’를 나타내는 부사 afterward가 필요합니다. 원문 three years later → 변형 three years afterward." },
+  "blanks": [
+    {
+      "n": 1,
+      "choices": [
+        "were",
+        "was"
+      ],
+      "answer": 0,
+      "why": "주어의 수에 일치하는 be동사를 써야 합니다."
+    },
+    {
+      "n": 2,
+      "choices": [
+        "repeated",
+        "repeating"
+      ],
+      "answer": 0,
+      "why": "수동 관계(또는 완료형)이므로 과거분사(p.p.) 형태가 알맞습니다."
+    },
+    {
+      "n": 3,
+      "choices": [
+        "repeated",
+        "repeating"
+      ],
+      "answer": 0,
+      "why": "수동 관계(또는 완료형)이므로 과거분사(p.p.) 형태가 알맞습니다."
+    },
+    {
+      "n": 4,
+      "choices": [
+        "repeated",
+        "repeating"
+      ],
+      "answer": 0,
+      "why": "수동 관계(또는 완료형)이므로 과거분사(p.p.) 형태가 알맞습니다."
+    },
+    {
+      "n": 5,
+      "choices": [
+        "found",
+        "finding"
+      ],
+      "answer": 0,
+      "why": "수동 관계(또는 완료형)이므로 과거분사(p.p.) 형태가 알맞습니다."
+    },
+    {
+      "n": 6,
+      "choices": [
+        "known",
+        "knowing"
+      ],
+      "answer": 0,
+      "why": "수동 관계(또는 완료형)이므로 과거분사(p.p.) 형태가 알맞습니다."
+    }
+  ]
+});
+
+QUIZ_DATA.items.push({
+  "id": "g39",
+  "cat": "grammar",
+  "no": "39",
+  "num": 22,
+  "title": "39번 · 수압과 호흡 기체",
+  "type": "어법 양자택일",
+  "instruction": "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
+  "paragraphs": [
+    "The human body on the Earth’s surface experiences constant air pressure equal to 16-18 tons per square meter of its body surface. However, this pressure {{1}} not felt because external pressure {{2}} balanced by internal pressure in the lungs and air cavities of the body. During dives, in addition to atmospheric pressure, the pressure of the water also acts on the human body. When {{3}} underwater, to avoid {{4}} the pressure of the surrounding environment, it is necessary to maintain the condition of equal external and internal pressure. To achieve this, air or a breathing mixture is supplied to the diver under pressure equal to the pressure applied by the surrounding water. Water pressure increases proportionally with depth. It increases by 1 bar for every 10 meters. It follows {{5}} a diver at a depth of 10 meters experiences a pressure of 2 bar, and to stabilize pressure, the supply of a breathing mixture under a pressure of 2 atmospheres is {{6}}."
   ],
-  summary: "컴퓨터 마우스를 시연하고 인간-컴퓨터 상호작용을 바꾼 공학자 Douglas Engelbart의 생애. 핵심 어휘를 고급 어휘로 바꾸어 출제했다(예: transformed → revolutionized, enhance → augment, earned → obtained, focused on → concentrated on)."
-},
-{
-  id: "g29",
-  cat: "grammar",
-  no: "29",
-  num: 12,
-  title: "29번 · 불멸의 히드라와 해파리",
-  type: "어법 양자택일",
-  instruction: "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
-  paragraphs: [
-    "Because hydra and the immortal jellyfish display no evident signs of aging, they are frequently {{1}} biologically immortal. This does not imply that they never die. Nor does it mean that they cannot perish from biological causes. Yet, unlike nearly every other animal, their likelihood of dying does not {{2}} with age. Species such as hydra and the immortal jellyfish intrigue gerontologists because they {{3}} clues about how to vanquish the aging process. Yet their capacity to regenerate entire body parts, or even a whole organism, {{4}} them more akin to trees than to us. Although we may glean some fascinating insights about their absence of apparent aging, it remains entirely unclear how {{5}} those findings will prove to human aging. Sometimes biology is universal, especially when it pertains to fundamental mechanisms. But in other cases, even discoveries in rats or mice, {{6}} are mammals and biologically far closer to us, are difficult to translate into humans. It may be a very long time before any findings gleaned from hydra or jellyfish prove useful to us.",
+  "blanks": [
+    {
+      "n": 1,
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answer": 0,
+      "why": "주어와 동사의 수일치를 확인해야 하는 자리입니다."
+    },
+    {
+      "n": 2,
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answer": 0,
+      "why": "주어와 동사의 수일치를 확인해야 하는 자리입니다."
+    },
+    {
+      "n": 3,
+      "choices": [
+        "submerged",
+        "submerging"
+      ],
+      "answer": 0,
+      "why": "수동 관계(또는 완료형)이므로 과거분사(p.p.) 형태가 알맞습니다."
+    },
+    {
+      "n": 4,
+      "choices": [
+        "feeling",
+        "felt"
+      ],
+      "answer": 0,
+      "why": "능동 관계의 현재분사/동명사 자리이므로 과거분사가 아니라 ~ing 형태가 맞습니다."
+    },
+    {
+      "n": 5,
+      "choices": [
+        "that",
+        "what"
+      ],
+      "answer": 0,
+      "why": "선행사 또는 접속사 자리이므로 관계대명사 what이 아니라 that이 알맞습니다."
+    },
+    {
+      "n": 6,
+      "choices": [
+        "required",
+        "requiring"
+      ],
+      "answer": 0,
+      "why": "수동 관계(또는 완료형)이므로 과거분사(p.p.) 형태가 알맞습니다."
+    }
+  ]
+});
+
+QUIZ_DATA.items.push({
+  "id": "g40",
+  "cat": "grammar",
+  "no": "40",
+  "num": 23,
+  "title": "40번 · 미역취의 화학 경보",
+  "type": "어법 양자택일",
+  "instruction": "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
+  "paragraphs": [
+    "Researchers recently {{1}} that goldenrods that live in peaceful areas without much threat from predators will issue chemical alarm calls, but nearby plants ignore them. In nature, plants face attacks from hungry insects all the time, so many plants have evolved chemical defenses against them. When attacked, goldenrods release volatile organic compounds (VOCs) into the air, and neighboring goldenrods can sense these signals and prepare {{2}} own defenses. However, when goldenrods grow in an environment {{3}} herbivores {{4}} been absent for several generations, they still emit the alarm chemicals when damaged, yet {{5}} neighbors no longer respond by activating defensive traits. Producing unnecessary defenses {{6}} costly, so plants in safe environments seem to stop paying attention to false alarms."
   ],
-  blanks: [
-    { n: 1, opts: ["termed", "terming"], answer: 0, why: "they는 ‘불린다’는 수동의 대상이므로 과거분사 termed가 맞습니다. 원문 called → 변형 termed." },
-    { n: 2, opts: ["escalate", "escalating"], answer: 0, why: "조동사 does not 뒤에는 동사원형이 와야 합니다. 원문 increase → 변형 escalate." },
-    { n: 3, opts: ["may yield", "may yielded"], answer: 0, why: "조동사 may 뒤에는 동사원형이 와야 하므로 may yield가 맞습니다. 원문 may provide → 변형 may yield." },
-    { n: 4, opts: ["renders", "render"], answer: 0, why: "주어가 their capacity(단수)이므로 단수 동사 renders가 맞습니다. 원문 makes → 변형 renders, similar → akin." },
-    { n: 5, opts: ["pertinent", "pertinently"], answer: 0, why: "how + 형용사 + 주어 + 동사(얼마나 …한지)의 어순이므로 형용사 pertinent가 맞습니다. 원문 relevant → 변형 pertinent." },
-    { n: 6, opts: ["which", "what"], answer: 0, why: "앞의 rats or mice를 선행사로 하는 관계대명사 which가 필요합니다." },
+  "blanks": [
+    {
+      "n": 1,
+      "choices": [
+        "found",
+        "finding"
+      ],
+      "answer": 0,
+      "why": "수동 관계(또는 완료형)이므로 과거분사(p.p.) 형태가 알맞습니다."
+    },
+    {
+      "n": 2,
+      "choices": [
+        "their",
+        "its"
+      ],
+      "answer": 0,
+      "why": "복수 명사를 가리키는 소유격이므로 its가 아니라 their가 알맞습니다."
+    },
+    {
+      "n": 3,
+      "choices": [
+        "where",
+        "which"
+      ],
+      "answer": 0,
+      "why": "뒤에 완전한 절이 이어지는 관계부사 자리이므로 which가 아니라 where가 맞습니다."
+    },
+    {
+      "n": 4,
+      "choices": [
+        "have",
+        "has"
+      ],
+      "answer": 0,
+      "why": "주어의 단·복수에 따른 동사 수일치 자리입니다."
+    },
+    {
+      "n": 5,
+      "choices": [
+        "their",
+        "its"
+      ],
+      "answer": 0,
+      "why": "복수 명사를 가리키는 소유격이므로 its가 아니라 their가 알맞습니다."
+    },
+    {
+      "n": 6,
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answer": 0,
+      "why": "주어와 동사의 수일치를 확인해야 하는 자리입니다."
+    }
+  ]
+});
+
+QUIZ_DATA.items.push({
+  "id": "g41",
+  "cat": "grammar",
+  "no": "41",
+  "num": 24,
+  "title": "41~42번 · 웹 디자인과 지속가능성",
+  "type": "어법 양자택일",
+  "instruction": "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
+  "paragraphs": [
+    "Patterns such as infinite scroll, autoplaying videos, or {{1}} an account just to make a purchase all interfere with the user’s control over their own experience. From a sustainability perspective, many of these patterns encourage overconsumption of data and attention. Infinite scroll keeps loading new content whether the user wants it or not, increasing data usage and device processing. Autoplay forces media to load and play even for people who may never watch it. These choices consume more energy on both the user’s device and the servers delivering the content. Take the decision by a popular music streaming platform to replace static album artwork with short video loops by default. This change significantly increases data usage and battery consumption, while the option to disable it {{2}} buried deep in the settings. As a result, most users consume more resources unless they actively search for a way to opt out. It {{3}} important to acknowledge {{4}} web design always nudges behavior in some way. Showing consequences and highlighting options {{5}} all forms of influence. The ethical line {{6}} not whether nudging exists, but whether it is transparent, reversible, and aligned with the user’s interests. In many cases, the most responsible approach is to make the lower‐impact option the default, while keeping alternatives clearly available. Defaults are powerless, and when chosen carefully, they can reduce environmental impact without removing user agency."
   ],
-  summary: "노화의 흔적을 보이지 않는 히드라와 불멸의 해파리가 노화 연구에 주는 단서와, 그 발견이 인간 노화에 적용되기까지의 불확실성. 핵심 어휘를 고급 어휘로 바꾸어 출제했다(예: exhibit → display, increase → escalate, defeat → vanquish, relevant → pertinent, closest → far closer)."
-},
-{
-  id: "g30",
-  cat: "grammar",
-  no: "30",
-  num: 13,
-  title: "30번 · 보조금과 전력회사의 자유",
-  type: "어법 양자택일",
-  instruction: "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
-  paragraphs: [
-    "Subsidies, taxes, and regulations can all {{1}} power plants toward polluting less by switching away from coal. In every case, profits can be greater after making the transition, even when the associated costs are {{2}} into account. Power plants prefer subsidies to regulations or taxes. The reason is evident. They would rather {{3}} money from the government than bear the costs themselves. Yet the “expansion” of their opportunity set through subsidies must be {{4}} by the contraction of the opportunity set of others. The electricity companies’ “freedom” is curtailed at the expense of the ordinary individual, who must {{5}} heavier taxation to finance the subsidy. Moreover, from the standpoint of pure efficiency, the subsidy distorts the economy because the electricity company does not face the full costs of what it does, even if it {{6}} in curbing emissions. Indeed, electricity prices may end up lower than they ought to be and electricity consumption higher, which will aggravate global warming, even though emissions per unit of electricity have been reduced.",
-  ],
-  blanks: [
-    { n: 1, opts: ["steer", "steering"], answer: 0, why: "조동사 can 뒤에는 동사원형이 와야 합니다. 원문 lead to → 변형 steer toward." },
-    { n: 2, opts: ["taken", "taking"], answer: 0, why: "「take A into account」의 수동태이므로 과거분사 taken이 맞습니다." },
-    { n: 3, opts: ["receive", "receiving"], answer: 0, why: "「would rather + 동사원형 ~ than + 동사원형」 구문이므로 원형 receive가 맞습니다. 원문 prefer to receive → 변형 would rather receive." },
-    { n: 4, opts: ["offset", "offsetting"], answer: 0, why: "수동태 「be + p.p.」이므로 과거분사 offset이 맞습니다. 원문 has to be matched by → 변형 must be offset by." },
-    { n: 5, opts: ["endure", "enduring"], answer: 0, why: "조동사 must 뒤에는 동사원형이 와야 합니다. 원문 suffer from → 변형 endure." },
-    { n: 6, opts: ["succeeds", "succeed"], answer: 0, why: "주어 it이 단수이므로 succeeds가 맞습니다. 원문 is successful in limiting → 변형 succeeds in curbing." },
-  ],
-  summary: "보조금은 전력회사의 기회 집합을 넓히는 대신 일반 시민의 기회 집합을 줄이고, 순수 효율의 관점에서도 경제를 왜곡한다는 내용. 핵심 어휘를 고급 어휘로 바꾸어 출제했다(예: lead to → steer toward, higher → greater, pay → bear, suffer from → endure, worsen → aggravate)."
-},
-{
-  id: "g31",
-  cat: "grammar",
-  no: "31",
-  num: 14,
-  title: "31번 · 스타트렉 경제와 희소성",
-  type: "어법 양자택일",
-  instruction: "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
-  paragraphs: [
-    "Few people may view the Star Trek universe through an economic lens, yet doing so offers a window into a world that might soon be upon us. All of classical economics rests on the premise that there is {{1}} enough of anything to supply everyone with everything they want or need. Consequently, we rely on markets and pricing {{2}} goods, services, and resources to where they might yield the greatest benefit. In Star Trek, however, there is {{3}} scarcity. Technology has {{4}} that society to synthesize any food they desire, transport themselves thousands of miles in the blink of an eye, communicate across light-years, and voyage among the stars. All of humanity in that world has been thoroughly educated so that they can {{5}} in this prosperity. Everyone is an explorer, researcher, engineer, artist, doctor, or counselor. Generative AI has the potential to {{6}} many dimensions of our own society similarly abundant.",
-  ],
-  blanks: [
-    { n: 1, opts: ["seldom", "seldomly"], answer: 0, why: "enough를 수식하는 부사는 seldom입니다(seldomly는 쓰지 않습니다). 원문 not usually → 변형 seldom." },
-    { n: 2, opts: ["to allocate", "allocating"], answer: 0, why: "목적을 나타내는 to부정사가 필요합니다. 원문 we use ~ to allocate → 변형 rely on ~ to allocate." },
-    { n: 3, opts: ["little", "few"], answer: 0, why: "불가산 명사 scarcity를 꾸미므로 little이 맞습니다." },
-    { n: 4, opts: ["enabled", "enabling"], answer: 0, why: "현재완료 「has + p.p.」이므로 과거분사 enabled가 맞습니다. 원문 has allowed → 변형 has enabled." },
-    { n: 5, opts: ["partake", "partaking"], answer: 0, why: "조동사 can 뒤에는 동사원형이 와야 합니다. 원문 participate in → 변형 partake in." },
-    { n: 6, opts: ["make", "making"], answer: 0, why: "「the potential to + 동사원형」이므로 원형 make가 맞습니다." },
-  ],
-  summary: "고전 경제학의 전제인 희소성이 스타트렉 세계에서는 거의 사라졌고, 생성형 AI가 우리 사회의 여러 영역을 그처럼 풍요롭게 만들 잠재력이 있다는 내용. 핵심 어휘를 고급 어휘로 바꾸어 출제했다(예: provides → offers, notion → premise, result in → yield, has allowed → has enabled, participate in → partake in)."
-},
-{
-  id: "g32",
-  cat: "grammar",
-  no: "32",
-  num: 15,
-  title: "32번 · 들린다는 느낌의 세 조건",
-  type: "어법 양자택일",
-  instruction: "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
-  paragraphs: [
-    "People, whether customers or otherwise, {{1}} to feel heard. When someone contacts customer service, requests to speak with a manager, or enters your office with something on their mind, they want to sense that someone is {{2}} to their concerns and intends to address them. Yet for someone to feel heard, three conditions must {{3}}. First, they must feel that the other person paid attention to what they said. Second, they must feel that the other person grasped what they said. And third, the other person must {{4}} that they listened. This last element is crucial. Imagine {{5}} with someone who offered no response. They might have attended to everything we said. They might even have comprehended it entirely. But without some sort of outward signal {{6}} that they listened, it is impossible to tell whether or not they actually did.",
-  ],
-  blanks: [
-    { n: 1, opts: ["wish", "wishes"], answer: 0, why: "주어 People이 복수이므로 wish가 맞습니다. 원문 want → 변형 wish." },
-    { n: 2, opts: ["attending", "attended"], answer: 0, why: "is와 함께 진행을 나타내는 현재분사 attending이 맞습니다. 원문 listening to → 변형 attending to." },
-    { n: 3, opts: ["be met", "meet"], answer: 0, why: "conditions는 ‘충족되는’ 대상이므로 수동태 be met가 맞습니다. 원문 have to happen → 변형 must be met." },
-    { n: 4, opts: ["demonstrate", "demonstrates"], answer: 0, why: "조동사 must 뒤에는 동사원형이 와야 합니다. 원문 has to ~ → 변형 must demonstrate." },
-    { n: 5, opts: ["conversing", "converse"], answer: 0, why: "전치사 없이 동사 Imagine의 목적어로 쓰인 동명사 conversing이 맞습니다. 원문 talking to → 변형 conversing with." },
-    { n: 6, opts: ["indicating", "indicated"], answer: 0, why: "signal이 ‘나타내는’ 주체이므로 현재분사 indicating이 맞습니다. 원문 that indicates → 변형 indicating." },
-  ],
-  summary: "상대가 내 말을 ‘들었다’고 느끼게 하려면 주의를 기울였고 이해했으며 들었다는 외적 신호를 보냈다는 세 가지가 모두 확인되어야 한다는 내용. 핵심 어휘를 고급 어휘로 바꾸어 출제했다(예: want → wish, calls → contacts, address → intends to address, understood → grasped, key → crucial)."
-},
-{
-  id: "g33",
-  cat: "grammar",
-  no: "33",
-  num: 16,
-  title: "33번 · 공간과 장소, 경험의 매개",
-  type: "어법 양자택일",
-  instruction: "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
-  paragraphs: [
-    "The very fact that all of our experiences “take place” in a physical space renders that space {{1}} from what defines it — from the event that {{2}} within it. The tree and the ground beneath it are inseparable from what occurred there. This intertwining of space, place, and experience challenges the notion of place as a passive backdrop. If place and space lie at the very heart of experience, we must accept the possibility {{3}} the spatial framework is the medium of all experiences — actions, thoughts, memories, and feelings of every place — not merely a background or context exterior {{4}} experience (as is commonly assumed). Belgian literary critic Georges Poulet {{5}} the point elegantly, writing of the space created in Marcel Proust’s great novel In Search of Lost Time: “Beings surround themselves with the places where they find themselves, the way one {{6}} oneself up in a garment that is at one and the same time a disguise and a characterization. Without places, beings would be only abstractions.”",
-  ],
-  blanks: [
-    { n: 1, opts: ["inseparable", "inseparably"], answer: 0, why: "「render + 목적어 + 형용사」 구문이므로 형용사 inseparable이 맞습니다. 원문 makes ~ inseparable → 변형 renders." },
-    { n: 2, opts: ["unfolded", "unfolding"], answer: 0, why: "관계사절의 정동사가 필요하므로 과거 동사 unfolded가 맞습니다. 원문 took place → 변형 unfolded." },
-    { n: 3, opts: ["that", "what"], answer: 0, why: "동격의 접속사 that이 이끄는 명사절이 필요합니다." },
-    { n: 4, opts: ["to", "of"], answer: 0, why: "「exterior to ~(~의 외부에 있는)」로 전치사 to를 씁니다." },
-    { n: 5, opts: ["articulated", "articulating"], answer: 0, why: "주어 Georges Poulet에 대한 정동사가 필요합니다. 원문 made the point → 변형 articulated the point." },
-    { n: 6, opts: ["wraps", "wrap"], answer: 0, why: "주어 one이 단수이므로 wraps가 맞습니다." },
-  ],
-  summary: "공간과 장소는 경험의 외부 배경이 아니라 경험 자체를 이루는 매개이며, 이는 장소를 수동적 배경으로 보는 관점에 도전한다는 내용. 핵심 어휘를 고급 어휘로 바꾸어 출제했다(예: makes → renders, took place → unfolded, made the point → articulated the point, commonly supposed → commonly assumed)."
-},
-{
-  id: "g34",
-  cat: "grammar",
-  no: "34",
-  num: 17,
-  title: "34번 · 모델과 단순화 가정",
-  type: "어법 양자택일",
-  instruction: "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
-  paragraphs: [
-    "However you choose to {{1}} your evolutionary system of interest — suppose it is cell phones — certain things must simply be taken as given by your model, such as the fact {{2}} new ideas arise at particular moments. Indeed, every model must adopt simplifying assumptions of this kind. When Wallace and Darwin presented their verbal model of biological evolution, little was {{3}} about how variation generation and inheritance operated. They merely took it as given that these processes {{4}} somehow. Even at the finest level of detail, simplifying assumptions are {{5}}. Physicists, for instance, must take as given the mass and charge of fundamental particles. In a model of atomic bonds, physicists make no attempt {{6}} why electrons possess their particular mass and charge; they simply accept the measured values and proceed. The key point is that we can construct useful models at one level of analysis without a complete accounting of what is happening at all other levels.",
-  ],
-  blanks: [
-    { n: 1, opts: ["delineate", "delineating"], answer: 0, why: "「choose to + 동사원형」이므로 원형 delineate가 맞습니다." },
-    { n: 2, opts: ["that", "what"], answer: 0, why: "the fact와 동격을 이루는 접속사 that이 필요합니다. 원문 emerge → 변형 arise." },
-    { n: 3, opts: ["known", "knowing"], answer: 0, why: "little was known(거의 알려지지 않았다)의 수동태이므로 과거분사 known이 맞습니다." },
-    { n: 4, opts: ["occurred", "occurring"], answer: 0, why: "that절의 정동사가 필요하므로 과거 동사 occurred가 맞습니다. 원문 happened → 변형 occurred." },
-    { n: 5, opts: ["indispensable", "indispensably"], answer: 0, why: "주격 보어로 형용사 indispensable(없어서는 안 될)가 필요합니다. 원문 we need ~ → 변형 are indispensable." },
-    { n: 6, opts: ["to explain", "explaining"], answer: 0, why: "「make no attempt to + 동사원형(~하려 하지 않는다)」 구문입니다. 원문 don’t attempt to explain → 변형 make no attempt to explain." },
-  ],
-  summary: "모든 모델은 어떤 층위의 현상을 설명하기 위해 다른 층위의 현상을 단순화된 가정으로 받아들여야 하며, 그래도 유용한 모델을 세울 수 있다는 내용. 핵심 어휘를 고급 어휘로 바꾸어 출제했다(예: emerge → arise, knowledge → known, happened somehow → occurred somehow, attempt → make no attempt, move on → proceed)."
-},
-{
-  id: "g35",
-  cat: "grammar",
-  no: "35",
-  num: 18,
-  title: "35번 · 번아웃의 구조적 재정의",
-  type: "어법 양자택일",
-  instruction: "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
-  paragraphs: [
-    "The recognition of burnout as an occupational phenomenon by the WHO in 2019 {{1}} a pivotal moment in the discourse on workplace mental health. This designation reframes clinical assessment and organizational responsibility, {{2}} attention toward systemic prevention. It invites employers to {{3}} structural interventions rather than relying exclusively on individual-level remedies. In practice, this entails clinicians {{4}} with occupational health and leadership to tackle root causes. Individuals can facilitate their own recovery from burnout by altering the patterns that generate stress. It signaled a departure from viewing burnout as a personal failing or a matter of individual resilience, toward understanding it as a structural issue {{5}} in organizational culture, leadership practices, and the broader socio-economic context of work. This reframing is indispensable, for it opens the door to systemic interventions and policy-level changes instead of {{6}} the burden solely on individuals to cope or adapt.",
-  ],
-  blanks: [
-    { n: 1, opts: ["constituted", "constituting"], answer: 0, why: "주어 The recognition에 대한 정동사가 필요합니다. 원문 marked → 변형 constituted." },
-    { n: 2, opts: ["redirecting", "redirected"], answer: 0, why: "앞 절 전체를 받는 분사구문이므로 현재분사 redirecting이 맞습니다. 원문 shifting → 변형 redirecting." },
-    { n: 3, opts: ["embrace", "embracing"], answer: 0, why: "「invite + 목적어 + to부정사」 구문이므로 원형 embrace가 맞습니다. 원문 adopt → 변형 embrace." },
-    { n: 4, opts: ["collaborating", "collaborate"], answer: 0, why: "「entail + 목적어 + -ing」 구조로 목적격과 분사가 이어지므로 collaborating이 맞습니다." },
-    { n: 5, opts: ["embedded", "embedding"], answer: 0, why: "issue는 조직 문화에 ‘자리 잡은(수동)’ 대상이므로 과거분사 embedded가 맞습니다. 원문 rooted in → 변형 embedded in." },
-    { n: 6, opts: ["placing", "placed"], answer: 0, why: "전치사 instead of의 목적어로 동명사 placing이 필요합니다. 원문 placing the burden → 그대로 유지했습니다." },
-  ],
-  summary: "WHO가 번아웃을 직업적 현상으로 인정한 것은 번아웃을 개인의 실패가 아니라 조직 문화와 노동 구조에 뿌리내린 문제로 재정의한 전환점이었다는 내용. 핵심 어휘를 고급 어휘로 바꾸어 출제했다(예: marked → constituted, shifting → redirecting, adopt → embrace, relying solely on → relying exclusively on, essential → indispensable)."
-},
-{
-  id: "g36",
-  cat: "grammar",
-  no: "36",
-  num: 19,
-  title: "36번 · 소리는 뇌에서 시작된다",
-  type: "어법 양자택일",
-  instruction: "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
-  paragraphs: [
-    "All sound {{1}} in some form of motion — something that disturbs molecules in air, water, steel, wood, or another medium. Isaac Newton observed that light waves are colorless; the perception of color {{2}} only in the brain of a living organism.",
-    "We can quantify that disturbance with gauges and instruments, yet until it {{3}} a brain, it is not sound. You may have encountered the old philosophical riddle, “If a tree falls in the forest and no one is there to hear it, does it make a sound?”",
-    "No, because sound is a psychological construct, a product of brains. That tree will disturb molecules and create a mess, but if no creature {{4}} it — no bird, fox, or human — it has not produced sound.",
-    "The same holds true of sound. Thus the perception of sound {{5}} at our eardrums — before reaching our eardrums, it is nothing more than the {{6}} of molecules.",
-  ],
-  blanks: [
-    { n: 1, opts: ["originates", "originate"], answer: 0, why: "「All sound」는 소리 전체를 가리키는 단수 취급이므로 originates가 맞습니다. 원문 begins with → 변형 originates in." },
-    { n: 2, opts: ["arises", "arise"], answer: 0, why: "주어 the perception of color가 단수이므로 arises가 맞습니다. 원문 occurs → 변형 arises." },
-    { n: 3, opts: ["reaches", "reach"], answer: 0, why: "주어 it(교란)이 단수이므로 reaches가 맞습니다. 원문 hits → 변형 reaches." },
-    { n: 4, opts: ["hears", "hear"], answer: 0, why: "주어 no creature가 단수 취급되므로 hears가 맞습니다." },
-    { n: 5, opts: ["commences", "commencing"], answer: 0, why: "문장의 정동사가 필요하므로 commences가 맞습니다. 원문 begins → 변형 commences." },
-    { n: 6, opts: ["disturbance", "disturb"], answer: 0, why: "the와 of 사이에는 명사 disturbance가 와야 합니다. 원문 disturbance → 그대로 두고 품사 판단을 묻는 문항입니다." },
-  ],
-  summary: "소리는 분자의 교란 자체가 아니라 뇌가 만들어 내는 심리적 개념이므로, 듣는 생명체가 없으면 소리도 없다는 내용. 핵심 어휘를 고급 어휘로 바꾸어 출제했다(예: begins with → originates in, measure → gauge, heard → encountered, concept → construct, commenced → commences)."
-},
-{
-  id: "g37",
-  cat: "grammar",
-  no: "37",
-  num: 20,
-  title: "37번 · 원격 협업의 이음새",
-  type: "어법 양자택일",
-  instruction: "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
-  paragraphs: [
-    "When people are collaborating face to face they can easily see each other and the range of different communication cues being used, so the task space is a {{1}} of the communication space.",
-    "Ishii, a professor at the MIT Media Lab, {{2}} this as seamless communication because there is no functional {{3}} between the task and communication space. However, when people are working remotely, the task space is often {{4}} from the communication space.",
-    "For example, when video conferencing, people may have the face of their collaborator on one screen, while looking at a shared document on another. In this case, it is impossible to see many of the remote collaborator’s communication cues {{5}} looking at the task space.",
-    "So, there is an artificial seam between the communication space and task space. This is the type of impact of remote communication technology that needs to be {{6}} through communication models.",
-  ],
-  blanks: [
-    { n: 1, opts: ["subset", "submission"], answer: 0, why: "수학적 ‘부분집합’을 뜻하는 subset이 문맥에 맞습니다. 원문 subset 그대로이며 철자·의미가 비슷한 submission과 구별하는 문항입니다." },
-    { n: 2, opts: ["characterizes", "characterize"], answer: 0, why: "주어 Ishii가 단수이므로 characterizes가 맞습니다. 원문 describes → 변형 characterizes." },
-    { n: 3, opts: ["division", "divide"], answer: 0, why: "형용사 functional 뒤에는 명사 division이 필요합니다. 원문 separation → 변형 division." },
-    { n: 4, opts: ["separated", "separating"], answer: 0, why: "task space는 ‘분리되는’ 대상이므로 수동태 separated가 맞습니다." },
-    { n: 5, opts: ["at the same time as", "at the same time with"], answer: 0, why: "「at the same time as + 동명사(~하는 것과 동시에)」로 as를 씁니다." },
-    { n: 6, opts: ["anticipated", "anticipating"], answer: 0, why: "impact는 ‘예측되는’ 대상이므로 수동태 anticipated가 맞습니다. 원문 predicted → 변형 anticipated." },
-  ],
-  summary: "대면 협업에서는 과업 공간이 의사소통 공간의 부분집합이지만, 원격 협업에서는 두 공간 사이에 인위적인 이음새가 생긴다는 내용. 핵심 어휘를 고급 어휘로 바꾸어 출제했다(예: collaborating → working together, describes → characterizes, separation → division, predicted → anticipated)."
-},
-{
-  id: "g38",
-  cat: "grammar",
-  no: "38",
-  num: 21,
-  title: "38번 · 반복이 만드는 환상적 진실",
-  type: "어법 양자택일",
-  instruction: "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
-  paragraphs: [
-    "In 1977, psychologists Lynn Hasher and David Goldstein asked a group of college students how certain they were {{1}} sixty general-knowledge, trivia-like statements were either true or false. The students were asked to evaluate the sixty statements three times, at two-week intervals. ( ①) Crucially, only twenty of the statements {{2}} each time; the other forty {{3}} new. ( ②) The researchers then compared the “truth ratings” of the repeated and non-repeated statements. ( ③) What they {{4}} was astonishing. ( ④) In other words, the more frequently you {{5}} a statement, the more “true” it sounds. ( ⑤) This came to {{6}} as the illusory truth effect.",
-  ],
-  blanks: [
-    { n: 1, opts: ["that", "what"], answer: 0, why: "certain 뒤의 절을 이끄는 접속사 that이 필요합니다." },
-    { n: 2, opts: ["recurred", "recurring"], answer: 0, why: "문장의 정동사가 필요하므로 과거 동사 recurred가 맞습니다. 원문 repeated → 변형 recurred." },
-    { n: 3, opts: ["were", "was"], answer: 0, why: "주어 the other forty(40개)가 복수이므로 were가 맞습니다." },
-    { n: 4, opts: ["discovered", "discovering"], answer: 0, why: "관계대명사 What절의 정동사가 필요하므로 discovered가 맞습니다. 원문 found → 변형 discovered." },
-    { n: 5, opts: ["encounter", "encountering"], answer: 0, why: "주어 you에 대한 정동사가 필요하므로 encounter가 맞습니다. 원문 hear → 변형 encounter." },
-    { n: 6, opts: ["be known", "being known"], answer: 0, why: "「come to + 동사원형」이므로 be known이 맞습니다. 원문 became known → 변형 came to be known." },
-  ],
-  summary: "같은 진술을 반복해서 접할수록 그 진술을 참이라고 믿는 정도가 높아지는 ‘환상적 진실 효과’를 확인한 1977년 실험. 핵심 어휘를 고급 어휘로 바꾸어 출제했다(예: repeated → recurred, found → discovered, the more often → the more frequently, hear → encounter, became known → came to be known)."
-},
-{
-  id: "g39",
-  cat: "grammar",
-  no: "39",
-  num: 22,
-  title: "39번 · 수압과 호흡 기체",
-  type: "어법 양자택일",
-  instruction: "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
-  paragraphs: [
-    "The human body on the Earth’s surface {{1}} constant air pressure amounting to 16-18 tons per square meter of its body surface. Yet this pressure is {{2}} because external pressure is {{3}} by internal pressure within the lungs and air cavities of the body. ( ①) During dives, in addition to atmospheric pressure, the pressure of the water {{4}} upon the human body. ( ②) To accomplish this, air or a breathing mixture is supplied to the diver under pressure equal to that exerted by the surrounding water. ( ③) Water pressure escalates {{5}} with depth. ( ④) It rises by 1 bar for every 10 meters. ( ⑤) It follows that a diver at a depth of 10 meters experiences a pressure of 2 bar, and to stabilize pressure, the supply of a breathing mixture under a pressure of 2 atmospheres {{6}}.",
-  ],
-  blanks: [
-    { n: 1, opts: ["endures", "endure"], answer: 0, why: "주어 The human body가 단수이므로 endures가 맞습니다. 원문 experiences → 변형 endures." },
-    { n: 2, opts: ["imperceptible", "imperceptibly"], answer: 0, why: "be동사의 주격 보어로 형용사 imperceptible(감지할 수 없는)이 필요합니다. 원문 is not felt → 변형 is imperceptible." },
-    { n: 3, opts: ["counterbalanced", "counterbalancing"], answer: 0, why: "external pressure는 ‘상쇄되는’ 대상이므로 수동태 counterbalanced가 맞습니다. 원문 balanced → 변형 counterbalanced." },
-    { n: 4, opts: ["acts", "acting"], answer: 0, why: "주어 the pressure가 단수이므로 acts가 맞습니다. 원문 acts on → 변형 acts upon." },
-    { n: 5, opts: ["proportionally", "proportional"], answer: 0, why: "동사 escalates를 수식하는 부사가 필요합니다. 원문 increases proportionally → 변형 escalates proportionally." },
-    { n: 6, opts: ["is required", "are required"], answer: 0, why: "주어 중심이 the supply(단수)이므로 is required가 맞습니다." },
-  ],
-  summary: "잠수 중에는 수압이 깊이에 비례해 커지므로, 외부 압력과 내부 압력을 같게 유지하도록 같은 압력의 호흡 기체를 공급해야 한다는 내용. 핵심 어휘를 고급 어휘로 바꾸어 출제했다(예: experiences → endures, not felt → imperceptible, balanced → counterbalanced, increases → escalates, required → is required)."
-},
-{
-  id: "g40",
-  cat: "grammar",
-  no: "40",
-  num: 23,
-  title: "40번 · 미역취의 화학 경보",
-  type: "어법 양자택일",
-  instruction: "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
-  paragraphs: [
-    "Researchers recently discovered that goldenrods {{1}} in tranquil areas with little threat from predators will emit chemical alarm calls that are remarkably specific — intelligible only to their close kin — on the rare occasion {{2}} they are attacked. But goldenrods in more hostile territory signal to their neighbors using chemical phrases readily {{3}} by all the goldenrod in the vicinity, not merely their biological kin. Instead of {{4}} coded whisper networks, these goldenrods broadcast the threat over a loudspeaker, so to speak. It is the first time research has {{5}} that such chemical communications benefit not only the plant receiving them but also the sender. When times are truly harsh, you do not want to be left standing in a field alone. There will be no one to mate with, no one {{6}} bring in pollinators.",
-  ],
-  blanks: [
-    { n: 1, opts: ["dwelling", "dwell"], answer: 0, why: "명사 goldenrods를 뒤에서 수식하는 현재분사 dwelling이 필요합니다." },
-    { n: 2, opts: ["that", "what"], answer: 0, why: "the rare occasion과 동격을 이루는 접속사 that이 필요합니다." },
-    { n: 3, opts: ["understood", "understanding"], answer: 0, why: "phrases는 ‘이해되는’ 대상이므로 과거분사 understood가 맞습니다." },
-    { n: 4, opts: ["employing", "employed"], answer: 0, why: "전치사 Instead of의 목적어로 동명사 employing이 필요합니다. 원문 using → 변형 employing." },
-    { n: 5, opts: ["confirmed", "confirming"], answer: 0, why: "현재완료 「has + p.p.」이므로 과거분사 confirmed가 맞습니다." },
-    { n: 6, opts: ["to help", "helping"], answer: 0, why: "「no one to + 동사원형(~할 사람이 아무도 없다)」이므로 to help가 맞습니다." },
-  ],
-  summary: "포식자 위협이 적은 평화로운 지역의 미역취는 가족에게만 통하는 구체적 화학 경보를, 적대적인 지역의 미역취는 모든 미역취가 알아듣는 화학 신호를 보내 발신자와 수신자 모두에게 이익이 된다는 내용. 핵심 어휘를 고급 어휘로 바꾸어 출제했다(예: found → discovered, issue → emit, comprehensible → intelligible, using → employing, beneficial → benefit)."
-},
-{
-  id: "g41",
-  cat: "grammar",
-  no: "41",
-  num: 24,
-  title: "41~42번 · 웹 디자인과 지속가능성",
-  type: "어법 양자택일",
-  instruction: "다음 글의 빈칸 (1)~(6)에서 어법상 알맞은 것을 고르시오.",
-  paragraphs: [
-    "Design patterns such as infinite scroll, autoplaying videos, or requiring an account merely to make a purchase all {{1}} the user’s control over their own experience. From a sustainability standpoint, many of these patterns {{2}} overconsumption of data and attention. Infinite scroll keeps loading new content whether the user wants it {{3}}, escalating data usage and device processing. Autoplay compels media {{4}} and play even for people who may never watch it. Such choices consume more energy on both the user’s device and the servers delivering the content. Consider the decision by a popular music streaming platform to replace static album artwork with short video loops by default. This change markedly increases data usage and battery consumption, while the option to disable it {{5}} buried deep in the settings. As a result, most users consume more resources unless they actively seek out a way to opt out.",
-    "It is important to acknowledge that web design invariably {{6}} behavior in some way. Displaying consequences and highlighting options are all forms of influence. The ethical line is not whether nudging exists, but whether it is transparent, reversible, and aligned with the user’s interests. In many cases, the most responsible approach is to make the lower-impact option the default, while keeping alternatives plainly available. Defaults are powerless, and when chosen judiciously, they can curb environmental impact without removing user agency.",
-  ],
-  blanks: [
-    { n: 1, opts: ["undermine", "undermines"], answer: 0, why: "주어 Design patterns가 복수이므로 undermine이 맞습니다. 원문 interfere with → 변형 undermine." },
-    { n: 2, opts: ["foster", "fosters"], answer: 0, why: "many of ~는 복수 취급이므로 foster가 맞습니다. 원문 encourage → 변형 foster." },
-    { n: 3, opts: ["or not", "or no"], answer: 0, why: "「whether A or not」의 형태로 or not을 씁니다." },
-    { n: 4, opts: ["to load", "loading"], answer: 0, why: "「compel + 목적어 + to부정사(~가 …하도록 강제하다)」 구문입니다. 원문 forces media to load → 변형 compels." },
-    { n: 5, opts: ["lies", "lays"], answer: 0, why: "‘놓여 있다’라는 자동사 lie의 3인칭 단수 lies가 맞습니다(lay는 타동사). 원문 is buried → 변형 lies buried." },
-    { n: 6, opts: ["nudges", "nudge"], answer: 0, why: "주어 web design이 단수이므로 nudges가 맞습니다." },
-  ],
-  summary: "무한 스크롤·자동 재생 같은 디자인 패턴은 사용자의 통제를 약화시키고 자원 소비를 늘리므로, 윤리적인 선은 유도 자체가 아니라 투명성·되돌릴 수 있음·사용자 이익과의 일치에 있다는 내용. 핵심 어휘를 고급 어휘로 바꾸어 출제했다(예: interfere with → undermine, encourage → foster, increases → escalating, forces → compels, reduce → curb)."
-}
-);
+  "blanks": [
+    {
+      "n": 1,
+      "choices": [
+        "requiring",
+        "required"
+      ],
+      "answer": 0,
+      "why": "능동 관계의 현재분사/동명사 자리이므로 과거분사가 아니라 ~ing 형태가 맞습니다."
+    },
+    {
+      "n": 2,
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answer": 0,
+      "why": "주어와 동사의 수일치를 확인해야 하는 자리입니다."
+    },
+    {
+      "n": 3,
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answer": 0,
+      "why": "주어와 동사의 수일치를 확인해야 하는 자리입니다."
+    },
+    {
+      "n": 4,
+      "choices": [
+        "that",
+        "what"
+      ],
+      "answer": 0,
+      "why": "선행사 또는 접속사 자리이므로 관계대명사 what이 아니라 that이 알맞습니다."
+    },
+    {
+      "n": 5,
+      "choices": [
+        "are",
+        "is"
+      ],
+      "answer": 0,
+      "why": "주어와 동사의 수일치를 확인해야 하는 자리입니다."
+    },
+    {
+      "n": 6,
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answer": 0,
+      "why": "주어와 동사의 수일치를 확인해야 하는 자리입니다."
+    }
+  ]
+});
+

@@ -1,4 +1,4 @@
-/* 객관식 변형 — 전면 재출제 (기존과 겹치지 않는 새 문항) */
+/* 객관식 변형 — 원문 기준 새 문항 (25문항) */
 QUIZ_DATA.items.push(
 {
   "id": "mT1",
@@ -9,7 +9,7 @@ QUIZ_DATA.items.push(
   "type": "밑줄 의미",
   "instruction": "다음 글에서 밑줄 친 부분이 의미하는 바로 가장 적절한 것은?",
   "paragraphs": [
-    "While investigating methods for detecting infectious diseases in Thailand in 2011, Prakash encountered a costly microscope that had been intended for malaria testing but lay unused. Malaria claims over half a million lives annually, so prompt diagnosis is indispensable to curbing its transmission. Why, then, was the microscope left idle? Prakash discovered several reasons. The device was cumbersome and awkward to transport, demanded training to operate, and proved difficult to maintain. Being a fragile and expensive apparatus, it made even seasoned laboratory workers uneasy about handling it. Prakash began to ponder: <u>an inexpensive, robust microscope could salvage thousands of lives</u>."
+    "While researching methods for identifying infectious diseases in Thailand in 2011, Prakash came across an expensive microscope that was meant for malaria testing but was unused. Malaria takes over half a million lives annually, so early diagnosis is crucial in preventing its spread. But then, why was the microscope sitting unused? Prakash found that there were multiple reasons. The microscope was bulky and awkward to transport, required training to operate, and was difficult to maintain. As it was a delicate and expensive instrument, even trained lab workers felt nervous about using it. Prakash began wondering. <u>A cheap, strong microscope could save thousands of lives</u>."
   ],
   "options": [
     "값싸고 튼튼한 현미경이 수많은 생명을 구할 수 있다",
@@ -31,17 +31,17 @@ QUIZ_DATA.items.push(
   "type": "어휘",
   "instruction": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
   "paragraphs": [
-    "Nowadays, ice is easily obtained simply by opening a refrigerator, yet ice was <u>① exceedingly</u> scarce in the past. To preserve ice, people resorted to Seokbinggo, a stone storage freezer engineered to prevent ice from melting over extended periods. Scientific principles <u>② underpinned</u> the design and construction of Seokbinggo. Roughly half of each structure was built beneath the surface of the earth, which made it possible to <u>③ sustain</u> a lower temperature. Moreover, the entrance of Seokbinggo is oriented to face the wind, permitting natural air currents to enter. In the past, Seokbinggo <u>④ aggravated</u> the lives of many people through the application of elementary scientific principles. Several Seokbinggos still <u>⑤ survive</u> in South Korea."
+    "Nowadays, it is easy to get ice by simply opening the refrigerator, but ice was <u>① extremely</u> scarce in the past. To store ice, people used Seokbinggo, a stone storage freezer designed to keep ice from melting for a long period. There were some scientific principles <u>② used</u> in the design and construction of Seokbinggo. Around half of each Seokbinggo was constructed below the surface of the earth, making it possible to <u>③ maintain</u> a lower temperature. Moreover, the entrance of Seokbinggo is positioned to face the wind, allowing the natural air current to enter. In the past, Seokbinggo <u>④ worsened</u> the lives of many people thanks to the implementation of basic scientific principles. There are still some Seokbinggos <u>⑤ remaining</u> in South Korea."
   ],
   "options": [
-    "exceedingly",
-    "underpinned",
-    "sustain",
-    "aggravated",
-    "survive"
+    "extremely",
+    "used",
+    "maintain",
+    "worsened",
+    "remaining"
   ],
-  "answer": 4,
-  "why": "④는 석빙고가 사람들의 삶에 어떤 영향을 주었는지를 말하는 자리다. 글 전체가 석빙고의 과학적 원리와 유용성을 설명하고 있으므로 <b>enhanced</b>·<b>improved</b>처럼 ‘향상시켰다’는 의미가 와야 한다. aggravated(악화시켰다)는 문맥과 정반대다.",
+  "answer": 3,
+  "why": "원문은 석빙고가 기초 과학 원리의 적용 덕분에 많은 사람들의 삶을 향상시켰다(improved)는 내용이므로 ④ worsened(악화시켰다)가 문맥상 적절하지 않습니다.",
   "fixed": true
 },
 {
@@ -53,17 +53,17 @@ QUIZ_DATA.items.push(
   "type": "어법",
   "instruction": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
   "paragraphs": [
-    "Whenever a novel technology emerges, some individuals seek to harness it for the welfare of the community rather than for their own gain. When 3D printing grew more affordable, certain scientists and engineers wished to deploy the technology to fabricate artificial arms and legs for those <u>① unable</u> to purchase conventional prosthetics. In 2014, a global community of volunteers was founded for this purpose. They manufacture artificial hands and arms for children and adults at minimal cost. They also permit anyone to visit their website and download the codes free of charge in order to fabricate hands and arms independently using 3D printing technology. They furnish resources and training as well. Scientists' endeavors to employ science and technology for the benefit of people <u>② are</u> now extending to encompass animals. Recently they <u>③ have utilized</u> 3D printing technology to design artificial legs for animals, <u>④ which</u> shows how far volunteer engineering can reach. <u>⑤ Being</u> a global community of volunteers, the codes are shared with anyone who asks."
+    "Whenever a new technology emerges, there are people who want to use it for the benefit of the community rather than just for themselves. When 3D printing began to be more <u>① affordable</u>, some scientists and engineers wanted to use this technology to create artificial arms and legs for people who could not afford to buy the traditional ones. In 2014, a global community of volunteers was <u>② established</u> for this purpose. They create artificial hands and arms for children and adults at a very low cost. They also allow anyone <u>③ to access</u> their website and download the codes for free to create hands and arms on their own using 3D printing technology. They provide resources and training, too. Scientists’ efforts to use science and technology for the benefit of people <u>④ is</u> now <u>⑤ expanding</u> to include animals. Recently they have used 3D printing technology to design artificial legs for animals."
   ],
   "options": [
-    "unable",
-    "are",
-    "have utilized",
-    "which",
-    "Being"
+    "affordable",
+    "established",
+    "to access",
+    "is",
+    "expanding"
   ],
-  "answer": 5,
-  "why": "⑤의 분사구문은 주절의 주어(the codes)를 수식하는 구조가 되어 ‘코드가 자원봉사 공동체이기 때문에’라는 말이 되어 버린다. 의미상 주어는 the community이므로 <b>Since the community is global, the codes are shared ...</b>처럼 고쳐야 한다.",
+  "answer": 3,
+  "why": "주어가 복수 명사인 Scientists’ efforts이므로 단수 동사 is가 아니라 복수 동사 are가 와야 합니다.",
   "fixed": true
 },
 {
@@ -153,7 +153,7 @@ QUIZ_DATA.items.push(
   "type": "무관한 문장",
   "instruction": "다음 글에서 전체 흐름과 관계없는 문장은?",
   "paragraphs": [
-    "Among dissatisfied professionals, a recurring theme persists — the conviction that someday (a mysterious day in the future) circumstances will miraculously shift and they will stumble upon the perfect job or career. ① Meanwhile, they (typically) do little to meaningfully alter their present situation. ② They head to job boards and hunt for roles bearing a similar title, hoping that the universe will sprinkle a bit of magic on their career if only they press the refresh button in a different department or company. ③ Efforts of this sort delude professionals into feeling that they are doing something, when in truth they are merely setting themselves up to assume a new role and swiftly grow just as disillusioned as before. ④ You must overhaul your approach entirely; if you keep playing the same game, you will win the same prizes. ⑤ Job boards, for their part, earn most of their revenue from employers who pay to post openings, which is why listings are often duplicated across several sites."
+    "Among unsatisfied professionals, there’s a repeating theme — the belief that someday (a mysterious day in the future) things will miraculously change and they’ll stumble into the perfect job or career. At the same time, they (typically) do little to meaningfully alter their current situation. They don’t like their job, so what do they do? They head to job boards and search for roles with a similar job title, hoping that the universe will sprinkle a bit of magic on their career if they just hit the refresh button in a different department or company. Efforts like this make professionals feel like they are doing something, when really they’re just setting themselves up to take a new role and quickly become just as disenchanted as they were before. It’s like rearranging deck chairs on the Titanic. You’ve got to completely switch up your approach. If you keep playing the same game, you’ll win the same prizes. making useless actions that fail to improve an unsatisfactory career pushing oneself to stay competent in a changing job market keeping the current satisfactory office environment as it is following others instead of pursuing the career they want maintaining career stability despite workplace challenges"
   ],
   "options": [
     "Meanwhile, they (typically) do little to meaningfully alter their present situation …",
@@ -175,7 +175,7 @@ QUIZ_DATA.items.push(
   "type": "제목",
   "instruction": "다음 글의 제목으로 가장 적절한 것은?",
   "paragraphs": [
-    "Sociologists contend that our perception and use of time are not merely elementary properties of nature, like a clock ticking away in the background, nor are they simply psychological phenomena of individual experience. Rather, how we perceive and comprehend time is to a considerable degree fashioned by tradition and cultural norms. Eviatar Zerubavel's work, <i>The Seven Day Circle</i>, illustrates how the week, a fundamental unit of time, is a social invention that differs across cultures, shaping how people organize their activities and rhythms of life. Why do we regard a nine-to-five job as routine? Why do so few of us work on weekends? Why do we usually settle our bills at the end of the month? Why is the retirement age sixty-five? These figures and patterns are not truly dictated by nature or by any essential human trait, but are instead social constructs that we internalize and come to accept as \"normal.\""
+    "Sociologists argue that our perception and usage of time are not just basic properties of nature, like a clock ticking away in the background, nor are they simply psychological phenomena of individual experience. Instead, how we perceive and understand time is to a large degree shaped by tradition and cultural norms. Eviatar Zerubavel’s work, The Seven Day Circle: The History and Meaning of the Week, demonstrates how the week, a fundamental unit of time, is a social invention that varies across cultures, influencing how people structure their activities and rhythms of life. Why do we consider a nine-to-five job routine? Why don’t many of us work on the weekends? Why do we usually pay our bills at the end of the month? Why is the retirement age sixty-five? These numbers and patterns aren’t really dictated by nature or any essential human characteristic, but are rather social creations that we internalize and come to accept as “normal.”"
   ],
   "options": [
     "Time as a Natural Force Beyond Human Control",
@@ -219,7 +219,7 @@ QUIZ_DATA.items.push(
   "type": "요지",
   "instruction": "다음 글의 요지로 가장 적절한 것은?",
   "paragraphs": [
-    "Unfortunately, the conception of a goal is sometimes severed from the daily reality of what attaining it will demand. We become enamored of the idea of a goal, banishing from mind how drastically our day-to-day routine must change for us to accomplish it. Indeed, research even indicates that positive fantasies about our future can prompt us to expend less effort on our goals, because such fantasies furnish us with a false and premature sense of accomplishment. We romanticize a goal — falling in love with the notion of a change. In the process, we gloss over the intricacies and challenges of integrating a complex new behavior into our life. As one study aptly put it, fantasizing about a positive future \"seduces a person to mentally enjoy the desired future in the here and now\" — and because we do not reflect on why our fantasy has not yet become our future, \"a necessity to act is not induced.\""
+    "Unfortunately, sometimes the idea of a goal is disconnected from the daily reality of what it will take to achieve it. We fall in love with the idea of a goal, pushing out of mind how different our day-to-day will need to be for us to make it happen. In fact, research even suggests that positive fantasies about our future can lead us to put less effort into our goals because our fantasies provide us with a false and premature sense of accomplishment. We romanticize a goal — falling in love with the idea of a change. In the process, we gloss over the intricacies and challenges of integrating a complex new behavior into our life. As one study nicely summed it up, fantasizing about a positive future “seduces a person to mentally enjoy the desired future in the here and now” — and because we don’t reflect on why our fantasy is not yet our future, “a necessity to act is not induced.” Love Yourself to Better Your Future! When an Ambitious Goal Brings Stress How Can We Plan Good Daily Routines? Fantasizing About the Future: A Barrier to Action Too Many Goals, Too Little Time: A Recipe for Failure"
   ],
   "options": [
     "목표를 이루려면 일상의 변화를 구체적으로 계획해야 한다",
@@ -285,7 +285,7 @@ QUIZ_DATA.items.push(
   "type": "요지",
   "instruction": "다음 글의 요지로 가장 적절한 것은?",
   "paragraphs": [
-    "Subsidies, taxes, and regulations can all steer power plants toward polluting less by switching away from coal. In every case, profits can be greater after making the transition, even when the associated costs are taken into account. Power plants prefer subsidies to regulations or taxes. The reason is evident. They would rather receive money from the government than bear the costs themselves. Yet the \"expansion\" of their opportunity set through subsidies must be offset by the contraction of the opportunity set of others. The electricity companies' \"freedom\" is curtailed at the expense of the ordinary individual, who must endure heavier taxation to finance the subsidy. Moreover, from the standpoint of pure efficiency, the subsidy distorts the economy because the electricity company does not face the full costs of what it does, even if it succeeds in curbing emissions."
+    "Subsidies, taxes, and regulations can all lead to power plants that pollute less by switching away from coal. In all cases, profits can be higher from making the transition, even taking the related costs into account. The power plants prefer subsidies over regulations or taxes. The reason is obvious. They prefer to receive money from the government rather than pay the costs themselves. But the “expansion” of their opportunity set through subsidies has to be matched by the contraction of the opportunity set of others. The electricity companies’ “freedom” is decreased at the expense of the ordinary individual, who must suffer from increased taxation to pay for the subsidy. Moreover, from the perspective of pure efficiency, the subsidy distorts the economy because the electricity company is not facing the full costs of what it does, even if it is successful in limiting emissions. Indeed, electricity prices may end up lower than they should be and electricity consumption higher, which will worsen global warming, even though the emissions per unit of electricity have been reduced."
   ],
   "options": [
     "보조금은 전력회사의 전환 비용을 줄여 배출 감축을 촉진한다.",
@@ -307,7 +307,7 @@ QUIZ_DATA.items.push(
   "type": "주제",
   "instruction": "다음 글의 주제로 가장 적절한 것은?",
   "paragraphs": [
-    "Few people may view the Star Trek universe through an economic lens, yet doing so offers a window into a world that might soon be upon us. All of classical economics rests on the premise that there is seldom enough of anything to supply everyone with everything they want or need. Consequently, we rely on markets and pricing to allocate goods, services, and resources to where they might yield the greatest benefit. In Star Trek, however, there is little scarcity. Technology has enabled that society to synthesize any food they desire, transport themselves thousands of miles in the blink of an eye, communicate across light-years, and voyage among the stars. All of humanity in that world has been thoroughly educated so that they can partake in this prosperity. Everyone is an explorer, researcher, engineer, artist, doctor, or counselor. Generative AI has the potential to make many dimensions of our own society similarly abundant."
+    "Few people may view the Star Trek universe through an economic lens, but doing so provides a window into a world that might soon be upon us. All of classical economics is based on the notion that there isn’t usually enough of anything to give everyone everything they want or need. Because of that, we use markets and pricing to allocate those goods, services, and resources to where they might result in the highest benefit. In Star Trek, however, there isn’t much . Technology has allowed that society to reproduce any food they want, transport themselves thousands of miles in the blink of an eye, communicate over light-years, and travel among the stars. All of humanity in that world has been fully educated so that they can participate in this prosperity. Everyone is an explorer, researcher, engineer, artist, doctor, or counselor. Generative AI has the potential to allow many dimensions of our own society to be similarly highly abundant. bias scarcity pollution diversity efficiency"
   ],
   "options": [
     "고전 경제학의 희소성 전제가 흔들리는 풍요의 세계와 그 가능성을 보여 주는 생성형 AI",
@@ -351,7 +351,7 @@ QUIZ_DATA.items.push(
   "type": "내용 일치",
   "instruction": "다음 글의 내용과 일치하는 것은?",
   "paragraphs": [
-    "The very fact that all of our experiences \"take place\" in a physical space renders that space inseparable from what defines it — from the event that unfolded within it. The tree and the ground beneath it are inseparable from what occurred there. This intertwining of space, place, and experience challenges the notion of place as a passive backdrop. If place and space lie at the very heart of experience, we must accept the possibility that the spatial framework is the medium of all experiences — actions, thoughts, memories, and feelings of every place — not merely a background or context exterior to experience (as is commonly assumed). Belgian literary critic Georges Poulet articulated the point elegantly, writing of the space created in Marcel Proust's great novel <i>In Search of Lost Time</i>: \"Beings surround themselves with the places where they find themselves, the way one wraps oneself up in a garment that is at one and the same time a disguise and a characterization. Without places, beings would be only abstractions.\""
+    "The very fact that all of our experiences “take place” in a physical space makes the space inseparable from what defines it, from the event that took place in it. The tree and the ground beneath are inseparable from what took place there. This intertwining of space, place, and experience . If place and space are central to the very heart of experience, we must accept the possibility that the spatial framework is the medium of all experiences — actions, thoughts, memories, and feelings of every place — not merely a background or context exterior to experience (as commonly supposed). Belgian literary critic Georges Poulet made the point elegantly, writing of the space created in Marcel Proust’s great novel In Search of Lost Time: “Beings surround themselves with the places where they find themselves, the way one wraps oneself up in a garment that is at one and the same time a disguise and a characterization. Without places, beings would be only abstractions.” [3] limits our ability to recall past events explains how actions influence thoughts shows how time settings work in literature makes it difficult for us to define our feelings challenges the idea of place as passive backdrop"
   ],
   "options": [
     "장소를 경험과 분리된 수동적 배경으로 보는 관점이 이 글에서 지지받는다.",
@@ -395,7 +395,7 @@ QUIZ_DATA.items.push(
   "type": "제목",
   "instruction": "다음 글의 제목으로 가장 적절한 것은?",
   "paragraphs": [
-    "The recognition of burnout as an occupational phenomenon by the WHO in 2019 constituted a pivotal moment in the discourse on workplace mental health. This designation reframes clinical assessment and organizational responsibility, redirecting attention toward systemic prevention. It invites employers to embrace structural interventions rather than relying exclusively on individual-level remedies. In practice, this entails clinicians collaborating with occupational health and leadership to tackle root causes. Individuals can facilitate their own recovery from burnout by altering the patterns that generate stress. It signaled a departure from viewing burnout as a personal failing or a matter of individual resilience, toward understanding it as a structural issue embedded in organizational culture, leadership practices, and the broader socio-economic context of work. This reframing is indispensable, for it opens the door to systemic interventions and policy-level changes instead of placing the burden solely on individuals to cope or adapt."
+    "The recognition of burnout as an occupational phenomenon by the WHO in 2019 marked an important moment in the discourse on workplace mental health. This designation reframes clinical assessment and organizational responsibility, shifting attention to systemic prevention. It invites employers to adopt structural interventions rather than relying solely on individual-level remedies. In practice, this means clinicians should collaborate with occupational health and leadership to address root causes. Individuals can help themselves recover from burnout by changing patterns that contribute to stress. It signaled a shift away from viewing burnout as a personal failing or a matter of individual resilience, toward understanding it as a structural issue rooted in organizational culture, leadership practices, and the broader socio-economic context of work. This reframing is essential, as it opens the door to systemic interventions and policy-level changes rather than placing the burden solely on individuals to cope or adapt."
   ],
   "options": [
     "Burnout: From Personal Weakness to Structural Problem",
