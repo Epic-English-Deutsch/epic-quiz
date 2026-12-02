@@ -75,7 +75,10 @@ QUIZ_DATA.items.push(
   "type": "글의 순서",
   "instruction": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
   "paragraphs": [
-    "Dear Ms. Palmer, My name is Karen Whitfield, a marketing assistant in the marketing department. As part of my efforts to contribute more to the department, I would like to receive additional training to further develop my skills. Over the last quarter, I noticed our department needs to better attract potential customers for our products online. For this reason, I’m requesting that the company cover part of my training cost. I have recently searched for training courses and found Smart Growth Training’s two-week course that focuses on digital marketing strategies. It costs $1,600, and I strongly believe it would be helpful for my current work. I hope you will consider my request positively. Sincerely, Karen Whitfield"
+    "Dear Ms. Palmer, My name is Karen Whitfield, a marketing assistant in the marketing department. As part of my efforts to contribute more to the department, I would like to receive additional training to further develop my skills.",
+    "<b>(A)</b> It costs $1,600, and I strongly believe it would be helpful for my current work. I hope you will consider my request positively. Sincerely, Karen Whitfield",
+    "<b>(B)</b> Over the last quarter, I noticed our department needs to better attract potential customers for our products online.",
+    "<b>(C)</b> For this reason, I’m requesting that the company cover part of my training cost. I have recently searched for training courses and found Smart Growth Training’s two-week course that focuses on digital marketing strategies."
   ],
   "options": [
     "(A)-(B)-(C)",
@@ -419,7 +422,10 @@ QUIZ_DATA.items.push(
   "type": "글의 순서",
   "instruction": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
   "paragraphs": [
-    "All sound begins with some kind of motion, something that disturbs molecules in air, water, steel, wood, or other medium. Isaac Newton noted that light waves are colorless; the perception of color only occurs in the brain of a living organism. The same is true of sound. Thus perception of sound begins at our eardrums — before it hits our eardrums, it is nothing more than the disturbance of molecules. We can measure that disturbance with gauges and instruments, but until it hits a brain, it is not sound. You may have heard the old philosophical riddle, “If a tree falls in the forest and no one is there to hear it, does it make a sound?” No, because sound is a psychological concept, a product of brains. That tree will disturb molecules and make a mess, but if no creature hears it, no bird, fox, or human, it has not made sound."
+    "All sound begins with some kind of motion, something that disturbs molecules in air, water, steel, wood, or other medium.",
+    "<b>(A)</b> You may have heard the old philosophical riddle, “If a tree falls in the forest and no one is there to hear it, does it make a sound?” No, because sound is a psychological concept, a product of brains. That tree will disturb molecules and make a mess, but if no creature hears it, no bird, fox, or human, it has not made sound.",
+    "<b>(B)</b> Isaac Newton noted that light waves are colorless; the perception of color only occurs in the brain of a living organism. The same is true of sound.",
+    "<b>(C)</b> Thus perception of sound begins at our eardrums — before it hits our eardrums, it is nothing more than the disturbance of molecules. We can measure that disturbance with gauges and instruments, but until it hits a brain, it is not sound."
   ],
   "options": [
     "(A)-(B)-(C)",
@@ -477,7 +483,8 @@ QUIZ_DATA.items.push(
   "type": "문장 삽입",
   "instruction": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?",
   "paragraphs": [
-    "In 1977, psychologists Lynn Hasher and David Goldstein asked a group of college students how certain they were that sixty general-knowledge, trivia-like statements were either true or false. ① The students were asked to evaluate the sixty statements three times, at two-week intervals. ② Crucially, only twenty of the statements recurred each time; the other forty were new. ③ The researchers then compared the \"truth ratings\" of the repeated and non-repeated statements. ④ What they discovered was astonishing. ⑤ In other words, the more frequently you encounter a statement, the more \"true\" it sounds."
+    "<b>[주어진 문장]</b> Regardless of whether the statement was true or false, belief in the truth of the claim went up as a function of repetition.",
+    "In 1977, psychologists Lynn Hasher and David Goldstein asked a group of college students how certain they were that sixty general-knowledge trivia-like statements were either true or false. ① The students were asked to evaluate the sixty statements three times, at two-week intervals. ② Crucially, only twenty of the statements were repeated each time; the other forty were new. ③ The researchers then compared the ‘truth-ratings’ of the repeated versus non-repeated statements. ④ What they found was astonishing. ⑤ In other words, the more often you hear a statement, the more ‘true’ it sounds."
   ],
   "options": [
     "①",
@@ -486,8 +493,8 @@ QUIZ_DATA.items.push(
     "④",
     "⑤"
   ],
-  "answer": 3,
-  "why": "주어진 문장의 ‘in other words’는 바로 앞의 ‘스무 개만 반복되고 마흔 개는 새것이었다’는 실험 설계를 풀어 말한다. 따라서 ③(그 문장 뒤)이 알맞고, 이어서 ‘그다음 연구자들은 진위 평가를 비교했다’로 넘어간다.",
+  "answer": 4,
+  "why": "④ 뒤의 ‘What they found was astonishing.(그들이 발견한 것은 놀라웠다)’에 대한 구체적 내용이 주어진 문장(진위와 무관하게 반복에 따라 믿음이 커졌다는 것)이고, ⑤ 뒤의 ‘In other words’가 이를 다시 쉽게 풀어 설명하므로 ⑤가 알맞습니다.",
   "fixed": true,
   "blocks": [
     {
@@ -509,7 +516,10 @@ QUIZ_DATA.items.push(
   "type": "글의 순서",
   "instruction": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
   "paragraphs": [
-    "The human body on the Earth’s surface experiences constant air pressure equal to 16-18 tons per square meter of its body surface. However, this pressure is not felt because external pressure is balanced by internal pressure in the lungs and air cavities of the body. During dives, in addition to atmospheric pressure, the pressure of the water also acts on the human body. When submerged underwater, to avoid feeling the pressure of the surrounding environment, it is necessary to maintain the condition of equal external and internal pressure. To achieve this, air or a breathing mixture is supplied to the diver under pressure equal to the pressure applied by the surrounding water. Water pressure increases proportionally with depth. It increases by 1 bar for every 10 meters. It follows that a diver at a depth of 10 meters experiences a pressure of 2 bar, and to stabilize pressure, the supply of a breathing mixture under a pressure of 2 atmospheres is required."
+    "The human body on the Earth’s surface experiences constant air pressure equal to 16-18 tons per square meter of its body surface. However, this pressure is not felt because external pressure is balanced by internal pressure in the lungs and air cavities of the body.",
+    "<b>(A)</b> Water pressure increases proportionally with depth. It increases by 1 bar for every 10 meters. It follows that a diver at a depth of 10 meters experiences a pressure of 2 bar, and to stabilize pressure, the supply of a breathing mixture under a pressure of 2 atmospheres is required.",
+    "<b>(B)</b> During dives, in addition to atmospheric pressure, the pressure of the water also acts on the human body.",
+    "<b>(C)</b> When submerged underwater, to avoid feeling the pressure of the surrounding environment, it is necessary to maintain the condition of equal external and internal pressure. To achieve this, air or a breathing mixture is supplied to the diver under pressure equal to the pressure applied by the surrounding water."
   ],
   "options": [
     "(A)-(B)-(C)",

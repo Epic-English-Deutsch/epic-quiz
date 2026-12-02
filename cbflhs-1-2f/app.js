@@ -736,6 +736,8 @@
   function passageHTML(item, mode) {
     return (item.paragraphs || []).map(function (p) {
       var h = esc(p)
+        .replace(/&lt;span class=&quot;blk&quot;&gt;[\s\u00a0]*&lt;\/span&gt;/g, '<span class="blk-slot"></span>')
+        .replace(/&lt;(\/?)(u|i|b|em|strong)&gt;/g, "<$1$2>")
         .replace(/\[\[([a-e])\]\]/g, '<u class="ul">')
         .replace(/\[\[\/([a-e])\]\]/g, "</u>");
       if (item.cat === "grammar") {
@@ -1085,7 +1087,10 @@
       return h + printScramble(item, withKey) + "</div>";
     }
     var body = (item.paragraphs || []).map(function (p) {
-      var t = esc(p).replace(/\[\[([a-e])\]\]/g, "<u>" ).replace(/\[\[\/([a-e])\]\]/g, "</u>");
+      var t = esc(p)
+        .replace(/&lt;span class=&quot;blk&quot;&gt;[\s\u00a0]*&lt;\/span&gt;/g, " ______ ")
+        .replace(/&lt;(\/?)(u|i|b|em|strong)&gt;/g, "<$1$2>")
+        .replace(/\[\[([a-e])\]\]/g, "<u>").replace(/\[\[\/([a-e])\]\]/g, "</u>");
       if (item.cat === "grammar") {
         t = t.replace(/\{\{(\d+)\}\}/g, function (_, n) {
           var b = item.blanks.filter(function (x) { return x.n === Number(n); })[0];
