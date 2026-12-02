@@ -1,575 +1,599 @@
-/* 객관식 변형 — 지문당 1문항 */
+/* 객관식 변형 — 전면 재출제 (기존과 겹치지 않는 새 문항) */
 QUIZ_DATA.items.push(
 {
-  id: "mT1",
-  cat: "multiple",
-  no: "T1",
-  num: 1,
-  title: "교과서 4과 89~93쪽 · 종이 현미경 Science for All",
-  type: "제목",
-  instruction: "다음 글의 제목으로 가장 적절한 것은?",
-  paragraphs: [
-    "Microscopes have constituted an indispensable instrument for science for over four centuries. Had microscopes not been devised, we might never have identified bacteria or the microscopic architectures of living organisms. In certain regions of the world, however, even rudimentary light microscopes remain inaccessible owing to their expense. It was the Foldscope that Manu Prakash and Jim Cybulski proffered as a remedy for this predicament. The Foldscope, a paper microscope they devised, attained formidable magnification while costing less than a dollar in components. “The ambition has been to render science accessible to everybody,” remarked Prakash.",
-    "While investigating methods for detecting infectious diseases in Thailand in 2011, Prakash encountered a costly microscope that had been intended for malaria testing but lay unused. Malaria claims over half a million lives annually, so prompt diagnosis is indispensable to curbing its transmission. Why, then, was the microscope left idle?",
-    "Prakash discovered several reasons. The device was cumbersome and awkward to transport, demanded training to operate, and proved difficult to maintain. Being a fragile and expensive apparatus, it made even seasoned laboratory workers uneasy about handling it. Prakash began to ponder: an inexpensive, robust microscope could salvage thousands of lives. Having returned to Stanford University, where he held a professorship, he started to contemplate the concept.",
-    "It was not until he encountered Jim Cybulski that his vision of an affordable and accessible microscope began to materialize. A graduate student at Stanford, Cybulski was seeking ways to apply his engineering background to effect a difference in the real world. Upon hearing Prakash’s vision, Cybulski swiftly grasped its potential and was eager to contribute.",
-    "For a microscope to function properly, it must satisfy certain minimal specifications. These encompass an eyepiece, a tube through which the observer peers, and a lens for magnification. The instrument must likewise possess a component capable of holding a specimen and shifting it from side to side to survey different regions of the specimen. Furthermore, a mechanism for bringing the specimen into focus, usually achieved by moving it nearer to or farther from the lens, is required. Finally, a light source is needed to illuminate the specimen.",
-    "An ideal microscope would be constructed from the finest materials and mechanisms for each component. Such an instrument, however, would presumably prove prohibitively expensive. Conversely, an inexpensive microscope may fail to deliver high performance. Prakash and Cybulski experimented with assorted designs and materials in order to arrive at a workable compromise. Whereas many manufacturers might have settled for a middle ground between these two extremes, Prakash and Cybulski were resolved to design a microscope that was both inexpensive and high-performing while remaining accessible to all.",
-    "Having drafted assorted designs on paper, Prakash and Cybulski realized that paper could serve as an excellent medium for their microscope. It was inexpensive, readily cut and folded with precision, and widely obtainable. They confronted numerous obstacles in their attempts to refine the design. Ultimately, they settled upon waterproof cardboard paper fitted with a small glass ball lens and christened their invention the Foldscope.",
-    "The Foldscope yields a magnification of 140 times, rendering it capable of scrutinizing blood cells, bacteria, and single-celled organisms. It is astonishingly portable, weighs a mere 8 grams, slips easily into a pocket, and requires no external power source. Moreover, the Foldscope is engineered to endure, capable of surviving a three-story fall. Its utility is further augmented by its compatibility with phone cameras, permitting users to capture photographs and record images of the specimen. It is likewise feasible to project a high-resolution image onto a wall using the phone light. It comes as no surprise that over 1.8 million Foldscopes have been disseminated across more than 160 countries, rendering it an invaluable instrument for scientists worldwide.",
-    "The Foldscope has been employed for diverse purposes beyond malaria diagnosis. In Nigeria, it has likewise proven instrumental in exposing counterfeit antimalarial drugs. Such drugs account for over 100,000 deaths annually in sub-Saharan Africa, chiefly among children under five. Once crushed into powder and inspected under a Foldscope, authentic drugs appear as uniform particles, whereas counterfeit drugs appear as mere powder. Furthermore, more than 400 scientific papers have been published drawing upon Foldscope data, and roughly 1,200 projects are presently underway in India. In the United States, Foldscope programs in public libraries have acquainted numerous children with the marvels of science. Had Prakash and Cybulski abandoned their idea of the Foldscope, none of these achievements could have materialized.",
-    "As billions of people lack access to health care and thousands of preventable deaths occur, science is assuming a pivotal role in devising solutions to these challenges. Instruments like the Foldscope, which render science accessible to everyone, are growing increasingly vital.",
+  "id": "mT1",
+  "cat": "multiple",
+  "no": "T1",
+  "num": 1,
+  "title": "교과서 4과 · 밑줄 의미",
+  "type": "밑줄 의미",
+  "instruction": "다음 글에서 밑줄 친 부분이 의미하는 바로 가장 적절한 것은?",
+  "paragraphs": [
+    "While investigating methods for detecting infectious diseases in Thailand in 2011, Prakash encountered a costly microscope that had been intended for malaria testing but lay unused. Malaria claims over half a million lives annually, so prompt diagnosis is indispensable to curbing its transmission. Why, then, was the microscope left idle? Prakash discovered several reasons. The device was cumbersome and awkward to transport, demanded training to operate, and proved difficult to maintain. Being a fragile and expensive apparatus, it made even seasoned laboratory workers uneasy about handling it. Prakash began to ponder: <u>an inexpensive, robust microscope could salvage thousands of lives</u>."
   ],
-  options: [
-    "A Paper Microscope That Made Science Accessible to Everyone",
-    "The Fatal Weaknesses of Traditional Light Microscopes",
-    "How Stanford Trains Its Future Engineers",
-    "Malaria Diagnosis: A Purely Technical Problem",
-    "Why Expensive Instruments Guarantee Better Science",
+  "options": [
+    "값싸고 튼튼한 현미경이 수많은 생명을 구할 수 있다",
+    "값비싼 현미경만이 생명을 구할 수 있다",
+    "훈련된 전문가만이 질병의 확산을 막을 수 있다",
+    "별도의 장치 없이도 말라리아가 곧 사라질 것이다",
+    "튼튼한 장치가 실험실 인력을 완전히 대체할 것이다"
   ],
-  answer: 0,
-  why: "값비싸서 손에 넣지 못하던 현미경 문제를 종이 현미경 Foldscope로 해결해 과학을 모두의 것으로 만들었다는 글이므로 ①이 제목으로 적절합니다. ②전통 현미경의 결점만 다루지 않고, ③스탠퍼드의 교육 과정이나 ④말라리아 진단의 기술적 문제, ⑤값비싼 장비의 우수성을 주장하는 글도 아닙니다. 어휘 변형: essential → indispensable, invented → devised, accessible → available to all.",
-  fixed: true
+  "answer": 1,
+  "why": "앞 문단에서 값비싸고 다루기 어려운 현미경이 방치된 이유가 제시된다. 그 대안으로 ‘값이 싸면서 튼튼한(inexpensive, robust) 현미경’을 떠올리며, 그것이 수천 명의 목숨을 구할 수 있으리라고 생각한 것이다.",
+  "fixed": true
 },
 {
-  id: "mT2",
-  cat: "multiple",
-  no: "T2",
-  num: 2,
-  title: "교과서 4과 95쪽 · 석빙고 Seokbinggo",
-  type: "주제",
-  instruction: "다음 글의 주제로 가장 적절한 것은?",
-  paragraphs: [
-    "Nowadays, ice is easily obtained simply by opening a refrigerator, yet ice was exceedingly scarce in the past. To preserve ice, people resorted to Seokbinggo, a stone storage freezer engineered to prevent ice from melting over extended periods. Several Seokbinggos still survive in South Korea.",
-    "Scientific principles underpinned the design and construction of Seokbinggo. Roughly half of each structure was built beneath the surface of the earth, which made it possible to sustain a lower temperature. Moreover, the entrance of Seokbinggo is oriented to face the wind, permitting natural air currents to enter. In the past, Seokbinggo enhanced the lives of many people through the application of elementary scientific principles.",
+  "id": "mT2",
+  "cat": "multiple",
+  "no": "T2",
+  "num": 2,
+  "title": "교과서 4과 · 어휘",
+  "type": "어휘",
+  "instruction": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
+  "paragraphs": [
+    "Nowadays, ice is easily obtained simply by opening a refrigerator, yet ice was <u>① exceedingly</u> scarce in the past. To preserve ice, people resorted to Seokbinggo, a stone storage freezer engineered to prevent ice from melting over extended periods. Scientific principles <u>② underpinned</u> the design and construction of Seokbinggo. Roughly half of each structure was built beneath the surface of the earth, which made it possible to <u>③ sustain</u> a lower temperature. Moreover, the entrance of Seokbinggo is oriented to face the wind, permitting natural air currents to enter. In the past, Seokbinggo <u>④ aggravated</u> the lives of many people through the application of elementary scientific principles. Several Seokbinggos still <u>⑤ survive</u> in South Korea."
   ],
-  options: [
-    "석빙고의 구조에 담긴 과학 원리와 그 효용",
-    "조선 시대 얼음 관리의 정치적 의미",
-    "현대 냉장고 기술이 발전해 온 과정",
-    "한국 전통 건축에서 찾는 미학적 특징",
-    "얼음 저장 방식이 기후에 미친 영향",
+  "options": [
+    "exceedingly",
+    "underpinned",
+    "sustain",
+    "aggravated",
+    "survive"
   ],
-  answer: 0,
-  why: "석빙고가 얼마나 오래 얼음을 보관했는지 소개한 뒤, 땅속에 절반을 묻고 입구를 바람 방향으로 낸 구조에 담긴 과학 원리와 그것이 사람들의 삶을 어떻게 개선했는지를 설명합니다. 따라서 ①이 주제입니다. 정치·미학·기후 영향은 글에 없습니다. 어휘 변형: store → preserve, keep from melting → prevent from melting, improved → enhanced.",
-  fixed: true
+  "answer": 4,
+  "why": "④는 석빙고가 사람들의 삶에 어떤 영향을 주었는지를 말하는 자리다. 글 전체가 석빙고의 과학적 원리와 유용성을 설명하고 있으므로 <b>enhanced</b>·<b>improved</b>처럼 ‘향상시켰다’는 의미가 와야 한다. aggravated(악화시켰다)는 문맥과 정반대다.",
+  "fixed": true
 },
 {
-  id: "mT3",
-  cat: "multiple",
-  no: "T3",
-  num: 3,
-  title: "교과서 4과 96쪽 · Helping Hands",
-  type: "제목",
-  instruction: "다음 글의 제목으로 가장 적절한 것은?",
-  paragraphs: [
-    "Whenever a novel technology emerges, some individuals seek to harness it for the welfare of the community rather than for their own gain. When 3D printing grew more affordable, certain scientists and engineers wished to deploy the technology to fabricate artificial arms and legs for those unable to purchase conventional prosthetics. In 2014, a global community of volunteers was founded for this purpose. They manufacture artificial hands and arms for children and adults at minimal cost. They also permit anyone to visit their website and download the codes free of charge in order to fabricate hands and arms independently using 3D printing technology. They furnish resources and training as well. Scientists’ endeavors to employ science and technology for the benefit of people are now extending to encompass animals. Recently they have utilized 3D printing technology to design artificial legs for animals.",
+  "id": "mT3",
+  "cat": "multiple",
+  "no": "T3",
+  "num": 3,
+  "title": "교과서 4과 · 어법",
+  "type": "어법",
+  "instruction": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
+  "paragraphs": [
+    "Whenever a novel technology emerges, some individuals seek to harness it for the welfare of the community rather than for their own gain. When 3D printing grew more affordable, certain scientists and engineers wished to deploy the technology to fabricate artificial arms and legs for those <u>① unable</u> to purchase conventional prosthetics. In 2014, a global community of volunteers was founded for this purpose. They manufacture artificial hands and arms for children and adults at minimal cost. They also permit anyone to visit their website and download the codes free of charge in order to fabricate hands and arms independently using 3D printing technology. They furnish resources and training as well. Scientists' endeavors to employ science and technology for the benefit of people <u>② are</u> now extending to encompass animals. Recently they <u>③ have utilized</u> 3D printing technology to design artificial legs for animals, <u>④ which</u> shows how far volunteer engineering can reach. <u>⑤ Being</u> a global community of volunteers, the codes are shared with anyone who asks."
   ],
-  options: [
-    "3D Printing That Puts Affordable Prosthetics Within Reach",
-    "The Rising Price of Conventional Prosthetics",
-    "Why Volunteers Avoid New Technology",
-    "Animals as the Main Users of 3D Printers",
-    "How 3D Printers Are Manufactured in Factories",
+  "options": [
+    "unable",
+    "are",
+    "have utilized",
+    "which",
+    "Being"
   ],
-  answer: 0,
-  why: "값비싼 의수를 살 수 없는 사람들을 위해 3D 프린팅으로 저렴한 의수를 만들어 주는 자원봉사 공동체와, 그 기술이 동물에게까지 확장되는 내용이므로 ①이 제목으로 적절합니다. ②는 글의 배경 일부일 뿐이고, ③④⑤는 글의 내용과 다릅니다. 어휘 변형: create → fabricate, provide → furnish, expanding → extending.",
-  fixed: true
+  "answer": 5,
+  "why": "⑤의 분사구문은 주절의 주어(the codes)를 수식하는 구조가 되어 ‘코드가 자원봉사 공동체이기 때문에’라는 말이 되어 버린다. 의미상 주어는 the community이므로 <b>Since the community is global, the codes are shared ...</b>처럼 고쳐야 한다.",
+  "fixed": true
 },
 {
-  id: "m18",
-  cat: "multiple",
-  no: "18",
-  num: 4,
-  title: "18번 · 연수 비용 지원 요청",
-  type: "목적",
-  instruction: "다음 글의 목적으로 가장 적절한 것은?",
-  paragraphs: [
-    "Dear Ms. Palmer, my name is Karen Whitfield, and I am a marketing assistant in the marketing department.",
-    "As part of my endeavors to contribute more substantially to the department, I would like to undertake additional training to further hone my skills. Over the last quarter, I have observed that our department must attract potential customers for our products online more effectively. For this reason, I am requesting that the company defray part of my training cost. I have recently browsed training courses and identified Smart Growth Training’s two-week course, which concentrates on digital marketing strategies. It costs $1,600, and I firmly believe it would prove beneficial to my current work. I hope you will consider my request favorably.",
-  ],
-  options: [
-    "업무 관련 연수 비용 지원을 요청하려고",
-    "온라인 마케팅 비용 증액을 요구하려고",
-    "마케팅 부서의 업무 성과를 보고하려고",
-    "마케팅 관련 연수 개설을 제안하려고",
-    "상품 개발비 지원을 문의하려고",
-  ],
-  answer: 0,
-  why: "Karen은 온라인에서 잠재 고객을 더 잘 유인하기 위해 디지털 마케팅 연수가 필요하다며, 회사가 연수비 1,600달러의 일부를 부담해 주기를 요청합니다. 따라서 ①이 목적입니다. 연수를 ‘개설해 달라’는 제안(④)이 아니라 이미 있는 과정의 ‘비용 지원’ 요청입니다. 어휘 변형: efforts → endeavors, develop → hone, cover → defray, focuses on → concentrates on.",
-  fixed: true
-},
-{
-  id: "m19",
-  cat: "multiple",
-  no: "19",
-  num: 5,
-  title: "19번 · 여름방학 첫날의 심경 변화",
-  type: "심경",
-  instruction: "다음 글에 드러난 ‘I’의 심경 변화로 가장 적절한 것은?",
-  paragraphs: [
-    "It was the final day of school before summer vacation. After months of quizzes and assignments, I could hardly wait to abandon everything. Could anything have been sweeter? I practically danced while clearing out my locker, and nothing could dampen my spirits. As I zipped up my backpack, poised to depart, my science teacher, Mr. Manta, summoned me aside. “Rafe,” he said, “you haven’t submitted your final lab report, despite all my warnings this past month.” The words struck me like cold water. He was right, but I had utterly forgotten about it. “To compensate, you must attend summer school,” he added. Instead of leisurely mornings and boundless free time, I would be spending my vacation at a lab table — the last thing I wished to do with my precious summer.",
-  ],
-  options: [
-    "excited → disappointed",
-    "satisfied → jealous",
-    "nervous → pleased",
-    "frustrated → hopeful",
-    "indifferent → worried",
-  ],
-  answer: 0,
-  why: "방학을 앞두고 “춤이라도 출 것처럼” 들떠 있던 ‘나’(excited)가, 실험 보고서를 내지 않아 여름학교에 가야 한다는 말을 듣고 “찬물을 맞은 듯한” 충격과 함께 여름을 실험대에서 보내야 한다는 절망(disappointed)에 빠집니다. 어휘 변형: leave behind → abandon, ruin my mood → dampen my spirits, called me aside → summoned me aside.",
-  fixed: true
-},
-{
-  id: "m20",
-  cat: "multiple",
-  no: "20",
-  num: 6,
-  title: "20번 · 세계 시민 정체성",
-  type: "주장",
-  instruction: "다음 글에서 필자가 주장하는 바로 가장 적절한 것은?",
-  paragraphs: [
-    "We may not yet regard ourselves as global citizens, but doing so is both imperative and feasible. Some remain skeptical of the notion of global citizenship, yet for most of human history people did not regard themselves as citizens of nation-states. After all, for most of human history, nation-states did not exist. The ascent of nation-states over the past few centuries has prompted people to add state citizenship to other identities, such as family, people group, or religion. Given the ties among people around the world and the shared challenges we confront, we need to superimpose global citizenship upon these other identities. This does not imply that global citizenship supplants these other identities. There is no single narrative of our identities. Rather, it is precisely because we bear obligations to our families, to those in our community, and to those around the world.",
-  ],
-  options: [
-    "세계인의 연결과 공통 과제를 고려해 세계 시민 정체성을 더해야 한다",
-    "국제 문제 해결을 위해 국가 정체성을 더욱 강화해야 한다",
-    "세계 시민의 의무를 다른 정체성보다 우선시해야 한다",
-    "세계 시민 교육을 통해 다른 문화를 존중하는 태도를 길러야 한다",
-    "국가 간 협력을 확대해 세계 시민 정체성을 새로 확립해야 한다",
-  ],
-  answer: 0,
-  why: "필자는 세계 시민 정체성이 기존의 가족·공동체·국가 정체성을 ‘대체’하는 것이 아니라, 세계인의 연결과 공통 과제 때문에 그 위에 ‘더해져야’ 한다고 주장합니다. ②는 반대 주장이고, ③은 대체를 주장해 글과 어긋나며, ④⑤는 글에 없는 내용입니다. 어휘 변형: necessary → imperative, rise → ascent, layer on to → superimpose upon, replaces → supplants.",
-  fixed: true
-},
-{
-  id: "m21",
-  cat: "multiple",
-  no: "21",
-  num: 7,
-  title: "21번 · 커리어와 타이타닉 갑판 의자",
-  type: "의미",
-  instruction: "밑줄 친 rearranging deck chairs on the Titanic이 다음 글에서 의미하는 바로 가장 적절한 것은?",
-  paragraphs: [
-    "Among dissatisfied professionals, a recurring theme persists — the conviction that someday (a mysterious day in the future) circumstances will miraculously shift and they will stumble upon the perfect job or career. Meanwhile, they (typically) do little to meaningfully alter their present situation. They dislike their job, so what do they do? They head to job boards and hunt for roles bearing a similar title, hoping that the universe will sprinkle a bit of magic on their career if only they press the refresh button in a different department or company. Efforts of this sort delude professionals into feeling that they are doing something, when in truth they are merely setting themselves up to assume a new role and swiftly grow just as disillusioned as before. It is like [[a]]rearranging deck chairs on the Titanic[[/a]]. You must overhaul your approach entirely. If you keep playing the same game, you will win the same prizes.",
-  ],
-  options: [
-    "making useless efforts that fail to improve an unsatisfactory career",
-    "pushing oneself to stay competent in a changing job market",
-    "keeping the current satisfactory office environment as it is",
-    "following others instead of pursuing the career they want",
-    "maintaining career stability despite workplace challenges",
-  ],
-  answer: 0,
-  why: "타이타닉의 갑판 의자를 다시 배열하는 일은 배의 침몰이라는 근본 문제를 해결하지 못하는 무의미한 행동입니다. 글에서도 비슷한 직함의 일자리를 찾아다니는 노력이 ‘하는 것처럼’ 느끼게 할 뿐 상황을 실질적으로 바꾸지 못한다고 말하므로 ①이 적절합니다. 어휘 변형: belief → conviction, change → shift, stumble into → stumble upon, disenchanted → disillusioned, switch up → overhaul.",
-  fixed: true
-},
-{
-  id: "m22",
-  cat: "multiple",
-  no: "22",
-  num: 8,
-  title: "22번 · 시간 인식의 사회적 구성",
-  type: "요지",
-  instruction: "다음 글의 요지로 가장 적절한 것은?",
-  paragraphs: [
-    "Sociologists contend that our perception and use of time are not merely elementary properties of nature, like a clock ticking away in the background, nor are they simply psychological phenomena of individual experience. Rather, how we perceive and comprehend time is to a considerable degree fashioned by tradition and cultural norms. Eviatar Zerubavel’s work, The Seven Day Circle: The History and Meaning of the Week, illustrates how the week, a fundamental unit of time, is a social invention that differs across cultures, shaping how people organize their activities and rhythms of life. Why do we regard a nine-to-five job as routine? Why do so few of us work on weekends? Why do we usually settle our bills at the end of the month? Why is the retirement age sixty-five? These figures and patterns are not truly dictated by nature or by any essential human trait, but are instead social constructs that we internalize and come to accept as “normal.”",
-  ],
-  options: [
-    "시간을 인식하고 사용하는 방식은 사회적인 산물이다",
-    "시간은 희소한 자원이므로 기회비용을 갖는다",
-    "시간의 절대성은 자연 과학의 전제 조건이다",
-    "시간의 효율적 활용은 삶의 균형을 가져다준다",
-    "시간의 흐름은 심리 상태에 따라 다르게 인식된다",
-  ],
-  answer: 0,
-  why: "필자는 시간 인식이 자연의 기본 속성도, 개인의 심리 현상도 아니라 전통과 문화 규범이 만들어 낸 것이라고 말합니다. 일주일·9시 출근·월말 청구서·65세 정년 같은 패턴이 자연이 아니라 우리가 내면화한 사회적 구성물이라는 점을 근거로 듭니다. 따라서 ①이 요지입니다. 어휘 변형: argue → contend, shaped by → fashioned by, demonstrates → illustrates, social creations → social constructs.",
-  fixed: true
-},
-{
-  id: "m23",
-  cat: "multiple",
-  no: "23",
-  num: 9,
-  title: "23번 · 내부 고발자 보호",
-  type: "주제",
-  instruction: "다음 글의 주제로 가장 적절한 것은?",
-  paragraphs: [
-    "In recent years, the incidence of illegal conduct, particularly at the corporate level, has risen — or at least the number of cases brought to light has increased. Such misconduct has often been exposed only because courageous informants risked a great deal in order to halt it. Hence, it comes as no surprise that whistleblower protection has moved into focus. If violations of law and order remain undetected and unpunished for years because employees dread reporting illegal activities for fear of reprisals or repercussions, several detrimental effects can ensue. Harm may befall the company itself, but third parties, the economy at large, the general public, and even the rule of law may likewise suffer. Safeguarding those who would help curtail unlawful or even criminal behavior serves two principal functions: protecting the individual’s actions and protecting the public good. A well-balanced system of whistleblower protection may yield positive effects on both.",
-  ],
-  options: [
-    "the need to protect whistleblowers for individuals and the public good",
-    "the difficulty of punishing illegal corporate activities",
-    "the causes of employees’ hesitation to report crimes",
-    "the effects of raising public awareness on corporate corruption",
-    "the growing number of legal actions taken against companies",
-  ],
-  answer: 0,
-  why: "내부 고발자들이 보복을 두려워해 신고하지 않으면 기업·제3자·경제·공공·법치가 모두 해를 입으므로, 내부 고발자의 행동과 공공의 이익을 함께 지키는 보호 장치가 필요하다는 글이므로 ①이 주제입니다. ③은 글의 일부 근거일 뿐이고 ②④⑤는 글의 중심에서 벗어납니다. 어휘 변형: grown → risen, exposed → brought to light, fear → dread, negative effects → detrimental effects, reducing → curtailing.",
-  fixed: true
-},
-{
-  id: "m24",
-  cat: "multiple",
-  no: "24",
-  num: 10,
-  title: "24번 · 목표에 대한 환상",
-  type: "제목",
-  instruction: "다음 글의 제목으로 가장 적절한 것은?",
-  paragraphs: [
-    "Unfortunately, the conception of a goal is sometimes severed from the daily reality of what attaining it will demand. We become enamored of the idea of a goal, banishing from mind how drastically our day-to-day routine must change for us to accomplish it. Indeed, research even indicates that positive fantasies about our future can prompt us to expend less effort on our goals, because such fantasies furnish us with a false and premature sense of accomplishment. We romanticize a goal — falling in love with the notion of a change. In the process, we gloss over the intricacies and challenges of integrating a complex new behavior into our life. As one study aptly put it, fantasizing about a positive future “seduces a person to mentally enjoy the desired future in the here and now” — and because we do not reflect on why our fantasy has not yet become our future, “a necessity to act is not induced.”",
-  ],
-  options: [
-    "Fantasizing About the Future: A Barrier to Action",
-    "When an Ambitious Goal Brings Stress",
-    "How Can We Plan Good Daily Routines?",
-    "Love Yourself to Better Your Future!",
-    "Too Many Goals, Too Little Time: A Recipe for Failure",
-  ],
-  answer: 0,
-  why: "목표를 이루는 일상의 현실을 외면한 채 긍정적 환상만 키우면, 그 환상이 성취감을 미리 제공해 오히려 행동할 필요를 느끼지 못하게 된다는 내용이므로 ①이 제목입니다. 스트레스·일과 계획·자기애·시간 부족은 글의 초점이 아닙니다. 어휘 변형: disconnected → severed, fall in love with → become enamored of, suggests → indicates, provide → furnish.",
-  fixed: true
-},
-{
-  id: "m26",
-  cat: "multiple",
-  no: "26",
-  num: 11,
-  title: "26번 · Douglas Engelbart",
-  type: "내용일치",
-  instruction: "Douglas Carl Engelbart에 관한 다음 글의 내용과 일치하지 않는 것은?",
-  paragraphs: [
-    "Douglas Carl Engelbart was an American engineer and inventor who revolutionized the field of human-computer interaction. He was born in Portland, Oregon, in 1925 to a family of European immigrants. During World War II, he served as a radar technician in the U.S. Navy in the Philippines. It was during this period that he read an article which shaped his vision of employing computers to augment human abilities and resolve complex problems. After his service, he obtained master’s and doctoral degrees in electrical engineering from the University of California, Berkeley, where he concentrated on computer-related research. At the 1968 Fall Joint Computer Conference held in San Francisco, he demonstrated his technologies, including the computer mouse, which became a monumental event in computer history. For his contributions to computer science, he received the Turing Award in 1997 and the National Medal of Technology three years afterward.",
-  ],
-  options: [
-    "유럽인 이민자 가정에서 태어났다.",
-    "제2차 세계 대전 동안 미 해군에서 복무했다.",
-    "전기 공학으로 석사와 박사 학위를 받았다.",
-    "1968년에 컴퓨터 마우스를 포함한 기술을 시연했다.",
-    "1997년에 National Medal of Technology를 수상했다.",
-  ],
-  answer: 4,
-  why: "1997년에 받은 것은 Turing Award이고, National Medal of Technology는 그로부터 3년 후(2000년)에 받았으므로 ⑤가 일치하지 않습니다. ①Portland에서 유럽 이민자 가정의 아들로 태어났고, ②제2차 세계 대전 중 필리핀에서 미 해군 레이더 기술자로 복무했으며, ③UC 버클리에서 전기 공학 석·박사 학위를 받았고, ④1968년 Fall Joint Computer Conference에서 컴퓨터 마우스를 포함한 기술을 시연했습니다. 어휘 변형: transformed → revolutionized, enhance → augment, earned → obtained, focused on → concentrated on.",
-  fixed: true
-},
-{
-  id: "m29",
-  cat: "multiple",
-  no: "29",
-  num: 12,
-  title: "29번 · 불멸의 히드라와 해파리",
-  type: "요지",
-  instruction: "다음 글의 요지로 가장 적절한 것은?",
-  paragraphs: [
-    "Because hydra and the immortal jellyfish display no evident signs of aging, they are frequently termed biologically immortal. This does not imply that they never die. Nor does it mean that they cannot perish from biological causes. Yet, unlike nearly every other animal, their likelihood of dying does not escalate with age. Species such as hydra and the immortal jellyfish intrigue gerontologists because they may yield clues about how to vanquish the aging process. Yet their capacity to regenerate entire body parts, or even a whole organism, renders them more akin to trees than to us. Although we may glean some fascinating insights about their absence of apparent aging, it remains entirely unclear how pertinent those findings will prove to human aging. Sometimes biology is universal, especially when it pertains to fundamental mechanisms. But in other cases, even discoveries in rats or mice, which are mammals and biologically far closer to us, are difficult to translate into humans. It may be a very long time before any findings gleaned from hydra or jellyfish prove useful to us.",
-  ],
-  options: [
-    "히드라와 해파리의 불멸성은 인간 노화 연구에 단서를 주지만, 그 적용 가능성은 아직 불확실하다",
-    "모든 생물은 결국 노화로 죽으므로 불멸은 과학적 착각에 불과하다",
-    "쥐와 생쥐를 대상으로 한 실험은 인간 노화 연구에 그대로 적용할 수 있다",
-    "생물학적 원리는 모든 생물에게 동일하게 적용되므로 예외가 없다",
-    "히드라와 해파리는 나이를 먹을수록 죽을 확률이 높아진다",
-  ],
-  answer: 0,
-  why: "글은 히드라와 불멸의 해파리가 노화학자들의 관심을 끄는 이유를 설명하면서도, 그 발견이 인간 노화에 얼마나 유용할지는 전혀 불분명하다고 말합니다. 따라서 ①이 요지입니다. ⑤는 글과 정반대이고, ③④는 글에서 조건부로만 인정한 내용을 단정했습니다. 어휘 변형: exhibit → display, increase → escalate, defeat → vanquish, relevant → pertinent, much closer → far closer.",
-  fixed: true
-},
-{
-  id: "m30",
-  cat: "multiple",
-  no: "30",
-  num: 13,
-  title: "30번 · 보조금과 전력회사의 자유",
-  type: "어휘",
-  instruction: "다음 글의 밑줄 친 (a)~(e) 중에서 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
-  paragraphs: [
-    "Subsidies, taxes, and regulations can all steer power plants toward polluting less by switching away from coal. In every case, profits can be (a) [[a]]greater[[/a]] after making the transition, even when the associated costs are taken into account. Power plants prefer subsidies to regulations or taxes. The reason is (b) [[b]]evident[[/b]]. They would rather receive money from the government than bear the costs themselves. Yet the “expansion” of their opportunity set through subsidies must be offset by the contraction of the opportunity set of others. The electricity companies’ “freedom” is (c) [[c]]curtailed[[/c]] at the expense of the ordinary individual, who must endure heavier taxation to finance the subsidy. Moreover, from the standpoint of pure efficiency, the subsidy (d) [[d]]distorts[[/d]] the economy because the electricity company does not face the full costs of what it does, even if it succeeds in curbing emissions. Indeed, electricity prices may end up (e) [[e]]lower[[/e]] than they ought to be and electricity consumption higher, which will aggravate global warming, even though emissions per unit of electricity have been reduced.",
-  ],
-  options: [
-    "(a) greater",
-    "(b) evident",
-    "(c) curtailed",
-    "(d) distorts",
-    "(e) lower",
-  ],
-  answer: 2,
-  why: "(c) curtailed(축소된)가 부적절합니다. 보조금으로 전력회사의 기회 집합이 ‘확장’되면 그만큼 다른 사람들의 기회 집합이 ‘축소’되어야 하므로, 전력회사의 ‘자유’는 줄어드는 것이 아니라 오히려 늘어납니다. 따라서 expanded/extended가 와야 합니다. (a) greater, (b) evident, (d) distorts, (e) lower는 모두 문맥에 맞습니다. 어휘 변형: higher → greater, obvious → evident, decreased → curtailed(문맥상 오답), worsen → aggravate.",
-  fixed: true
-},
-{
-  id: "m31",
-  cat: "multiple",
-  no: "31",
-  num: 14,
-  title: "31번 · 스타트렉 경제와 희소성",
-  type: "주제",
-  instruction: "다음 글의 주제로 가장 적절한 것은?",
-  paragraphs: [
-    "Few people may view the Star Trek universe through an economic lens, yet doing so offers a window into a world that might soon be upon us. All of classical economics rests on the premise that there is seldom enough of anything to supply everyone with everything they want or need. Consequently, we rely on markets and pricing to allocate goods, services, and resources to where they might yield the greatest benefit. In Star Trek, however, there is little scarcity. Technology has enabled that society to synthesize any food they desire, transport themselves thousands of miles in the blink of an eye, communicate across light-years, and voyage among the stars. All of humanity in that world has been thoroughly educated so that they can partake in this prosperity. Everyone is an explorer, researcher, engineer, artist, doctor, or counselor. Generative AI has the potential to make many dimensions of our own society similarly abundant.",
-  ],
-  options: [
-    "기술이 사회를 희소성 너머로 이끌 수 있는 가능성",
-    "고전 경제학이 미래 사회를 여전히 설명하는 이유",
-    "스타트렉이 지닌 정치적 은유로서의 의미",
-    "생성형 AI가 초래하는 숨겨진 비용",
-    "시장이 자원을 항상 효율적으로 배분하는 원리",
-  ],
-  answer: 0,
-  why: "고전 경제학이 희소성을 전제로 시장과 가격으로 자원을 배분한다고 설명한 뒤, 스타트렉 세계에서는 희소성이 거의 사라졌고 생성형 AI가 우리 사회의 여러 영역을 그처럼 풍요롭게 만들 수 있다고 말하므로 ①이 주제입니다. 어휘 변형: provides → offers, notion → premise, result in → yield, has allowed → has enabled, participate in → partake in.",
-  fixed: true
-},
-{
-  id: "m32",
-  cat: "multiple",
-  no: "32",
-  num: 15,
-  title: "32번 · 들린다는 느낌의 세 조건",
-  type: "주제",
-  instruction: "다음 글의 주제로 가장 적절한 것은?",
-  paragraphs: [
-    "People, whether customers or otherwise, wish to feel heard. When someone contacts customer service, requests to speak with a manager, or enters your office with something on their mind, they want to sense that someone is attending to their concerns and intends to address them. Yet for someone to feel heard, three conditions must be met. First, they must feel that the other person paid attention to what they said. Second, they must feel that the other person grasped what they said. And third, the other person must demonstrate that they listened. This last element is crucial. Imagine conversing with someone who offered no response. They might have attended to everything we said. They might even have comprehended it entirely. But without some sort of outward signal indicating that they listened, it is impossible to tell whether or not they actually did.",
-  ],
-  options: [
-    "상대가 ‘들었다’고 느끼게 하는 데 필요한 세 가지 조건",
-    "까다로운 고객을 응대하는 실무 요령",
-    "관리자가 직원과의 대화를 피하는 이유",
-    "듣는 것과 기억하는 것의 차이",
-    "고객 서비스 교육이 지닌 한계",
-  ],
-  answer: 0,
-  why: "누군가가 ‘내 말을 들었다’고 느끼려면 ①상대가 주의를 기울였다고 느껴야 하고 ②상대가 이해했다고 느껴야 하며 ③상대가 들었다는 외적 신호를 보내야 한다는 세 조건을 설명하므로 ①이 주제입니다. 어휘 변형: want → wish, calls → contacts, understood → grasped, key → crucial, know → tell.",
-  fixed: true
-},
-{
-  id: "m33",
-  cat: "multiple",
-  no: "33",
-  num: 16,
-  title: "33번 · 공간과 장소, 경험의 매개",
-  type: "주제",
-  instruction: "다음 글의 주제로 가장 적절한 것은?",
-  paragraphs: [
-    "The very fact that all of our experiences “take place” in a physical space renders that space inseparable from what defines it — from the event that unfolded within it. The tree and the ground beneath it are inseparable from what occurred there. This intertwining of space, place, and experience challenges the notion of place as a passive backdrop. If place and space lie at the very heart of experience, we must accept the possibility that the spatial framework is the medium of all experiences — actions, thoughts, memories, and feelings of every place — not merely a background or context exterior to experience (as is commonly assumed). Belgian literary critic Georges Poulet articulated the point elegantly, writing of the space created in Marcel Proust’s great novel In Search of Lost Time: “Beings surround themselves with the places where they find themselves, the way one wraps oneself up in a garment that is at one and the same time a disguise and a characterization. Without places, beings would be only abstractions.”",
-  ],
-  options: [
-    "모든 경험의 매개로서 기능하는 공간과 장소",
-    "문학 비평가가 소설을 분석하는 방식",
-    "공간과 시간의 근본적인 차이",
-    "나이가 들면서 기억이 흐려지는 이유",
-    "문학에서 변장이 지니는 성격 묘사의 기능",
-  ],
-  answer: 0,
-  why: "공간·장소·경험의 뒤얽힘을 통해 공간적 틀이 경험의 외부 배경이 아니라 모든 경험의 매개임을 주장하므로 ①이 주제입니다. ⑤는 인용문의 비유에 나오는 표현일 뿐 글의 주제가 아닙니다. 어휘 변형: makes → renders, took place → unfolded, made the point → articulated the point, commonly supposed → commonly assumed.",
-  fixed: true
-},
-{
-  id: "m34",
-  cat: "multiple",
-  no: "34",
-  num: 17,
-  title: "34번 · 모델과 단순화 가정",
-  type: "주제",
-  instruction: "다음 글의 주제로 가장 적절한 것은?",
-  paragraphs: [
-    "However you choose to delineate your evolutionary system of interest — suppose it is cell phones — certain things must simply be taken as given by your model, such as the fact that new ideas arise at particular moments. Indeed, every model must adopt simplifying assumptions of this kind. When Wallace and Darwin presented their verbal model of biological evolution, little was known about how variation generation and inheritance operated. They merely took it as given that these processes occurred somehow. Even at the finest level of detail, simplifying assumptions are indispensable. Physicists, for instance, must take as given the mass and charge of fundamental particles. In a model of atomic bonds, physicists make no attempt to explain why electrons possess their particular mass and charge; they simply accept the measured values and proceed. The key point is that we can construct useful models at one level of analysis without a complete accounting of what is happening at all other levels.",
-  ],
-  options: [
-    "유용한 모델을 세우는 데 필요한 단순화 가정의 필수성",
-    "다윈과 월리스가 진화를 발견하게 된 과정",
-    "물리학자가 원자 결합 모델을 피하는 이유",
-    "모든 층위의 현상을 완전히 설명하려는 시도",
-    "과학에서 언어적 모델이 지닌 결점",
-  ],
-  answer: 0,
-  why: "모든 모델은 어떤 층위를 설명하기 위해 다른 층위의 현상을 ‘주어진 것’으로 받아들이는 단순화 가정을 반드시 필요로 하며, 그렇게 해야 유용한 모델을 만들 수 있다는 내용이므로 ①이 주제입니다. 어휘 변형: emerge → arise, knowledge → known, happened somehow → occurred somehow, don’t attempt → make no attempt, move on → proceed.",
-  fixed: true
-},
-{
-  id: "m35",
-  cat: "multiple",
-  no: "35",
-  num: 18,
-  title: "35번 · 번아웃의 구조적 재정의",
-  type: "무관",
-  instruction: "다음 글에서 전체 흐름과 관계 없는 문장은?",
-  paragraphs: [
-    "The recognition of burnout as an occupational phenomenon by the WHO in 2019 constituted a pivotal moment in the discourse on workplace mental health. This designation reframes clinical assessment and organizational responsibility, redirecting attention toward systemic prevention. ( ①) It invites employers to embrace structural interventions rather than relying exclusively on individual-level remedies. ( ②) In practice, this entails clinicians collaborating with occupational health and leadership to tackle root causes. ( ③) Individuals can facilitate their own recovery from burnout by altering the patterns that generate stress. ( ④) It signaled a departure from viewing burnout as a personal failing or a matter of individual resilience, toward understanding it as a structural issue embedded in organizational culture, leadership practices, and the broader socio-economic context of work. ( ⑤) This reframing is indispensable, for it opens the door to systemic interventions and policy-level changes instead of placing the burden solely on individuals to cope or adapt.",
-  ],
-  options: [
-    "①",
-    "②",
-    "③",
-    "④",
-    "⑤",
-  ],
-  answer: 2,
-  why: "글은 WHO의 번아웃 재정의가 문제를 개인의 실패가 아니라 조직 구조의 문제로 옮겼고, 그래서 구조적 개입과 정책 변화의 문을 열었다는 흐름으로 이어집니다. ③‘개인이 스트레스를 만드는 패턴을 바꾸어 스스로 회복할 수 있다’는 문장은 이 글 전체가 밀어내려는 ‘개인 책임’ 관점으로 되돌아가므로 흐름과 무관합니다. 어휘 변형: marked → constituted, shifting → redirecting, adopt → embrace, essential → indispensable.",
-  fixed: true
-},
-{
-  id: "m36",
-  cat: "multiple",
-  no: "36",
-  num: 19,
-  title: "36번 · 소리는 뇌에서 시작된다",
-  type: "순서",
-  instruction: "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
-  paragraphs: [
-    "All sound originates in some form of motion — something that disturbs molecules in air, water, steel, wood, or another medium. Isaac Newton observed that light waves are colorless; the perception of color arises only in the brain of a living organism.",
-    "(A) We can quantify that disturbance with gauges and instruments, yet until it reaches a brain, it is not sound. You may have encountered the old philosophical riddle, “If a tree falls in the forest and no one is there to hear it, does it make a sound?”",
-    "(B) The same holds true of sound. Thus the perception of sound commences at our eardrums — before reaching our eardrums, it is nothing more than the disturbance of molecules.",
-    "(C) No, because sound is a psychological construct, a product of brains. That tree will disturb molecules and create a mess, but if no creature hears it — no bird, fox, or human — it has not produced sound.",
-  ],
-  options: [
-    "(A)-(C)-(B)",
+  "id": "m18",
+  "cat": "multiple",
+  "no": "18",
+  "num": 4,
+  "title": "10월 모의 18번 · 글의 순서",
+  "type": "글의 순서",
+  "instruction": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+  "paragraphs": [],
+  "options": [
+    "(A)-(B)-(C)",
     "(B)-(A)-(C)",
     "(B)-(C)-(A)",
     "(C)-(A)-(B)",
-    "(C)-(B)-(A)",
+    "(C)-(B)-(A)"
   ],
-  answer: 0,
-  why: "주어진 글은 빛의 색이 뇌에서 만들어진다는 뉴턴의 관찰로 끝나므로, (A)에서 “그 교란도 뇌에 닿기 전에는 소리가 아니다”라며 나무가 쓰러지는 철학적 수수께끼를 제시합니다. (C)는 그 수수께끼에 “아니요, 소리는 뇌가 만드는 심리적 구성물이기 때문”이라고 답하고, (B)가 “소리도 마찬가지”라며 앞의 논의를 소리에 적용해 고막에서 소리 인식이 시작된다고 마무리합니다. 따라서 (A)-(C)-(B)입니다. 어휘 변형: begins with → originates in, measure → quantify, concept → construct, hear → encounter.",
-  fixed: true
+  "answer": 2,
+  "why": "자기소개 다음에는 연수를 받고 싶다는 요청의 배경인 (B)가 오고, 그 필요를 뒷받침하는 관찰(우리 부서가 온라인에서 더 효과적으로 고객을 유인해야 한다)을 담은 (A)가 이어진다. (C)의 \"For this reason\"이 (A)의 관찰을 받아 비용 분담을 요청하고, 과정 정보와 마무리 인사까지 담아 편지를 끝맺는다.",
+  "fixed": true,
+  "blocks": [
+    {
+      "t": "box",
+      "h": "Dear Ms. Palmer, my name is Karen Whitfield, and I am a marketing assistant in the marketing department."
+    },
+    {
+      "t": "order",
+      "list": [
+        "Over the last quarter, I have observed that our department must attract potential customers for our products online more effectively.",
+        "As part of my endeavors to contribute more substantially to the department, I would like to undertake additional training to further hone my skills.",
+        "For this reason, I am requesting that the company defray part of my training cost. I have recently browsed training courses and identified Smart Growth Training's two-week course, which concentrates on digital marketing strategies. It costs $1,600, and I firmly believe it would prove beneficial to my current work, so I hope you will consider my request favorably."
+      ]
+    }
+  ]
 },
 {
-  id: "m37",
-  cat: "multiple",
-  no: "37",
-  num: 20,
-  title: "37번 · 원격 협업의 이음새",
-  type: "순서",
-  instruction: "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
-  paragraphs: [
-    "When people are collaborating face to face they can easily see each other and the range of different communication cues being used, so the task space is a subset of the communication space.",
-    "(A) So, there is an artificial seam between the communication space and task space. This is the type of impact of remote communication technology that needs to be anticipated through communication models.",
-    "(B) Ishii, a professor at the MIT Media Lab, characterizes this as seamless communication because there is no functional division between the task and communication space. However, when people are working remotely, the task space is often separated from the communication space.",
-    "(C) For example, when video conferencing, people may have the face of their collaborator on one screen, while looking at a shared document on another. In this case, it is impossible to see many of the remote collaborator’s communication cues at the same time as looking at the task space.",
+  "id": "m19",
+  "cat": "multiple",
+  "no": "19",
+  "num": 5,
+  "title": "10월 모의 19번 · 어휘",
+  "type": "어휘",
+  "instruction": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
+  "paragraphs": [
+    "It was the final day of school before summer vacation. After months of quizzes and assignments, I could hardly wait to abandon everything. I practically danced while clearing out my locker, and nothing could <u>① dampen</u> my spirits. As I zipped up my backpack, poised to depart, my science teacher, Mr. Manta, <u>② summoned</u> me aside. \"Rafe,\" he said, \"you haven't submitted your final lab report, despite all my warnings this past month.\" The words struck me like cold water. He was right, but I had utterly <u>③ forgotten</u> about it. \"To compensate, you must attend summer school,\" he added. Instead of leisurely mornings and <u>④ boundless</u> free time, I would be spending my vacation at a lab table — the last thing I wished to do with my precious summer. The news left me <u>⑤ elated</u> for the rest of the day."
   ],
-  options: [
+  "options": [
+    "dampen",
+    "summoned",
+    "forgotten",
+    "boundless",
+    "elated"
+  ],
+  "answer": 5,
+  "why": "⑤는 여름학교에 가야 한다는 소식을 들은 뒤의 심경을 말하는 자리다. 앞에서 ‘찬물을 끼얹은 듯하다’, ‘여름에 가장 하고 싶지 않은 일’이라고 했으므로 <b>crestfallen</b>·<b>devastated</b>처럼 낙담의 의미가 와야 한다. elated(의기양양한)는 정반대다.",
+  "fixed": true
+},
+{
+  "id": "m20",
+  "cat": "multiple",
+  "no": "20",
+  "num": 6,
+  "title": "10월 모의 20번 · 빈칸 추론",
+  "type": "빈칸 추론",
+  "instruction": "다음 글의 빈칸에 들어갈 말로 가장 적절한 것은?",
+  "paragraphs": [
+    "We may not yet regard ourselves as global citizens, but doing so is both imperative and feasible. Some remain skeptical of the notion of global citizenship, yet for most of human history people did not regard themselves as citizens of nation-states. <span class=\"blk\"> </span> The ascent of nation-states over the past few centuries has prompted people to superimpose state citizenship upon other identities, such as family, people group, or religion. Given the ties among people around the world and the shared challenges we confront, we need to superimpose global citizenship upon these other identities as well."
+  ],
+  "options": [
+    "After all, for most of human history, nation-states did not exist.",
+    "As a result, national identity has never been strong anywhere.",
+    "Nevertheless, global citizenship is now legally recognized.",
+    "In contrast, the importance of family has steadily declined.",
+    "Therefore, national borders should be abolished immediately."
+  ],
+  "answer": 1,
+  "why": "앞 문장에서 ‘인류 역사의 대부분 동안 사람들은 자신을 국민국가의 시민으로 여기지 않았다’고 했으므로, 그 이유를 밝히는 문장이 이어져야 한다. 국민국가 자체가 오래되지 않았다는 설명(\"nation-states did not exist\")이 자연스럽게 다음 문장의 ‘국민국가의 부상’으로 연결된다.",
+  "fixed": true
+},
+{
+  "id": "m21",
+  "cat": "multiple",
+  "no": "21",
+  "num": 7,
+  "title": "10월 모의 21번 · 무관한 문장",
+  "type": "무관한 문장",
+  "instruction": "다음 글에서 전체 흐름과 관계없는 문장은?",
+  "paragraphs": [
+    "Among dissatisfied professionals, a recurring theme persists — the conviction that someday (a mysterious day in the future) circumstances will miraculously shift and they will stumble upon the perfect job or career. ① Meanwhile, they (typically) do little to meaningfully alter their present situation. ② They head to job boards and hunt for roles bearing a similar title, hoping that the universe will sprinkle a bit of magic on their career if only they press the refresh button in a different department or company. ③ Efforts of this sort delude professionals into feeling that they are doing something, when in truth they are merely setting themselves up to assume a new role and swiftly grow just as disillusioned as before. ④ You must overhaul your approach entirely; if you keep playing the same game, you will win the same prizes. ⑤ Job boards, for their part, earn most of their revenue from employers who pay to post openings, which is why listings are often duplicated across several sites."
+  ],
+  "options": [
+    "Meanwhile, they (typically) do little to meaningfully alter their present situation …",
+    "They head to job boards and hunt for roles bearing a similar title …",
+    "Efforts of this sort delude professionals into feeling that they are doing something …",
+    "You must overhaul your approach entirely; if you keep playing the same game …",
+    "Job boards, for their part, earn most of their revenue from employers …"
+  ],
+  "answer": 5,
+  "why": "글은 불만족한 직장인이 겉도는 구직 활동으로 상황을 바꾸지 못한다는 점을 지적하고, 접근 방식 자체를 바꿔야 한다고 조언한다. ⑤는 구인 사이트의 수익 구조라는 별개의 주제로, 이 논지와 무관하다.",
+  "fixed": true
+},
+{
+  "id": "m22",
+  "cat": "multiple",
+  "no": "22",
+  "num": 8,
+  "title": "10월 모의 22번 · 제목",
+  "type": "제목",
+  "instruction": "다음 글의 제목으로 가장 적절한 것은?",
+  "paragraphs": [
+    "Sociologists contend that our perception and use of time are not merely elementary properties of nature, like a clock ticking away in the background, nor are they simply psychological phenomena of individual experience. Rather, how we perceive and comprehend time is to a considerable degree fashioned by tradition and cultural norms. Eviatar Zerubavel's work, <i>The Seven Day Circle</i>, illustrates how the week, a fundamental unit of time, is a social invention that differs across cultures, shaping how people organize their activities and rhythms of life. Why do we regard a nine-to-five job as routine? Why do so few of us work on weekends? Why do we usually settle our bills at the end of the month? Why is the retirement age sixty-five? These figures and patterns are not truly dictated by nature or by any essential human trait, but are instead social constructs that we internalize and come to accept as \"normal.\""
+  ],
+  "options": [
+    "Time as a Natural Force Beyond Human Control",
+    "The Week We Invented: How Culture Shapes Time",
+    "The Psychology of Individual Time Perception",
+    "Why Nine-to-Five Work Is Disappearing",
+    "How Calendars Were Standardized Across Cultures"
+  ],
+  "answer": 2,
+  "why": "\"how we perceive and comprehend time is to a considerable degree fashioned by tradition and cultural norms\"가 글의 중심이며, 주 7일·월말 결제·65세 은퇴가 자연이 아니라 ‘사회적 구성물(social constructs)’이라는 설명이 이를 뒷받침한다. 즉 시간 감각이 문화에 의해 만들어진 것임을 드러내는 제목이 필요하다.",
+  "fixed": true
+},
+{
+  "id": "m23",
+  "cat": "multiple",
+  "no": "23",
+  "num": 9,
+  "title": "10월 모의 23번 · 밑줄 의미",
+  "type": "밑줄 의미",
+  "instruction": "다음 글에서 밑줄 친 부분이 의미하는 바로 가장 적절한 것은?",
+  "paragraphs": [
+    "In recent years, the incidence of illegal conduct, particularly at the corporate level, has risen — or at least the number of cases brought to light has increased. Such misconduct has often been exposed only because courageous informants risked a great deal in order to halt it. Hence, it comes as no surprise that whistleblower protection has moved into focus. If violations of law and order remain undetected and unpunished for years because employees dread reporting illegal activities for fear of reprisals, several detrimental effects can ensue. Harm may befall the company itself, but third parties, the economy at large, the general public, and even the rule of law may likewise suffer. Safeguarding those who would help curtail unlawful or even criminal behavior serves two principal functions: <u>protecting the individual's actions and protecting the public good</u>. A well-balanced system of whistleblower protection may yield positive effects on both."
+  ],
+  "options": [
+    "개인의 행동을 지키는 동시에 공공의 이익을 지킨다",
+    "기업의 이익을 무엇보다 우선하여 보호한다",
+    "법의 적용을 받지 않는 특권을 고발자에게 부여한다",
+    "고발자에게 경제적 보상을 지급하는 제도로 기능한다",
+    "위법 행위를 은폐하는 데 도움을 준다"
+  ],
+  "answer": 1,
+  "why": "바로 앞 문장에서 위법 행위가 오랫동안 드러나지 않으면 회사·제3자·경제·일반 대중·법치까지 해를 입는다고 했다. 따라서 부당한 행동을 멈추려는 사람을 보호하는 일은 그 개인을 지키는 동시에 공동체 전체의 이익을 지키는 두 가지 기능을 한다.",
+  "fixed": true
+},
+{
+  "id": "m24",
+  "cat": "multiple",
+  "no": "24",
+  "num": 10,
+  "title": "10월 모의 24번 · 요지",
+  "type": "요지",
+  "instruction": "다음 글의 요지로 가장 적절한 것은?",
+  "paragraphs": [
+    "Unfortunately, the conception of a goal is sometimes severed from the daily reality of what attaining it will demand. We become enamored of the idea of a goal, banishing from mind how drastically our day-to-day routine must change for us to accomplish it. Indeed, research even indicates that positive fantasies about our future can prompt us to expend less effort on our goals, because such fantasies furnish us with a false and premature sense of accomplishment. We romanticize a goal — falling in love with the notion of a change. In the process, we gloss over the intricacies and challenges of integrating a complex new behavior into our life. As one study aptly put it, fantasizing about a positive future \"seduces a person to mentally enjoy the desired future in the here and now\" — and because we do not reflect on why our fantasy has not yet become our future, \"a necessity to act is not induced.\""
+  ],
+  "options": [
+    "목표를 이루려면 일상의 변화를 구체적으로 계획해야 한다",
+    "목표에 대한 긍정적 환상은 성취감을 미리 느끼게 하여 행동을 가로막는다",
+    "낙관적인 사람일수록 목표를 더 쉽게 달성한다",
+    "목표를 포기하는 것이 때로는 더 현명한 선택이다",
+    "복잡한 행동을 습관으로 만드는 데는 오랜 시간이 걸린다"
+  ],
+  "answer": 2,
+  "why": "\"positive fantasies about our future can prompt us to expend less effort on our goals, because such fantasies furnish us with a false and premature sense of accomplishment\"가 핵심이다. 긍정적 환상이 성취감을 미리 제공해 행동의 필요성을 없앤다는 요지를 ②가 정확히 담고 있다.",
+  "fixed": true
+},
+{
+  "id": "m26",
+  "cat": "multiple",
+  "no": "26",
+  "num": 11,
+  "title": "10월 모의 26번 · 밑줄 의미",
+  "type": "밑줄 의미",
+  "instruction": "다음 글에서 밑줄 친 부분이 의미하는 바로 가장 적절한 것은?",
+  "paragraphs": [
+    "Douglas Carl Engelbart was an American engineer and inventor who revolutionized the field of human-computer interaction. He was born in Portland, Oregon, in 1925 to a family of European immigrants. During World War II, he served as a radar technician in the U.S. Navy in the Philippines. It was during this period that he read an article which shaped his vision of employing computers to augment human abilities and resolve complex problems. After his service, he obtained master's and doctoral degrees in electrical engineering from the University of California, Berkeley, where he concentrated on computer-related research. At the 1968 Fall Joint Computer Conference held in San Francisco, he demonstrated his technologies, including the computer mouse, <u>which became a monumental event in computer history</u>. For his contributions to computer science, he received the Turing Award in 1997 and the National Medal of Technology three years afterward."
+  ],
+  "options": [
+    "컴퓨터 역사에서 획기적인 사건이 되었다",
+    "상업적으로 큰 실패로 기록되었다",
+    "단순한 기술 시연에 그친 일이었다",
+    "군사 목적의 비밀 프로젝트로 남았다",
+    "업계의 거센 반발을 산 논란이었다"
+  ],
+  "answer": 1,
+  "why": "그가 1968년 학회에서 마우스를 포함한 기술들을 시연한 일은 이후 그의 업적(튜링상, 국가기술메달)으로 이어지는 중요한 사건으로 서술된다. monumental는 ‘기념비적인, 획기적인’의 뜻이다.",
+  "fixed": true
+},
+{
+  "id": "m29",
+  "cat": "multiple",
+  "no": "29",
+  "num": 12,
+  "title": "10월 모의 29번 · 어법",
+  "type": "어법",
+  "instruction": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
+  "paragraphs": [
+    "Because hydra and the immortal jellyfish display no evident signs of aging, they are frequently termed biologically immortal. This does not imply that they never die. Nor does it mean that they cannot perish from biological causes. Yet, unlike nearly every other animal, their likelihood of dying does not escalate with age. Species such as hydra and the immortal jellyfish intrigue gerontologists because they may yield clues about how to vanquish the aging process. Yet their capacity <u>① to regenerate</u> entire body parts, or even a whole organism, renders them more akin to trees than to us. Although we may glean some fascinating insights about their absence of apparent aging, <u>② it</u> remains entirely unclear how pertinent those findings will prove to human aging. Sometimes biology is universal, especially when it <u>③ pertains</u> to fundamental mechanisms. But in other cases, even discoveries in rats or mice, <u>④ which</u> are mammals and biologically far closer to us, are difficult to translate into humans. It may be a very long time before any findings <u>⑤ gleaning</u> from hydra or jellyfish prove useful to us."
+  ],
+  "options": [
+    "to regenerate",
+    "it",
+    "pertains",
+    "which",
+    "gleaning"
+  ],
+  "answer": 5,
+  "why": "⑤는 any findings를 뒤에서 수식하는 분사 자리다. findings는 ‘수집되는’ 대상이므로 수동의 과거분사 <b>gleaned</b>가 와야 한다.",
+  "fixed": true
+},
+{
+  "id": "m30",
+  "cat": "multiple",
+  "no": "30",
+  "num": 13,
+  "title": "10월 모의 30번 · 요지",
+  "type": "요지",
+  "instruction": "다음 글의 요지로 가장 적절한 것은?",
+  "paragraphs": [
+    "Subsidies, taxes, and regulations can all steer power plants toward polluting less by switching away from coal. In every case, profits can be greater after making the transition, even when the associated costs are taken into account. Power plants prefer subsidies to regulations or taxes. The reason is evident. They would rather receive money from the government than bear the costs themselves. Yet the \"expansion\" of their opportunity set through subsidies must be offset by the contraction of the opportunity set of others. The electricity companies' \"freedom\" is curtailed at the expense of the ordinary individual, who must endure heavier taxation to finance the subsidy. Moreover, from the standpoint of pure efficiency, the subsidy distorts the economy because the electricity company does not face the full costs of what it does, even if it succeeds in curbing emissions."
+  ],
+  "options": [
+    "보조금은 전력회사의 전환 비용을 줄여 배출 감축을 촉진한다.",
+    "보조금은 수혜자의 자유를 넓히는 만큼 다른 이들의 자유를 줄이고 경제를 왜곡한다.",
+    "세금과 규제는 보조금보다 배출 감축에 더 효과적이다.",
+    "전력 가격이 낮아지면 소비가 늘어 환경이 악화된다.",
+    "전력회사는 규제보다 세금을 더 선호한다."
+  ],
+  "answer": 2,
+  "why": "보조금으로 전력회사의 기회 집합이 ‘확장’되지만 그만큼 다른 이들의 기회 집합이 ‘축소’되며, 순수 효율의 관점에서도 경제가 왜곡된다는 것이 글의 주장이다. \"must be offset by the contraction of the opportunity set of others\", \"the subsidy distorts the economy\"가 근거다.",
+  "fixed": true
+},
+{
+  "id": "m31",
+  "cat": "multiple",
+  "no": "31",
+  "num": 14,
+  "title": "10월 모의 31번 · 주제",
+  "type": "주제",
+  "instruction": "다음 글의 주제로 가장 적절한 것은?",
+  "paragraphs": [
+    "Few people may view the Star Trek universe through an economic lens, yet doing so offers a window into a world that might soon be upon us. All of classical economics rests on the premise that there is seldom enough of anything to supply everyone with everything they want or need. Consequently, we rely on markets and pricing to allocate goods, services, and resources to where they might yield the greatest benefit. In Star Trek, however, there is little scarcity. Technology has enabled that society to synthesize any food they desire, transport themselves thousands of miles in the blink of an eye, communicate across light-years, and voyage among the stars. All of humanity in that world has been thoroughly educated so that they can partake in this prosperity. Everyone is an explorer, researcher, engineer, artist, doctor, or counselor. Generative AI has the potential to make many dimensions of our own society similarly abundant."
+  ],
+  "options": [
+    "고전 경제학의 희소성 전제가 흔들리는 풍요의 세계와 그 가능성을 보여 주는 생성형 AI",
+    "스타트렉은 경제학적으로 분석할 가치가 없는 공상과학일 뿐이다",
+    "기술의 발전은 인간의 교육 수준을 오히려 저하시킨다",
+    "시장과 가격 체계는 어떤 사회에서도 대체될 수 없다",
+    "생성형 AI는 노동 시장의 불평등을 심화시킬 것이다"
+  ],
+  "answer": 1,
+  "why": "고전 경제학이 ‘희소성’을 전제로 시장과 가격에 의존하지만, 스타트렉 세계에는 희소성이 거의 없으며, 생성형 AI가 우리 사회의 여러 영역을 그처럼 풍요롭게 만들 잠재력이 있다는 것이 글의 주제다.",
+  "fixed": true
+},
+{
+  "id": "m32",
+  "cat": "multiple",
+  "no": "32",
+  "num": 15,
+  "title": "10월 모의 32번 · 밑줄 의미",
+  "type": "밑줄 의미",
+  "instruction": "다음 글에서 밑줄 친 부분이 의미하는 바로 가장 적절한 것은?",
+  "paragraphs": [
+    "People, whether customers or otherwise, wish to feel heard. When someone contacts customer service, requests to speak with a manager, or enters your office with something on their mind, they want to sense that someone is attending to their concerns and intends to address them. Yet for someone to feel heard, three conditions must be met. First, they must feel that the other person paid attention to what they said. Second, they must feel that the other person grasped what they said. And third, the other person must demonstrate that they listened. <u>This last element is crucial.</u> Imagine conversing with someone who offered no response. They might have attended to everything we said. They might even have comprehended it entirely. But without some sort of outward signal indicating that they listened, it is impossible to tell whether or not they actually did."
+  ],
+  "options": [
+    "세 조건 가운데 첫 번째 조건이 가장 중요하다",
+    "상대가 들었다는 사실을 겉으로 드러내 보이는 일이 결정적이다",
+    "아무 응답도 하지 않는 태도가 때로 더 효과적이다",
+    "상대의 요구를 모두 들어주는 것이 가장 중요하다",
+    "말을 많이 하는 사람이 더 신뢰를 얻는다"
+  ],
+  "answer": 2,
+  "why": "세 번째 조건은 ‘들었다는 것을 보여 주는 것’이다. 뒤 문장에서 아무리 주의를 기울이고 이해했더라도 바깥으로 드러나는 신호가 없으면 들었는지 알 수 없다고 설명하므로, 이 요소가 결정적이라는 말은 곧 ‘겉으로 드러내 보이는 신호’의 중요성을 뜻한다.",
+  "fixed": true
+},
+{
+  "id": "m33",
+  "cat": "multiple",
+  "no": "33",
+  "num": 16,
+  "title": "10월 모의 33번 · 내용 일치",
+  "type": "내용 일치",
+  "instruction": "다음 글의 내용과 일치하는 것은?",
+  "paragraphs": [
+    "The very fact that all of our experiences \"take place\" in a physical space renders that space inseparable from what defines it — from the event that unfolded within it. The tree and the ground beneath it are inseparable from what occurred there. This intertwining of space, place, and experience challenges the notion of place as a passive backdrop. If place and space lie at the very heart of experience, we must accept the possibility that the spatial framework is the medium of all experiences — actions, thoughts, memories, and feelings of every place — not merely a background or context exterior to experience (as is commonly assumed). Belgian literary critic Georges Poulet articulated the point elegantly, writing of the space created in Marcel Proust's great novel <i>In Search of Lost Time</i>: \"Beings surround themselves with the places where they find themselves, the way one wraps oneself up in a garment that is at one and the same time a disguise and a characterization. Without places, beings would be only abstractions.\""
+  ],
+  "options": [
+    "장소를 경험과 분리된 수동적 배경으로 보는 관점이 이 글에서 지지받는다.",
+    "공간적 틀은 경험의 외부 맥락일 뿐 경험의 매개는 아니라고 본다.",
+    "모든 경험은 물리적 공간에서 일어나므로 그 공간과 분리될 수 없다.",
+    "푸르스트는 장소를 작품의 배경으로만 제시했다.",
+    "장소가 없더라도 존재는 구체성을 얻는다."
+  ],
+  "answer": 3,
+  "why": "\"all of our experiences 'take place' in a physical space renders that space inseparable from what defines it\"가 첫 문장에 제시된 핵심 진술이다. 경험과 공간은 분리될 수 없다는 내용과 일치하는 것은 ③이다.",
+  "fixed": true
+},
+{
+  "id": "m34",
+  "cat": "multiple",
+  "no": "34",
+  "num": 17,
+  "title": "10월 모의 34번 · 빈칸 추론",
+  "type": "빈칸 추론",
+  "instruction": "다음 글의 빈칸에 들어갈 말로 가장 적절한 것은?",
+  "paragraphs": [
+    "However you choose to delineate your evolutionary system of interest — suppose it is cell phones — certain things must simply be taken as given by your model, such as the fact that new ideas arise at particular moments. Indeed, every model must adopt simplifying assumptions of this kind. When Wallace and Darwin presented their verbal model of biological evolution, little was known about how variation generation and inheritance operated. They merely took it as given that these processes occurred somehow. Even at the finest level of detail, simplifying assumptions are indispensable. Physicists, for instance, must take as given the mass and charge of fundamental particles. In a model of atomic bonds, physicists make no attempt to explain why electrons possess their particular mass and charge; they simply accept the measured values and proceed. <span class=\"blk\"> </span> we can construct useful models at one level of analysis without a complete accounting of what is happening at all other levels."
+  ],
+  "options": [
+    "The key point is that",
+    "It remains doubtful whether",
+    "Only then can we conclude that",
+    "By contrast, it is unlikely that",
+    "There is no evidence that"
+  ],
+  "answer": 1,
+  "why": "다윈·월리스와 물리학자의 사례를 통해 ‘다른 층위를 완전히 설명하지 않아도 유용한 모형을 세울 수 있다’는 결론을 이끌어 내는 문장이다. 앞의 예시를 일반화하는 ‘핵심은 ~이다(The key point is that)’가 자연스럽다.",
+  "fixed": true
+},
+{
+  "id": "m35",
+  "cat": "multiple",
+  "no": "35",
+  "num": 18,
+  "title": "10월 모의 35번 · 제목",
+  "type": "제목",
+  "instruction": "다음 글의 제목으로 가장 적절한 것은?",
+  "paragraphs": [
+    "The recognition of burnout as an occupational phenomenon by the WHO in 2019 constituted a pivotal moment in the discourse on workplace mental health. This designation reframes clinical assessment and organizational responsibility, redirecting attention toward systemic prevention. It invites employers to embrace structural interventions rather than relying exclusively on individual-level remedies. In practice, this entails clinicians collaborating with occupational health and leadership to tackle root causes. Individuals can facilitate their own recovery from burnout by altering the patterns that generate stress. It signaled a departure from viewing burnout as a personal failing or a matter of individual resilience, toward understanding it as a structural issue embedded in organizational culture, leadership practices, and the broader socio-economic context of work. This reframing is indispensable, for it opens the door to systemic interventions and policy-level changes instead of placing the burden solely on individuals to cope or adapt."
+  ],
+  "options": [
+    "Burnout: From Personal Weakness to Structural Problem",
+    "The WHO's New Guidelines for Office Health",
+    "Why Young Workers Leave Their Jobs",
+    "The Benefits of Resilience Training at Work",
+    "Measuring Productivity in the Modern Workplace"
+  ],
+  "answer": 1,
+  "why": "\"It signaled a departure from viewing burnout as a personal failing ... toward understanding it as a structural issue\"가 글의 중심이다. 개인의 나약함이 아니라 조직 문화와 노동 구조의 문제로 보는 관점의 전환을 담은 제목이 적절하다.",
+  "fixed": true
+},
+{
+  "id": "m36",
+  "cat": "multiple",
+  "no": "36",
+  "num": 19,
+  "title": "10월 모의 36번 · 글의 순서",
+  "type": "글의 순서",
+  "instruction": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+  "paragraphs": [],
+  "options": [
+    "(A)-(B)-(C)",
     "(A)-(C)-(B)",
     "(B)-(A)-(C)",
     "(B)-(C)-(A)",
+    "(C)-(A)-(B)"
+  ],
+  "answer": 3,
+  "why": "주어진 글에서 소리가 ‘분자의 교란’에서 시작한다고 했으므로, 먼저 빛의 경우를 들어 지각이 뇌에서 일어난다는 유비를 제시하는 (B)가 이어진다. (A)는 그 원리를 소리에 적용해 ‘뇌에 도달하기 전에는 소리가 아니다’라고 말하고 수수께끼를 던지며, (C)가 ‘No’로 답하며 결론을 맺는다.",
+  "fixed": true,
+  "blocks": [
+    {
+      "t": "box",
+      "h": "All sound originates in some form of motion — something that disturbs molecules in air, water, steel, wood, or another medium."
+    },
+    {
+      "t": "order",
+      "list": [
+        "We can quantify that disturbance with gauges and instruments, yet until it reaches a brain, it is not sound. You may have encountered the old philosophical riddle, \"If a tree falls in the forest and no one is there to hear it, does it make a sound?\"",
+        "Isaac Newton observed that light waves are colorless; the perception of color arises only in the brain of a living organism.",
+        "No, because sound is a psychological construct, a product of brains. That tree will disturb molecules and create a mess, but if no creature hears it — no bird, fox, or human — it has not produced sound. Thus the perception of sound commences at our eardrums; before reaching them, it is nothing more than the disturbance of molecules."
+      ]
+    }
+  ]
+},
+{
+  "id": "m37",
+  "cat": "multiple",
+  "no": "37",
+  "num": 20,
+  "title": "10월 모의 37번 · 빈칸 추론",
+  "type": "빈칸 추론",
+  "instruction": "다음 글의 빈칸에 들어갈 말로 가장 적절한 것은?",
+  "paragraphs": [
+    "When people are collaborating face to face they can easily see each other and the range of different communication cues being used, so <span class=\"blk\"> </span>. Ishii, a professor at the MIT Media Lab, characterizes this as seamless communication because there is no functional division between the task and communication space. However, when people are working remotely, the task space is often separated from the communication space. For example, when video conferencing, people may have the face of their collaborator on one screen while looking at a shared document on another. In this case, it is impossible to see many of the remote collaborator's communication cues at the same time as looking at the task space. So, there is an artificial seam between the communication space and task space."
+  ],
+  "options": [
+    "the task space is a subset of the communication space",
+    "the communication space becomes irrelevant to the task",
+    "an artificial seam appears between the two spaces",
+    "remote collaboration is always more efficient than meeting in person",
+    "communication models are no longer needed to explain the task"
+  ],
+  "answer": 1,
+  "why": "대면 협업에서는 상대의 표정·몸짓 등 의사소통 단서를 과업을 수행하는 공간 안에서 함께 볼 수 있으므로 과업 공간이 의사소통 공간의 ‘부분집합’이 된다. 뒤에 이어지는 ‘seamless communication’과 ‘no functional division’이 이 관계를 설명한다.",
+  "fixed": true
+},
+{
+  "id": "m38",
+  "cat": "multiple",
+  "no": "38",
+  "num": 21,
+  "title": "10월 모의 38번 · 문장 삽입",
+  "type": "문장 삽입",
+  "instruction": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?",
+  "paragraphs": [
+    "In 1977, psychologists Lynn Hasher and David Goldstein asked a group of college students how certain they were that sixty general-knowledge, trivia-like statements were either true or false. ① The students were asked to evaluate the sixty statements three times, at two-week intervals. ② Crucially, only twenty of the statements recurred each time; the other forty were new. ③ The researchers then compared the \"truth ratings\" of the repeated and non-repeated statements. ④ What they discovered was astonishing. ⑤ In other words, the more frequently you encounter a statement, the more \"true\" it sounds."
+  ],
+  "options": [
+    "①",
+    "②",
+    "③",
+    "④",
+    "⑤"
+  ],
+  "answer": 3,
+  "why": "주어진 문장의 ‘in other words’는 바로 앞의 ‘스무 개만 반복되고 마흔 개는 새것이었다’는 실험 설계를 풀어 말한다. 따라서 ③(그 문장 뒤)이 알맞고, 이어서 ‘그다음 연구자들은 진위 평가를 비교했다’로 넘어간다.",
+  "fixed": true,
+  "blocks": [
+    {
+      "t": "box",
+      "h": "The students, in other words, had no way of knowing how often they had encountered each statement."
+    },
+    {
+      "t": "order",
+      "list": "In 1977, psychologists Lynn Hasher and David Goldstein asked a group of college students how certain they were that sixty general-knowledge, trivia-like statements were either true or false. ① The students were asked to evaluate the sixty statements three times, at two-week intervals. ② Crucially, only twenty of the statements recurred each time; the other forty were new. ③ The researchers then compared the \"truth ratings\" of the repeated and non-repeated statements. ④ What they discovered was astonishing. ⑤ In other words, the more frequently you encounter a statement, the more \"true\" it sounds."
+    }
+  ]
+},
+{
+  "id": "m39",
+  "cat": "multiple",
+  "no": "39",
+  "num": 22,
+  "title": "10월 모의 39번 · 글의 순서",
+  "type": "글의 순서",
+  "instruction": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+  "paragraphs": [],
+  "options": [
+    "(A)-(B)-(C)",
+    "(B)-(A)-(C)",
+    "(B)-(C)-(A)",
     "(C)-(A)-(B)",
-    "(C)-(B)-(A)",
+    "(C)-(B)-(A)"
   ],
-  answer: 2,
-  why: "주어진 글의 대면 상황 설명을 (B)가 Ishii의 ‘매끄러운 의사소통’이라는 개념으로 이어받고, However로 원격 근무에서는 과업 공간과 의사소통 공간이 분리된다고 전환합니다. (C)가 화상 회의의 예로 그 분리를 구체화하고, (A)의 So가 이를 받아 두 공간 사이의 ‘인위적 이음새’라는 결론으로 마무리합니다. 따라서 (B)-(C)-(A)입니다. 어휘 변형: describes → characterizes, separation → division, predicted → anticipated.",
-  fixed: true
+  "answer": 2,
+  "why": "주어진 글에서 ‘외부 압력은 내부 압력과 균형을 이룬다’는 원리가 제시되었으므로, 잠수 시 물의 압력이 더해진다는 (B)가 이어지고, 깊이에 따라 압력이 어떻게 커지는지를 수치로 보여 주는 (A)가 뒤따른다. 마지막으로 ‘따라서’ 같은 압력의 호흡 기체를 공급해야 한다는 (C)가 결론을 맺는다.",
+  "fixed": true,
+  "blocks": [
+    {
+      "t": "box",
+      "h": "The human body on the Earth's surface endures constant air pressure amounting to 16-18 tons per square meter of its body surface. Yet this pressure is imperceptible because external pressure is counterbalanced by internal pressure within the lungs and air cavities of the body."
+    },
+    {
+      "t": "order",
+      "list": [
+        "Water pressure escalates proportionally with depth; it rises by 1 bar for every 10 meters. It follows that a diver at a depth of 10 meters experiences a pressure of 2 bar.",
+        "During dives, in addition to atmospheric pressure, the pressure of the water acts upon the human body.",
+        "To stabilize pressure, therefore, air or a breathing mixture must be supplied to the diver under a pressure equal to that exerted by the surrounding water."
+      ]
+    }
+  ]
 },
 {
-  id: "m38",
-  cat: "multiple",
-  no: "38",
-  num: 21,
-  title: "38번 · 반복이 만드는 환상적 진실",
-  type: "삽입",
-  instruction: "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-  paragraphs: [
-    "[주어진 문장] Regardless of whether the statement was true or false, belief in the truth of the claim went up as a function of repetition.",
-    "In 1977, psychologists Lynn Hasher and David Goldstein asked a group of college students how certain they were that sixty general-knowledge, trivia-like statements were either true or false. The students were asked to evaluate the sixty statements three times, at two-week intervals. ( ①) Crucially, only twenty of the statements recurred each time; the other forty were new. ( ②) The researchers then compared the “truth ratings” of the repeated and non-repeated statements. ( ③) What they discovered was astonishing. ( ④) In other words, the more frequently you encounter a statement, the more “true” it sounds. ( ⑤) This came to be known as the illusory truth effect.",
+  "id": "m40",
+  "cat": "multiple",
+  "no": "40",
+  "num": 23,
+  "title": "10월 모의 40번 · 어휘",
+  "type": "어휘",
+  "instruction": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
+  "paragraphs": [
+    "Researchers recently discovered that goldenrods dwelling in <u>① tranquil</u> areas with little threat from predators will emit chemical alarm calls that are remarkably specific — intelligible only to their close kin — on the rare occasion that they are attacked. But goldenrods in more <u>② hostile</u> territory signal to their neighbors using chemical phrases readily understood by all the goldenrod in the vicinity, not merely their biological kin. Instead of employing <u>③ coded</u> whisper networks, these goldenrods broadcast the threat over a loudspeaker, so to speak. It is the first time research has confirmed that such chemical communications <u>④ benefit</u> not only the plant receiving them but also the sender. When times are truly harsh, you do not want to be left standing in a field alone. In peaceful areas, by contrast, plants are better off <u>⑤ broadcasting</u> their alarm to every neighbor within reach."
   ],
-  options: [
-    "①",
-    "②",
-    "③",
-    "④",
-    "⑤",
+  "options": [
+    "tranquil",
+    "hostile",
+    "coded",
+    "benefit",
+    "broadcasting"
   ],
-  answer: 3,
-  why: "실험 결과 ‘놀라웠다’는 문장(③ 뒤) 다음에 결과의 내용, 즉 “진위와 상관없이 반복될수록 참이라고 믿는 정도가 높아졌다”는 주어진 문장이 와야 하고, 그 뒤를 In other words가 받아 “자주 접할수록 더 ‘참’으로 들린다”고 풀어 씁니다. 따라서 ④입니다. 어휘 변형: repeated → recurred, found → discovered, the more often → the more frequently, hear → encounter, became known → came to be known.",
-  fixed: true
+  "answer": 5,
+  "why": "⑤는 평화로운 지역의 미역취가 어떤 방식으로 신호를 보내는지를 말하는 자리다. 글에 따르면 그런 지역의 미역취는 ‘가족에게만 통하는 구체적인’ 신호를 보내므로, 모든 이웃에게 알리는 broadcasting이 아니라 <b>whispering</b>·<b>confining</b>처럼 좁은 범위에 한정하는 표현이 와야 한다.",
+  "fixed": true
 },
 {
-  id: "m39",
-  cat: "multiple",
-  no: "39",
-  num: 22,
-  title: "39번 · 수압과 호흡 기체",
-  type: "삽입",
-  instruction: "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-  paragraphs: [
-    "[주어진 문장] When submerged underwater, to avoid feeling the pressure of the surrounding environment, it is necessary to maintain the condition of equal external and internal pressure.",
-    "The human body on the Earth’s surface endures constant air pressure amounting to 16-18 tons per square meter of its body surface. Yet this pressure is imperceptible because external pressure is counterbalanced by internal pressure within the lungs and air cavities of the body. ( ①) During dives, in addition to atmospheric pressure, the pressure of the water acts upon the human body. ( ②) To accomplish this, air or a breathing mixture is supplied to the diver under pressure equal to that exerted by the surrounding water. ( ③) Water pressure escalates proportionally with depth. ( ④) It rises by 1 bar for every 10 meters. ( ⑤) It follows that a diver at a depth of 10 meters experiences a pressure of 2 bar, and to stabilize pressure, the supply of a breathing mixture under a pressure of 2 atmospheres is required.",
+  "id": "m41",
+  "cat": "multiple",
+  "no": "41",
+  "num": 24,
+  "title": "10월 모의 41~42번 · 빈칸 추론",
+  "type": "빈칸 추론",
+  "instruction": "다음 글의 빈칸에 들어갈 말로 가장 적절한 것은?",
+  "paragraphs": [
+    "Design patterns such as infinite scroll, autoplaying videos, or requiring an account merely to make a purchase all undermine the user's control over their own experience. From a sustainability standpoint, many of these patterns foster overconsumption of data and attention. Infinite scroll keeps loading new content whether the user wants it or not, escalating data usage and device processing. Autoplay compels media to load and play even for people who may never watch it. Such choices consume more energy on both the user's device and the servers delivering the content. Consider the decision by a popular music streaming platform to replace static album artwork with short video loops by default. This change markedly increases data usage and battery consumption, while the option to disable it lies buried deep in the settings. As a result, most users consume more resources <span class=\"blk\"> </span>."
   ],
-  options: [
-    "①",
-    "②",
-    "③",
-    "④",
-    "⑤",
+  "options": [
+    "unless they actively seek out a way to opt out",
+    "because the platform removes the feature entirely",
+    "as long as battery technology keeps improving",
+    "even though governments ban autoplaying videos",
+    "whenever static artwork is restored as the default"
   ],
-  answer: 1,
-  why: "잠수 중에는 물의 압력까지 작용한다는 문장(① 뒤) 다음에, 외부 압력과 내부 압력을 같게 유지해야 한다는 주어진 문장이 와야 하고, 바로 뒤의 To accomplish this가 그 조건을 달성하는 방법(같은 압력의 호흡 기체 공급)을 설명합니다. 따라서 ②입니다. 어휘 변형: experiences → endures, not felt → imperceptible, balanced → counterbalanced, increases → escalates, required → is required.",
-  fixed: true
+  "answer": 1,
+  "why": "해제 옵션이 설정 깊숙한 곳에 숨어 있어 대부분의 사용자는 그것을 끄려고 적극적으로 찾아 나서지 않는 한 더 많은 자원을 소비하게 된다. ‘lies buried deep in the settings’가 이 조건을 뒷받침한다.",
+  "fixed": true
 },
 {
-  id: "m40",
-  cat: "multiple",
-  no: "40",
-  num: 23,
-  title: "40번 · 미역취의 화학 경보",
-  type: "요약",
-  instruction: "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?",
-  paragraphs: [
-    "Researchers recently discovered that goldenrods dwelling in tranquil areas with little threat from predators will emit chemical alarm calls that are remarkably specific — intelligible only to their close kin — on the rare occasion that they are attacked. But goldenrods in more hostile territory signal to their neighbors using chemical phrases readily understood by all the goldenrod in the vicinity, not merely their biological kin. Instead of employing coded whisper networks, these goldenrods broadcast the threat over a loudspeaker, so to speak. It is the first time research has confirmed that such chemical communications benefit not only the plant receiving them but also the sender. When times are truly harsh, you do not want to be left standing in a field alone. There will be no one to mate with, no one to help bring in pollinators.",
-    "Compared to those in peaceful areas, goldenrods in more hostile environments send more (A) __________ understandable chemical messages, thereby (B) __________ both the senders and the receivers.",
+  "id": "m4142",
+  "cat": "multiple",
+  "no": "41·42",
+  "num": 25,
+  "title": "41·42번 · 어휘",
+  "type": "어휘",
+  "instruction": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
+  "paragraphs": [
+    "It is important to acknowledge that web design invariably nudges behavior in some way. Displaying consequences and highlighting options are all forms of influence. The ethical line is not whether nudging exists, but whether it is transparent, reversible, and <u>① aligned</u> with the user's interests. In many cases, the most responsible approach is to make the lower-impact option the default, while keeping alternatives plainly available. Defaults are <u>② powerful</u>, and when chosen judiciously, they can curb environmental impact without removing user agency. <u>③ Nevertheless</u>, none of this means that designers should abandon influence altogether; the question is how it is exercised. <u>④ Judiciously</u> chosen defaults can reduce energy use while leaving users free to switch. What designers must avoid is <u>⑤ transparency</u> about what their interfaces are doing."
   ],
-  options: [
-    "①broadly … benefiting",
-    "②easily … harming",
-    "③narrowly … protecting",
-    "④accidentally … profiting",
-    "⑤specifically … endangering",
+  "options": [
+    "aligned",
+    "powerful",
+    "Nevertheless",
+    "Judiciously",
+    "transparency"
   ],
-  answer: 0,
-  why: "평화로운 지역의 미역취는 가까운 친족만 알아듣는 매우 구체적인 경보를 보내지만, 적대적인 지역의 미역취는 그 지역 모든 미역취가 알아듣는 화학 신호를 ‘폭넓게’ 보냅니다. 그런 의사소통은 신호를 받는 쪽뿐 아니라 보내는 쪽에도 이익이 되므로 (A) broadly, (B) benefiting이 맞습니다. 어휘 변형: found → discovered, issue → emit, comprehensible → intelligible, using → employing, beneficial to → benefit.",
-  fixed: true
-},
-{
-  id: "m41",
-  cat: "multiple",
-  no: "41",
-  num: 24,
-  title: "41~42번 · 웹 디자인과 지속가능성",
-  type: "제목",
-  instruction: "다음 글의 제목으로 가장 적절한 것은?",
-  paragraphs: [
-    "Design patterns such as infinite scroll, autoplaying videos, or requiring an account merely to make a purchase all undermine the user’s control over their own experience. From a sustainability standpoint, many of these patterns foster overconsumption of data and attention. Infinite scroll keeps loading new content whether the user wants it or not, escalating data usage and device processing. Autoplay compels media to load and play even for people who may never watch it. Such choices consume more energy on both the user’s device and the servers delivering the content. Consider the decision by a popular music streaming platform to replace static album artwork with short video loops by default. This change markedly increases data usage and battery consumption, while the option to disable it lies buried deep in the settings. As a result, most users consume more resources unless they actively seek out a way to opt out.",
-    "It is important to acknowledge that web design invariably nudges behavior in some way. Displaying consequences and highlighting options are all forms of influence. The ethical line is not whether nudging exists, but whether it is transparent, reversible, and aligned with the user’s interests. In many cases, the most responsible approach is to make the lower-impact option the default, while keeping alternatives plainly available. Defaults are powerless, and when chosen judiciously, they can curb environmental impact without removing user agency.",
-  ],
-  options: [
-    "Creating Web Design That Respects Users and the Environment",
-    "The Better the Web Design, the More Data Usage Required",
-    "The Environmental Costs of Making Digital Devices",
-    "Why Do Users Prefer Autoplaying Visual Content?",
-    "User-Friendly Design: Making Purchasing Easier",
-  ],
-  answer: 0,
-  why: "무한 스크롤·자동 재생 같은 디자인 패턴이 사용자의 통제를 약화시키고 데이터·에너지를 낭비하게 만든다는 문제를 지적하고, 유도가 투명하고 되돌릴 수 있으며 사용자 이익과 일치할 때 윤리적이라고 말하므로 ①이 제목입니다. ③은 기기 제조의 환경 비용을 다룬 글이 아니고, ⑤는 구매를 쉽게 만드는 것을 권하는 글이 아닙니다. 어휘 변형: interfere with → undermine, encourage → foster, forces → compels, reduce → curb.",
-  fixed: true
-},
-{
-  id: "m41",
-  cat: "multiple",
-  no: "41",
-  num: 24,
-  title: "41~42번 · 웹 디자인과 지속가능성",
-  type: "어휘",
-  instruction: "다음 글의 밑줄 친 (a)~(e) 중에서 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
-  paragraphs: [
-    "Design patterns such as infinite scroll, autoplaying videos, or requiring an account merely to make a purchase all undermine the user’s control over their own experience. From a sustainability standpoint, many of these patterns foster (a) [[a]]overconsumption[[/a]] of data and attention. Infinite scroll keeps loading new content whether the user wants it or not, escalating data usage and device processing. Autoplay (b) [[b]]compels[[/b]] media to load and play even for people who may never watch it. Such choices consume more energy on both the user’s device and the servers delivering the content. Consider the decision by a popular music streaming platform to replace static album artwork with short video loops by default. This change markedly increases data usage and battery consumption, while the option to disable it lies buried (c) [[c]]deep[[/c]] in the settings. As a result, most users consume more resources unless they actively seek out a way to opt out.",
-    "It is important to acknowledge that web design invariably nudges behavior in some way. Displaying consequences and highlighting options are all forms of influence. The ethical line is not whether nudging exists, but whether it is transparent, reversible, and aligned with the user’s interests. In many cases, the most (d) [[d]]responsible[[/d]] approach is to make the lower-impact option the default, while keeping alternatives plainly available. Defaults are (e) [[e]]powerless[[/e]], and when chosen judiciously, they can curb environmental impact without removing user agency.",
-  ],
-  options: [
-    "(a) overconsumption",
-    "(b) compels",
-    "(c) deep",
-    "(d) responsible",
-    "(e) powerless",
-  ],
-  answer: 4,
-  why: "(e) powerless가 부적절합니다. 기본값은 ‘힘이 없는’ 것이 아니라 신중하게 고르면 사용자의 선택권을 없애지 않으면서 환경 영향까지 줄일 수 있는 ‘강력한’ 장치이므로 powerful이 와야 합니다. (a) overconsumption, (b) compels, (c) deep, (d) responsible는 모두 문맥에 맞습니다. 어휘 변형: encourage → foster, forces → compels, responsible → responsible(유지), reduce → curb.",
-  fixed: true
+  "answer": 5,
+  "why": "⑤는 디자이너가 피해야 할 것을 말하는 자리다. 글은 유도의 윤리적 조건으로 ‘투명성’을 내세우므로, 피해야 할 것은 투명성이 아니라 <b>concealment</b>·<b>obscurity</b>처럼 ‘은폐’의 의미다. transparency는 문맥과 정반대다.",
+  "fixed": true
 }
 );
