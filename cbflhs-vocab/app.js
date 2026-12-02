@@ -1,4 +1,4 @@
-/* ===== EPIC QUIZ app · 충북외고1 2학기말 고급어휘 (플래시카드 436개 + 단어시험 2종) ===== */
+/* ===== EPIC QUIZ app · 충북외고1 2학기말 고급어휘 (플래시카드 436개 + 빈칸 선택 24지문 144빈칸 + 단어시험 2종) ===== */
 (function () {
   "use strict";
 
@@ -26,7 +26,11 @@
   if (VOCAB) VOCAB.words.forEach(function (w) { VW[w.id] = w; });
   /* 고급어휘 시험은 두 개로 나뉘어 있습니다 — 교과서 4과(20문항) / 10월 모의고사(30문항). */
   var VOCAB_CATS = ["vocab-textbook", "vocab-mock"];
+  /* 홈에 보이는 시험 3종: ① 빈칸 선택(양자택일 24지문) ② 교과서 4과 어휘 ③ 10월 모의고사 어휘 */
+  var EXAM_CATS = ["grammar", "vocab-textbook", "vocab-mock"];
+  var EXAM_ICON = { "grammar": "✏️", "vocab-textbook": "📝", "vocab-mock": "📝" };
   function isVocabCat(cat) { return cat === "vocab" || VOCAB_CATS.indexOf(cat) >= 0; }
+  function isExamCat(cat) { return EXAM_CATS.indexOf(cat) >= 0; }
   var ADMIN_PASSWORD = "0609";
   /* Supabase (user's project). Key stays empty until provided — the app then falls back to localStorage only. */
   var SUPABASE_URL = "https://vxvhushnspkxalabzzjv.supabase.co";
@@ -41,6 +45,8 @@
     /* 고급어휘 시험 두 개는 임시저장 키를 따로 씀(서로 덮어쓰지 않음) */
     draftTextbook: "epic_quiz_cbflhs_vocab_draft_vocab_textbook_v1",
     draftMock: "epic_quiz_cbflhs_vocab_draft_vocab_mock_v1",
+    /* 빈칸 선택(양자택일 24지문)은 어휘시험과 임시저장 키를 따로 씀 */
+    draftGrammar: "epic_quiz_cbflhs_vocab_draft_grammar_v1",
     code: "epic_quiz_cbflhs_vocab_code_v1",
     cards: "epic_quiz_cbflhs_vocab_cards_v1"
   };
@@ -385,9 +391,10 @@
   function draftKeyOf(cat) {
     if (cat === "vocab-textbook") return KEYS.draftTextbook;
     if (cat === "vocab-mock") return KEYS.draftMock;
+    if (cat === "grammar") return KEYS.draftGrammar;
     return KEYS.draft;
   }
-  function allDraftKeys() { return [KEYS.draft, KEYS.draftTextbook, KEYS.draftMock]; }
+  function allDraftKeys() { return [KEYS.draft, KEYS.draftGrammar, KEYS.draftTextbook, KEYS.draftMock]; }
   /* 회차별로 저장된 답안 개수 */
   function draftCountOf(cat) {
     var d = loadDraftFrom(draftKeyOf(cat));
@@ -845,16 +852,19 @@
     var blockedHTML = state.blocked
       ? '<div class="notice bad" role="alert" style="margin-top:14px;font-weight:700">' + esc(state.blocked) + "</div>"
       : "";
-    /* 이 사이트의 메뉴는 딱 셋: 플래시카드 / 교과서 4과 시험 / 10월 모의고사 시험 */
-    var vOn = isVocabCat(state.cat);
+    /* 이 사이트의 메뉴는 딱 넷: 플래시카드 / 빈칸 선택 / 교과서 4과 시험 / 10월 모의고사 시험 */
+    var vOn = isExamCat(state.cat);
     var vTotal = VOCAB_CATS.reduce(function (s, cid) { return s + itemsByCat(cid).length; }, 0);
-    var vExams = VOCAB_CATS.map(function (cid) {
+    var gItems = itemsByCat("grammar");
+    var gBlanks = gItems.reduce(function (s, it) { return s + (it.blanks ? it.blanks.length : 0); }, 0);
+    var vExams = EXAM_CATS.map(function (cid) {
       var c = catMeta(cid);
       var n = itemsByCat(cid).length;
       var on = state.cat === cid;
       var saved = draftCountOf(cid);
+      var chip = cid === "grammar" ? (n + "지문 · " + gBlanks + "빈칸") : (n + "문항");
       return '<button class="vlaunch' + (on ? " sel" : "") + '" data-act="pick-cat" data-cat="' + cid + '" aria-pressed="' + on + '">' +
-        '<span class="vl-ic">📝</span><span class="vl-b"><b>' + esc(c.name) + ' <span class="chip">' + n + '문항</span></b>' +
+        '<span class="vl-ic">' + (EXAM_ICON[cid] || "📝") + '</span><span class="vl-b"><b>' + esc(c.name) + ' <span class="chip">' + esc(chip) + '</span></b>' +
           '<small>' + esc(c.sub || "") + (saved ? ' · <b style="color:#1d4ed8">저장된 답안 ' + saved + '개</b>' : "") + '</small></span>' +
         '<span class="vl-ar">' + (on ? "✓" : "›") + '</span></button>';
     }).join("");
@@ -868,8 +878,8 @@
       '<div class="vp-foot">' + esc(VOCAB.meta.note || "") + '</div>' +
     '</div>' : "";
     var examsHTML = '<div class="vpanel' + (vOn ? " on" : "") + '">' +
-      '<div class="vp-head"><span class="vp-tag" style="background:' + catMeta(VOCAB_CATS[0]).color + '">시험</span>' +
-        '<span class="vp-d">단어시험 2종 · ' + vTotal + '문항 (5지선다)</span></div>' +
+      '<div class="vp-head"><span class="vp-tag" style="background:' + catMeta("grammar").color + '">시험</span>' +
+        '<span class="vp-d">빈칸 선택 24지문 144빈칸 + 단어시험 2종 ' + vTotal + '문항</span></div>' +
       '<div class="field-row">' +
         '<div class="field"><label for="nm">학생 이름</label>' +
           '<input id="nm" class="input" type="text" maxlength="20" placeholder="이름" value="' + esc(state.name) + '" autocomplete="off"></div>' +
@@ -878,17 +888,20 @@
       '</div>' +
       vExams +
       (vOn
-        ? '<button class="btn primary block" data-act="start" style="margin-top:2px">' + esc(catMeta(state.cat).name) + ' 시작 (' + itemsByCat(state.cat).length + '문항)</button>'
+        ? '<button class="btn primary block" data-act="start" style="margin-top:2px">' + esc(catMeta(state.cat).name) + ' 시작 (' +
+            (state.cat === "grammar"
+              ? itemsByCat(state.cat).length + '지문 · ' + gBlanks + '빈칸'
+              : itemsByCat(state.cat).length + '문항') + ')</button>'
         : '<button class="btn block" disabled style="margin-top:2px">위에서 시험을 고르면 시작됩니다</button>') +
       '<div class="vp-foot">' + (vOn
         ? "이름·학생 코드를 입력하고 위 버튼을 누르면 원장님이 등록한 명단과 확인한 뒤 시작합니다."
-        : "교과서 4과 시험이나 10월 모의고사 시험 중 하나를 고르면 아래에 ‘시작’ 버튼이 나타납니다.") + '</div>' +
+        : "빈칸 선택·교과서 4과·10월 모의고사 중 하나를 고르면 아래에 ‘시작’ 버튼이 나타납니다.") + '</div>' +
     '</div>';
     return '<div class="wrap">' +
       '<section class="hero">' +
         '<span class="kicker">' + esc(m.kicker || "") + '</span>' +
         '<h1>' + esc(m.subject || "고급어휘") + '</h1>' +
-        '<p>' + esc(m.range || "") + ' · 단어시험 2종(교과서 4과 20문항 / 10월 모의고사 30문항)</p>' +
+        '<p>' + esc(m.range || "") + ' · 빈칸 선택 24지문 144빈칸 + 단어시험 2종(교과서 4과 20문항 / 10월 모의고사 30문항)</p>' +
       '</section>' +
       blockedHTML +
       draftHTML +
@@ -1330,9 +1343,12 @@
   /* ---------- print ---------- */
   function printModal() {
     var host = $("#modalRoot");
-    var opts = ['<option value="all">전체 (고급어휘 시험 2종 · 50문항)</option>'].concat(DATA.categories.map(function (c) {
+    var gItems0 = itemsByCat("grammar");
+    var gBlanks0 = gItems0.reduce(function (s0, it) { return s0 + (it.blanks ? it.blanks.length : 0); }, 0);
+    var vTotal0 = VOCAB_CATS.reduce(function (s0, cid) { return s0 + itemsByCat(cid).length; }, 0);
+    var opts = ['<option value="all">전체 (빈칸 선택 ' + gItems0.length + '지문 ' + gBlanks0 + '빈칸 + 단어시험 ' + vTotal0 + '문항)</option>'].concat(DATA.categories.map(function (c) {
       var n = itemsByCat(c.id).length;
-      var label = c.name + (isVocabCat(c.id) ? " · " + n + "문항" : "");
+      var label = c.name + (c.id === "grammar" ? " · " + n + "지문 " + gBlanks0 + "빈칸" : (isVocabCat(c.id) ? " · " + n + "문항" : ""));
       return '<option value="' + c.id + '"' + (state.cat === c.id ? " selected" : "") + ">" + esc(label) + "</option>";
     })).join("");
     host.innerHTML = '<div class="modal" data-act="close-modal"><div class="box" data-stop="1" style="max-width:520px">' +
@@ -1377,7 +1393,7 @@
     var isAll = !sel || sel.value === "all";
     var parts = "";
     if (isAll) {
-      VOCAB_CATS.forEach(function (cid) {
+      EXAM_CATS.forEach(function (cid) {
         var group = items.filter(function (it) { return it.cat === cid; });
         if (!group.length) return;
         parts += '<h2 class="p-sec">' + esc(catMeta(cid).name) + "</h2>" +
@@ -1556,6 +1572,7 @@
   /* 기록의 시험 구분: quiz(변형문제) / vocab-textbook / vocab-mock / mock1~3(실전 예상문제 1~3회) */
   function recExamKey(r) {
     var s = String(r.catName || r.cat || "");
+    if (s === "grammar" || s.indexOf("빈칸") >= 0) return "grammar";
     if (s.indexOf("고급어휘") >= 0) {
       if (s.indexOf("교과서") >= 0) return "vocab-textbook";
       if (s.indexOf("모의") >= 0) return "vocab-mock";
@@ -1569,6 +1586,7 @@
     var k = recExamKey(r);
     if (f === "vocab") return k !== "quiz" && k.indexOf("mock") !== 0;
     if (f === "quiz") return k === "quiz";
+    if (f === "grammar") return k === "grammar";
     if (f === "vocab-textbook" || f === "vocab-mock") return k === f;
     if (f === "mock1" || f === "mock2" || f === "mock3") return k === f;
     return true;
@@ -1622,8 +1640,10 @@
       var shown = recs.filter(function (r) { return matchFilter(r, filt); });
       var vtb = recs.filter(function (r) { return recExamKey(r) === "vocab-textbook"; }).length;
       var vmk = recs.filter(function (r) { return recExamKey(r) === "vocab-mock"; }).length;
+      var vgr = recs.filter(function (r) { return recExamKey(r) === "grammar"; }).length;
       out += '<div class="toolbar">' +
         '<button class="btn ' + (filt === "all" ? "primary" : "") + '" data-act="admin-filter" data-f="all">전체 ' + recs.length + '</button>' +
+        '<button class="btn ' + (filt === "grammar" ? "primary" : "") + '" data-act="admin-filter" data-f="grammar">빈칸 선택 ' + vgr + '</button>' +
         '<button class="btn ' + (filt === "vocab-textbook" ? "primary" : "") + '" data-act="admin-filter" data-f="vocab-textbook">교과서 4과 ' + vtb + '</button>' +
         '<button class="btn ' + (filt === "vocab-mock" ? "primary" : "") + '" data-act="admin-filter" data-f="vocab-mock">10월 모의고사 ' + vmk + '</button>' +
       "</div>";
