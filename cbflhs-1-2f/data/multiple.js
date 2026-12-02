@@ -18,7 +18,7 @@ QUIZ_DATA.items.push(
     "별도의 장치 없이도 말라리아가 곧 사라질 것이다",
     "튼튼한 장치가 실험실 인력을 완전히 대체할 것이다"
   ],
-  "answer": 1,
+  "answer": 0,
   "why": "앞 문단에서 값비싸고 다루기 어려운 현미경이 방치된 이유가 제시된다. 그 대안으로 ‘값이 싸면서 튼튼한(inexpensive, robust) 현미경’을 떠올리며, 그것이 수천 명의 목숨을 구할 수 있으리라고 생각한 것이다.",
   "fixed": true
 },
@@ -88,7 +88,7 @@ QUIZ_DATA.items.push(
     "(C)-(B)-(A)"
   ],
   "answer": 2,
-  "why": "자기소개 다음에는 연수를 받고 싶다는 요청의 배경인 (B)가 오고, 그 필요를 뒷받침하는 관찰(우리 부서가 온라인에서 더 효과적으로 고객을 유인해야 한다)을 담은 (A)가 이어진다. (C)의 \"For this reason\"이 (A)의 관찰을 받아 비용 분담을 요청하고, 과정 정보와 마무리 인사까지 담아 편지를 끝맺는다.",
+  "why": "자기소개와 연수 요청 다음에는 그 배경인 (B)(온라인에서 잠재 고객을 더 잘 유인할 필요성)가 오고, 그 이유로 회사에 연수 비용 지원을 요청하는 (C)(For this reason...)가 이어진 뒤, 구체적 비용($1,600)과 마무리 인사를 담은 (A)로 끝나는 (B)-(C)-(A)가 가장 자연스럽습니다.",
   "fixed": true,
   "blocks": [
     {
@@ -123,7 +123,7 @@ QUIZ_DATA.items.push(
     "boundless",
     "elated"
   ],
-  "answer": 5,
+  "answer": 4,
   "why": "⑤는 여름학교에 가야 한다는 소식을 들은 뒤의 심경을 말하는 자리다. 앞에서 ‘찬물을 끼얹은 듯하다’, ‘여름에 가장 하고 싶지 않은 일’이라고 했으므로 <b>crestfallen</b>·<b>devastated</b>처럼 낙담의 의미가 와야 한다. elated(의기양양한)는 정반대다.",
   "fixed": true
 },
@@ -145,7 +145,7 @@ QUIZ_DATA.items.push(
     "In contrast, the importance of family has steadily declined.",
     "Therefore, national borders should be abolished immediately."
   ],
-  "answer": 1,
+  "answer": 0,
   "why": "앞 문장에서 ‘인류 역사의 대부분 동안 사람들은 자신을 국민국가의 시민으로 여기지 않았다’고 했으므로, 그 이유를 밝히는 문장이 이어져야 한다. 국민국가 자체가 오래되지 않았다는 설명(\"nation-states did not exist\")이 자연스럽게 다음 문장의 ‘국민국가의 부상’으로 연결된다.",
   "fixed": true
 },
@@ -167,7 +167,7 @@ QUIZ_DATA.items.push(
     "You must overhaul your approach entirely; if you keep playing the same game …",
     "Job boards, for their part, earn most of their revenue from employers …"
   ],
-  "answer": 5,
+  "answer": 4,
   "why": "글은 불만족한 직장인이 겉도는 구직 활동으로 상황을 바꾸지 못한다는 점을 지적하고, 접근 방식 자체를 바꿔야 한다고 조언한다. ⑤는 구인 사이트의 수익 구조라는 별개의 주제로, 이 논지와 무관하다.",
   "fixed": true
 },
@@ -189,7 +189,7 @@ QUIZ_DATA.items.push(
     "Why Nine-to-Five Work Is Disappearing",
     "How Calendars Were Standardized Across Cultures"
   ],
-  "answer": 2,
+  "answer": 1,
   "why": "\"how we perceive and comprehend time is to a considerable degree fashioned by tradition and cultural norms\"가 글의 중심이며, 주 7일·월말 결제·65세 은퇴가 자연이 아니라 ‘사회적 구성물(social constructs)’이라는 설명이 이를 뒷받침한다. 즉 시간 감각이 문화에 의해 만들어진 것임을 드러내는 제목이 필요하다.",
   "fixed": true
 },
@@ -211,7 +211,7 @@ QUIZ_DATA.items.push(
     "고발자에게 경제적 보상을 지급하는 제도로 기능한다",
     "위법 행위를 은폐하는 데 도움을 준다"
   ],
-  "answer": 1,
+  "answer": 0,
   "why": "바로 앞 문장에서 위법 행위가 오랫동안 드러나지 않으면 회사·제3자·경제·일반 대중·법치까지 해를 입는다고 했다. 따라서 부당한 행동을 멈추려는 사람을 보호하는 일은 그 개인을 지키는 동시에 공동체 전체의 이익을 지키는 두 가지 기능을 한다.",
   "fixed": true
 },
@@ -233,7 +233,7 @@ QUIZ_DATA.items.push(
     "목표를 포기하는 것이 때로는 더 현명한 선택이다",
     "복잡한 행동을 습관으로 만드는 데는 오랜 시간이 걸린다"
   ],
-  "answer": 2,
+  "answer": 1,
   "why": "\"positive fantasies about our future can prompt us to expend less effort on our goals, because such fantasies furnish us with a false and premature sense of accomplishment\"가 핵심이다. 긍정적 환상이 성취감을 미리 제공해 행동의 필요성을 없앤다는 요지를 ②가 정확히 담고 있다.",
   "fixed": true
 },
@@ -255,7 +255,7 @@ QUIZ_DATA.items.push(
     "군사 목적의 비밀 프로젝트로 남았다",
     "업계의 거센 반발을 산 논란이었다"
   ],
-  "answer": 1,
+  "answer": 0,
   "why": "그가 1968년 학회에서 마우스를 포함한 기술들을 시연한 일은 이후 그의 업적(튜링상, 국가기술메달)으로 이어지는 중요한 사건으로 서술된다. monumental는 ‘기념비적인, 획기적인’의 뜻이다.",
   "fixed": true
 },
@@ -277,7 +277,7 @@ QUIZ_DATA.items.push(
     "which",
     "gleaning"
   ],
-  "answer": 5,
+  "answer": 4,
   "why": "⑤는 any findings를 뒤에서 수식하는 분사 자리다. findings는 ‘수집되는’ 대상이므로 수동의 과거분사 <b>gleaned</b>가 와야 한다.",
   "fixed": true
 },
@@ -299,7 +299,7 @@ QUIZ_DATA.items.push(
     "전력 가격이 낮아지면 소비가 늘어 환경이 악화된다.",
     "전력회사는 규제보다 세금을 더 선호한다."
   ],
-  "answer": 2,
+  "answer": 1,
   "why": "보조금으로 전력회사의 기회 집합이 ‘확장’되지만 그만큼 다른 이들의 기회 집합이 ‘축소’되며, 순수 효율의 관점에서도 경제가 왜곡된다는 것이 글의 주장이다. \"must be offset by the contraction of the opportunity set of others\", \"the subsidy distorts the economy\"가 근거다.",
   "fixed": true
 },
@@ -321,7 +321,7 @@ QUIZ_DATA.items.push(
     "시장과 가격 체계는 어떤 사회에서도 대체될 수 없다",
     "생성형 AI는 노동 시장의 불평등을 심화시킬 것이다"
   ],
-  "answer": 1,
+  "answer": 0,
   "why": "고전 경제학이 ‘희소성’을 전제로 시장과 가격에 의존하지만, 스타트렉 세계에는 희소성이 거의 없으며, 생성형 AI가 우리 사회의 여러 영역을 그처럼 풍요롭게 만들 잠재력이 있다는 것이 글의 주제다.",
   "fixed": true
 },
@@ -343,7 +343,7 @@ QUIZ_DATA.items.push(
     "상대의 요구를 모두 들어주는 것이 가장 중요하다",
     "말을 많이 하는 사람이 더 신뢰를 얻는다"
   ],
-  "answer": 2,
+  "answer": 1,
   "why": "세 번째 조건은 ‘들었다는 것을 보여 주는 것’이다. 뒤 문장에서 아무리 주의를 기울이고 이해했더라도 바깥으로 드러나는 신호가 없으면 들었는지 알 수 없다고 설명하므로, 이 요소가 결정적이라는 말은 곧 ‘겉으로 드러내 보이는 신호’의 중요성을 뜻한다.",
   "fixed": true
 },
@@ -365,7 +365,7 @@ QUIZ_DATA.items.push(
     "푸르스트는 장소를 작품의 배경으로만 제시했다.",
     "장소가 없더라도 존재는 구체성을 얻는다."
   ],
-  "answer": 3,
+  "answer": 2,
   "why": "\"all of our experiences 'take place' in a physical space renders that space inseparable from what defines it\"가 첫 문장에 제시된 핵심 진술이다. 경험과 공간은 분리될 수 없다는 내용과 일치하는 것은 ③이다.",
   "fixed": true
 },
@@ -387,7 +387,7 @@ QUIZ_DATA.items.push(
     "By contrast, it is unlikely that",
     "There is no evidence that"
   ],
-  "answer": 1,
+  "answer": 0,
   "why": "다윈·월리스와 물리학자의 사례를 통해 ‘다른 층위를 완전히 설명하지 않아도 유용한 모형을 세울 수 있다’는 결론을 이끌어 내는 문장이다. 앞의 예시를 일반화하는 ‘핵심은 ~이다(The key point is that)’가 자연스럽다.",
   "fixed": true
 },
@@ -409,7 +409,7 @@ QUIZ_DATA.items.push(
     "The Benefits of Resilience Training at Work",
     "Measuring Productivity in the Modern Workplace"
   ],
-  "answer": 1,
+  "answer": 0,
   "why": "\"It signaled a departure from viewing burnout as a personal failing ... toward understanding it as a structural issue\"가 글의 중심이다. 개인의 나약함이 아니라 조직 문화와 노동 구조의 문제로 보는 관점의 전환을 담은 제목이 적절하다.",
   "fixed": true
 },
@@ -470,7 +470,7 @@ QUIZ_DATA.items.push(
     "remote collaboration is always more efficient than meeting in person",
     "communication models are no longer needed to explain the task"
   ],
-  "answer": 1,
+  "answer": 0,
   "why": "대면 협업에서는 상대의 표정·몸짓 등 의사소통 단서를 과업을 수행하는 공간 안에서 함께 볼 수 있으므로 과업 공간이 의사소통 공간의 ‘부분집합’이 된다. 뒤에 이어지는 ‘seamless communication’과 ‘no functional division’이 이 관계를 설명한다.",
   "fixed": true
 },
@@ -564,7 +564,7 @@ QUIZ_DATA.items.push(
     "benefit",
     "broadcasting"
   ],
-  "answer": 5,
+  "answer": 4,
   "why": "⑤는 평화로운 지역의 미역취가 어떤 방식으로 신호를 보내는지를 말하는 자리다. 글에 따르면 그런 지역의 미역취는 ‘가족에게만 통하는 구체적인’ 신호를 보내므로, 모든 이웃에게 알리는 broadcasting이 아니라 <b>whispering</b>·<b>confining</b>처럼 좁은 범위에 한정하는 표현이 와야 한다.",
   "fixed": true
 },
@@ -586,7 +586,7 @@ QUIZ_DATA.items.push(
     "even though governments ban autoplaying videos",
     "whenever static artwork is restored as the default"
   ],
-  "answer": 1,
+  "answer": 0,
   "why": "해제 옵션이 설정 깊숙한 곳에 숨어 있어 대부분의 사용자는 그것을 끄려고 적극적으로 찾아 나서지 않는 한 더 많은 자원을 소비하게 된다. ‘lies buried deep in the settings’가 이 조건을 뒷받침한다.",
   "fixed": true
 },
@@ -608,7 +608,7 @@ QUIZ_DATA.items.push(
     "Judiciously",
     "transparency"
   ],
-  "answer": 5,
+  "answer": 4,
   "why": "⑤는 디자이너가 피해야 할 것을 말하는 자리다. 글은 유도의 윤리적 조건으로 ‘투명성’을 내세우므로, 피해야 할 것은 투명성이 아니라 <b>concealment</b>·<b>obscurity</b>처럼 ‘은폐’의 의미다. transparency는 문맥과 정반대다.",
   "fixed": true
 }
