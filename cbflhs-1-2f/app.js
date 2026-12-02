@@ -13,7 +13,7 @@
     name: "epic_quiz_cbflhs_1_2f_name_v1",
     supa: "epic_quiz_cbflhs_1_2f_supa_v1",
     adminOk: "epic_quiz_cbflhs_1_2f_admin_ok",
-    draft: "epic_quiz_cbflhs_1_2f_draft_v1",
+    draft: "epic_quiz_cbflhs_1_2f_draft_v2",
     code: "epic_quiz_cbflhs_1_2f_code_v1"
   };
   /* Supabase quiz_results 행에서 이 사이트(충북외고 1학년 2학기말) 기록임을 구분하는 값 */
@@ -242,6 +242,7 @@
     return { id: id, name: id, color: "#4f46e5", sub: "" };
   }
   function unitsOf(item) {
+    if (!item) return [];
     if (item.cat === "grammar") {
       return item.blanks.map(function (b) { return { key: item.id + "#" + b.n, label: "(" + b.n + ")", b: b }; });
     }
@@ -1756,8 +1757,12 @@
       return;
     }
     if (state.cat == null) state.cat = "grammar";
-    var d = loadDraft();
-    render();
+    var d = null;
+    try { d = loadDraft(); } catch (errD) { d = null; clearDraft(); }
+    try { render(); } catch (errR) {
+      $("#app").innerHTML = '<div class="wrap" style="padding:24px"><div class="empty">화면 초기화 중 오류가 발생했습니다. <button class="btn primary" onclick="try{localStorage.clear()}catch(e){}location.reload()">초기화 후 다시 열기</button></div></div>';
+      return;
+    }
     if (!d) return;
     /* 저장된 답안도 명단을 다시 확인한 뒤 연다.
        차단되었거나 명단에 없으면 답안을 지우고 막는다(새로고침으로 우회 방지). */
