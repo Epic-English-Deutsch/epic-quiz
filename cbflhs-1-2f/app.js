@@ -890,7 +890,7 @@
       '<section class="hero">' +
         '<span class="kicker">' + esc(m.kicker || ((m.year || "") + " " + (m.month || "") + " " + (m.grade || "") + " 학평")) + "</span>" +
         "<h1>" + esc(m.subject || "영어 변형문제") + "</h1>" +
-        "<p>" + esc((m.range || "29~36번") + " 지문으로 만든 어법·독해 변형문제 · 실전 예상문제 1~3회(각 30문항)") + "</p>" +
+        "<p>" + esc((m.range || "29~36번") + " 지문으로 만든 어법·독해 변형문제") + "</p>" +
       "</section>" +
       blockedHTML +
       draftHTML +
@@ -902,10 +902,7 @@
             '<input id="cd" class="input" type="text" maxlength="20" placeholder="코드" value="' + esc(state.code) + '" autocomplete="off"></div>' +
         '</div>' +
         '<div class="field"><label>문제 유형 선택</label><div class="cat-list">' + cats + "</div></div>" +
-        mockHTML +
-        vocabHTML +
-        '<button class="btn primary block" data-act="start" style="margin-top:8px">' +
-          ((vOn || mOn) ? esc(catMeta(state.cat).name) + " 시작 (" + itemsByCat(state.cat).length + "문항)" : "문제 풀기 시작") + '</button>' +
+        '<button class="btn primary block" data-act="start" style="margin-top:8px">문제 풀기 시작</button>' +
         '<div class="notice">점수와 오답 기록은 이 기기에 저장되며, 관리자(선생님) 화면에서 확인할 수 있습니다. ' +
           "PDF·인쇄 버튼으로 학생용 문제지와 해설지를 출력할 수 있습니다.</div>" +
         '<div class="meta-row"><span>' + esc(m.school || "") + "</span><span>지문 출처: 한국교육과정평가원 문제지</span></div>" +
