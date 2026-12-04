@@ -744,7 +744,8 @@
       if (item.cat === "grammar") {
         h = h.replace(/\{\{(\d+)\}\}/g, function (_, n) { return blankHTML(item, Number(n), mode); });
       } else {
-        h = h.replace(/\{\{B\}\}/g, '<span class="blank-slot"></span>');
+        /* 빈칸 객관식(지문형): {{B}} 뿐 아니라 {{1}}처럼 번호가 붙은 표기도 빈칸 상자로 그립니다. */
+        h = h.replace(/\{\{[^}]*\}\}/g, '<span class="blank-slot"></span>');
       }
       return "<p>" + h + "</p>";
     }).join("");
@@ -1101,7 +1102,7 @@
           }).join(" / ") + "</span> ";
         });
       } else {
-        t = t.replace(/\{\{B\}\}/g, '<span class="p-blank"></span>');
+        t = t.replace(/\{\{[^}]*\}\}/g, '<span class="p-blank"></span>');
       }
       return "<p>" + t + "</p>";
     }).join("");
