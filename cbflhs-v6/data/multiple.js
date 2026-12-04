@@ -16,14 +16,14 @@ QUIZ_DATA.items.push(
   "The Foldscope <u>② has been utilized</u> for various purposes beyond malaria diagnosis. In Nigeria, it has also been instrumental in detecting fake antimalarial drugs. The drugs are responsible for over 100,000 deaths annually in sub-Saharan Africa, mostly among children under five. When crushed into powder and examined under a Foldscope, real drugs appear as uniform particles, while fake drugs appear as mere powder. Furthermore, over 400 scientific papers have been published using Foldscope data, and around 1,200 projects <u>③ are currently in progress</u> in India. In the United States, Foldscope programs in public libraries have introduced many children to the wonders of science. If Prakash and Cybulski had given up on their idea of the Foldscope, these achievements could not have occurred.\n\nAs billions of people lack access to health care and thousands of preventable deaths occur, science is playing a crucial role in finding solutions to these challenges. Tools like the Foldscope, <u>④ which make science accessible</u> to everyone, are becoming increasingly important."
  ],
  "options": [
-  "had not been invented",
   "has been utilized",
   "are currently in progress",
   "which make science accessible",
-  "wide available"
+  "wide available",
+  "had not been invented"
  ],
- "answer": 4,
- "why": "⑤는 형용사 wide가 아니라 부사 widely가 와야 합니다. 「be widely available」처럼 available을 꾸미는 자리이므로 ‘널리 이용 가능한’이라는 뜻의 widely available이 맞습니다. ①은 가정법 과거완료(If + had p.p.), ②는 주어 The Foldscope에 맞춘 단수 현재완료 수동, ③은 복수 주어 projects에 맞춘 are, ④는 계속적 용법의 관계대명사 which로 모두 옳습니다.",
+ "answer": 3,
+ "why": "④는 형용사 wide가 아니라 부사 widely가 와야 합니다. 「be widely available」처럼 available을 꾸미는 자리이므로 ‘널리 이용 가능한’이라는 뜻의 widely available이 맞습니다. ⑤는 가정법 과거완료(If + had p.p.), ①은 주어 The Foldscope에 맞춘 단수 현재완료 수동, ②는 복수 주어 projects에 맞춘 are, ③은 계속적 용법의 관계대명사 which로 모두 옳습니다.",
  "fixed": true
 },
 {
@@ -38,14 +38,14 @@ QUIZ_DATA.items.push(
   "Nowadays, it is easy to get ice by simply opening the refrigerator, but ice was extremely scarce in the past. To store ice, people used Seokbinggo, a stone storage freezer designed to keep ice from melting for a long period. There are still some Seokbinggos remaining in South Korea.\n\nThere were some scientific principles used in the design and construction of Seokbinggo. Around half of each Seokbinggo was constructed below the surface of the earth, making it possible to maintain a lower temperature. Moreover, the entrance of Seokbinggo is positioned to face the wind, allowing the natural air current to enter. In the past, Seokbinggo improved the lives of many people thanks to the implementation of basic scientific principles."
  ],
  "options": [
+  "석빙고가 현대식 냉장고의 원형이라고 보기 어려운 까닭",
   "석빙고가 기본 과학 원리를 활용해 얼음을 오래 보관한 전통 저장 시설이라는 점",
   "냉장고가 보급되면서 얼음이 누구나 쉽게 구할 수 있게 된 과정",
   "한국의 전통 건축에서 돌을 다루는 기술이 발달한 이유",
-  "겨울철에 강에서 얼음을 채집해 보관하던 마을의 풍습",
-  "석빙고가 현대식 냉장고의 원형이라고 보기 어려운 까닭"
+  "겨울철에 강에서 얼음을 채집해 보관하던 마을의 풍습"
  ],
- "answer": 0,
- "why": "글은 얼음이 귀했던 과거에 석빙고를 이용해 얼음을 저장했다는 사실에서 출발해, 지표 아래에 짓고 입구를 바람 부는 쪽으로 둔 과학적 원리를 설명합니다. 따라서 ‘기본 과학 원리를 활용해 얼음을 오래 보관한 전통 저장 시설’이 주제입니다. ②는 오늘날의 배경일 뿐 중심 내용이 아니고, ③④⑤는 글에 없는 내용입니다.",
+ "answer": 1,
+ "why": "글은 얼음이 귀했던 과거에 석빙고를 이용해 얼음을 저장했다는 사실에서 출발해, 지표 아래에 짓고 입구를 바람 부는 쪽으로 둔 과학적 원리를 설명합니다. 따라서 ‘기본 과학 원리를 활용해 얼음을 오래 보관한 전통 저장 시설’이 주제입니다. ③은 오늘날의 배경일 뿐 중심 내용이 아니고, ④⑤①은 글에 없는 내용입니다.",
  "fixed": true
 },
 {
@@ -60,14 +60,14 @@ QUIZ_DATA.items.push(
   "Whenever a new technology emerges, there are people who want to use it for the benefit of the community rather than just for themselves. When 3D printing began to be more affordable, some scientists and engineers wanted to use this technology to create artificial arms and legs for people who could not afford to buy the traditional ones. In 2014, a global community of volunteers was established for this purpose. They create artificial hands and arms for children and adults at a very low cost. They also allow anyone to access their website and download the codes for free to create hands and arms on their own using 3D printing technology. They provide resources and training, too. Scientists’ efforts to use science and technology for the benefit of people are now expanding to include animals. Recently they have used 3D printing technology to design artificial legs for animals."
  ],
  "options": [
-  "3D 프린팅으로 인공 손과 팔을 만들 수 있는 코드를 누구나 무료로 내려받을 수 있다.",
   "2014년에 만들어진 자원봉사자 공동체는 회원에게서 제작비를 받아 운영된다.",
   "이 공동체가 만드는 인공 손과 팔은 어린이에게만 제공된다.",
   "과학자들은 새 기술을 공동체보다 자신의 이익을 위해 먼저 사용하였다.",
-  "동물을 위한 인공 다리는 3D 프린팅으로 만들 수 없다고 밝히고 있다."
+  "동물을 위한 인공 다리는 3D 프린팅으로 만들 수 없다고 밝히고 있다.",
+  "3D 프린팅으로 인공 손과 팔을 만들 수 있는 코드를 누구나 무료로 내려받을 수 있다."
  ],
- "answer": 0,
- "why": "글은 “anyone to access their website and download the codes for free”라고 하여 누구나 무료로 코드를 받아 직접 만들 수 있다고 설명합니다. ②는 비용을 ‘매우 낮게’ 만들 뿐 회비를 받는다는 내용이 없고, ③은 children and adults 모두에게 제공하므로 틀리며, ④는 공동체의 이익을 위해 쓰려는 사람들 이야기와 반대, ⑤는 최근 동물용 의수까지 디자인하고 있어 틀립니다.",
+ "answer": 4,
+ "why": "글은 “anyone to access their website and download the codes for free”라고 하여 누구나 무료로 코드를 받아 직접 만들 수 있다고 설명합니다. ①은 비용을 ‘매우 낮게’ 만들 뿐 회비를 받는다는 내용이 없고, ②는 children and adults 모두에게 제공하므로 틀리며, ③은 공동체의 이익을 위해 쓰려는 사람들 이야기와 반대, ④는 최근 동물용 의수까지 디자인하고 있어 틀립니다.",
  "fixed": true
 },
 {
@@ -105,14 +105,14 @@ QUIZ_DATA.items.push(
   "It was the last day of school before summer vacation. After months of quizzes and assignments, I couldn’t wait to leave everything behind. Could anything be sweeter? I practically danced while cleaning out my locker, and nothing could ruin my mood. As I zipped up my backpack, ready to leave, my science teacher, Mr. Manta, called me aside. “Rafe,” he said, “you haven’t turned in your final lab report, despite all my warnings this past month.” The words hit me like cold water. He was right, but I totally forgot about it. “To make up for it, you must attend summer school,” he added. Instead of lazy mornings and endless free time, I’d be spending my vacation at a lab table — the last thing I wanted to do with my precious summer."
  ],
  "options": [
-  "화자는 한 달 동안 여러 번 경고를 받았지만 최종 실험 보고서를 제출하지 않았다.",
   "화자는 사물함을 정리하면서 학교를 떠나는 것이 못내 아쉬워 눈물을 보였다.",
   "선생님은 화자에게 방학 동안 새로운 실험을 준비해 오라고 부탁했다.",
   "화자는 보고서를 제출했기 때문에 여름학교에 가지 않아도 되었다.",
-  "화자는 여름 방학을 실험실에서 보내게 된 것을 기쁘게 받아들였다."
+  "화자는 여름 방학을 실험실에서 보내게 된 것을 기쁘게 받아들였다.",
+  "화자는 한 달 동안 여러 번 경고를 받았지만 최종 실험 보고서를 제출하지 않았다."
  ],
- "answer": 0,
- "why": "“you haven’t turned in your final lab report, despite all my warnings this past month”에서 한 달 동안 경고를 받았는데도 보고서를 내지 않았다는 사실이 확인됩니다. ②는 방학을 앞두고 거의 춤을 출 만큼 들떠 있었다고 했으므로 틀리고, ③은 여름학교에 가라는 말이었으며, ④⑤는 보고서 미제출로 여름학교에 가게 되어 낙담하는 내용과 반대입니다.",
+ "answer": 4,
+ "why": "“you haven’t turned in your final lab report, despite all my warnings this past month”에서 한 달 동안 경고를 받았는데도 보고서를 내지 않았다는 사실이 확인됩니다. ①은 방학을 앞두고 거의 춤을 출 만큼 들떠 있었다고 했으므로 틀리고, ②는 여름학교에 가라는 말이었으며, ③④는 보고서 미제출로 여름학교에 가게 되어 낙담하는 내용과 반대입니다.",
  "fixed": true
 },
 {
@@ -174,14 +174,14 @@ QUIZ_DATA.items.push(
   "Sociologists argue that our perception and usage of time <u>① are not just basic properties</u> of nature, like a clock ticking away in the background, <u>② nor are they simply</u> psychological phenomena of individual experience. Instead, how we perceive and understand time <u>③ is to a large degree shaped</u> by tradition and cultural norms. Eviatar Zerubavel’s work, The Seven Day Circle: The History and Meaning of the Week, <u>④ demonstrates how the week</u>, a fundamental unit of time, is a social invention <u>⑤ that vary across cultures</u>, influencing how people structure their activities and rhythms of life. Why do we consider a nine-to-five job routine? Why don’t many of us work on the weekends? Why do we usually pay our bills at the end of the month? Why is the retirement age sixty-five? These numbers and patterns aren’t really dictated by nature or any essential human characteristic, but are rather social creations that we internalize and come to accept as “normal.”"
  ],
  "options": [
-  "are not just basic properties",
   "nor are they simply",
   "is to a large degree shaped",
   "demonstrates how the week",
-  "that vary across cultures"
+  "that vary across cultures",
+  "are not just basic properties"
  ],
- "answer": 4,
- "why": "⑤의 관계절 주어는 단수 명사 a social invention이므로 동사는 varies가 되어야 합니다. ①은 주어 our perception and usage가 복수라 are가 맞고, ②는 nor가 문두에 와서 주어·동사가 도치된 형태로 옳으며, ③은 주어 how we perceive and understand time을 하나의 절로 보고 단수 is를 쓴 것이 맞고, ④는 주어 Eviatar Zerubavel’s work가 단수라 demonstrates가 맞습니다.",
+ "answer": 3,
+ "why": "④의 관계절 주어는 단수 명사 a social invention이므로 동사는 varies가 되어야 합니다. ⑤는 주어 our perception and usage가 복수라 are가 맞고, ①은 nor가 문두에 와서 주어·동사가 도치된 형태로 옳으며, ②는 주어 how we perceive and understand time을 하나의 절로 보고 단수 is를 쓴 것이 맞고, ③은 주어 Eviatar Zerubavel’s work가 단수라 demonstrates가 맞습니다.",
  "fixed": true
 },
 {
@@ -218,14 +218,14 @@ QUIZ_DATA.items.push(
   "Unfortunately, sometimes the idea of a goal is disconnected from the daily reality of what it will take to achieve it. We fall in love with the idea of a goal, pushing out of mind how different our day-to-day will need to be for us to make it happen. In fact, research even suggests that positive fantasies about our future can lead us to put less effort into our goals because our fantasies provide us with a false and premature sense of accomplishment. We romanticize a goal — falling in love with the idea of a change. In the process, we gloss over the intricacies and challenges of integrating a complex new behavior into our life. As one study nicely summed it up, fantasizing about a positive future “seduces a person to mentally enjoy the desired future in the here and now” — and because we don’t reflect on why our fantasy is not yet our future, “a necessity to act is not induced.”"
  ],
  "options": [
+  "긍정적인 환상은 스트레스를 줄여 주어 실제 성과를 높이는 데 도움이 된다.",
+  "목표를 세우지 않고 사는 사람이 목표를 세운 사람보다 더 성취를 잘 이룬다.",
   "목표에 대한 긍정적 환상은 성취감을 미리 느끼게 해, 오히려 행동해야 할 필요성을 약화시킨다.",
   "목표를 글로 적어 두면 그 목표를 이루고 싶은 마음이 훨씬 강해진다.",
-  "어려운 목표일수록 사람들은 더 많은 노력을 기울이게 되어 있다.",
-  "긍정적인 환상은 스트레스를 줄여 주어 실제 성과를 높이는 데 도움이 된다.",
-  "목표를 세우지 않고 사는 사람이 목표를 세운 사람보다 더 성취를 잘 이룬다."
+  "어려운 목표일수록 사람들은 더 많은 노력을 기울이게 되어 있다."
  ],
- "answer": 0,
- "why": "글은 목표에 대한 긍정적 환상이 ‘거짓되고 시기상조인 성취감’을 주어 노력을 덜 기울이게 하고, 환상이 아직 현실이 아닌 이유를 돌아보지 않으면 ‘행동할 필요가 유발되지 않는다’고 설명합니다. ②③④⑤는 모두 이 논지와 반대되거나 글에 없는 내용입니다.",
+ "answer": 2,
+ "why": "글은 목표에 대한 긍정적 환상이 ‘거짓되고 시기상조인 성취감’을 주어 노력을 덜 기울이게 하고, 환상이 아직 현실이 아닌 이유를 돌아보지 않으면 ‘행동할 필요가 유발되지 않는다’고 설명합니다. ④⑤①②는 모두 이 논지와 반대되거나 글에 없는 내용입니다.",
  "fixed": true
 },
 {
@@ -240,14 +240,14 @@ QUIZ_DATA.items.push(
   "Douglas Carl Engelbart was an American engineer and inventor who <u>① transformed</u> the field of human-computer interaction. He was born in Portland, Oregon, in 1925 to a European immigrant family. During World War II, he <u>② served as</u> a radar technician in the U.S. Navy in the Philippines. It was during this time that he read an article that <u>③ influenced</u> his vision of using computers to enhance human abilities and solve complex problems. After serving, he <u>④ earned</u> master’s and doctoral degrees in electrical engineering from the University of California, Berkeley, where he focused on computer-related research. In the 1968 Fall Joint Computer Conference held in San Francisco, he demonstrated his technologies including the computer mouse, which became a <u>⑤ trivial</u> event in computer history. For his contributions to computer science, he received the Turing Award in 1997 and the National Medal of Technology three years later."
  ],
  "options": [
-  "transformed",
   "served as",
   "influenced",
   "earned",
-  "trivial"
+  "trivial",
+  "transformed"
  ],
- "answer": 4,
- "why": "⑤는 컴퓨터 역사에서 ‘획기적인’ 사건이었으므로 monumental(중대한)이 와야 합니다. trivial은 ‘사소한’이라는 뜻이라 문맥과 정반대입니다. ①은 ‘분야를 바꾸어 놓았다’, ②는 ‘레이더 기술자로 복무했다’, ③은 ‘영향을 주었다’, ④는 ‘학위를 취득했다’로 모두 문맥에 맞습니다.",
+ "answer": 3,
+ "why": "④는 컴퓨터 역사에서 ‘획기적인’ 사건이었으므로 monumental(중대한)이 와야 합니다. trivial은 ‘사소한’이라는 뜻이라 문맥과 정반대입니다. ⑤는 ‘분야를 바꾸어 놓았다’, ①은 ‘레이더 기술자로 복무했다’, ②는 ‘영향을 주었다’, ③은 ‘학위를 취득했다’로 모두 문맥에 맞습니다.",
  "fixed": true
 },
 {
@@ -306,13 +306,13 @@ QUIZ_DATA.items.push(
   "Few people may view the Star Trek universe through an economic lens, but doing so provides a window into a world that might soon be upon us. All of classical economics is based on the notion that there isn’t usually enough of anything to give everyone everything they want or need. Because of that, we use markets and pricing to allocate those goods, services, and resources to where they might result in the highest benefit. In Star Trek, however, {{B}}. Technology has allowed that society to reproduce any food they want, transport themselves thousands of miles in the blink of an eye, communicate over light-years, and travel among the stars. All of humanity in that world has been fully educated so that they can participate in this prosperity. Everyone is an explorer, researcher, engineer, artist, doctor, or counselor. Generative AI has the potential to allow many dimensions of our own society to be similarly highly abundant."
  ],
  "options": [
+  "money is the only thing that still has meaning",
   "there isn’t much scarcity",
   "scarcity is even more severe than in our world",
   "technology has been given up by most people",
-  "only a handful of people can use the latest devices",
-  "money is the only thing that still has meaning"
+  "only a handful of people can use the latest devices"
  ],
- "answer": 0,
+ "answer": 1,
  "why": "앞에서 고전 경제학은 ‘누구에게나 충분한 것이 거의 없다’는 희소성을 전제로 한다고 했고, however로 반전하며 스타트렉 세계를 설명합니다. 이어서 음식 합성, 순간 이동, 별들 사이의 여행이 가능하다는 내용이 오므로 ‘희소성이 거의 없다’가 들어가야 합니다.",
  "fixed": true
 },
@@ -351,14 +351,14 @@ QUIZ_DATA.items.push(
   "The very fact that all of our experiences “<u>① take place</u>” in a physical space makes the space <u>② inseparable from</u> what defines it, from the event that took place in it. The tree and the ground beneath are inseparable from what took place there. This intertwining of space, place, and experience <u>③ challenges the idea of place</u> as passive backdrop. If place and space are central to the very heart of experience, we must accept the possibility that the spatial framework is <u>④ the medium of all experiences</u> — actions, thoughts, memories, and feelings of every place — not merely a background or context exterior to experience (as commonly supposed). Belgian literary critic Georges Poulet made the point <u>⑤ crudely</u>, writing of the space created in Marcel Proust’s great novel In Search of Lost Time: “Beings surround themselves with the places where they find themselves, the way one wraps oneself up in a garment that is at one and the same time a disguise and a characterization. Without places, beings would be only abstractions.” [3]"
  ],
  "options": [
-  "take place",
-  "inseparable from",
   "challenges the idea of place",
   "the medium of all experiences",
-  "crudely"
+  "crudely",
+  "take place",
+  "inseparable from"
  ],
- "answer": 4,
- "why": "⑤는 조르주 풀레가 이 점을 ‘우아하게(elegantly)’ 표현했다는 긍정의 문맥이므로 crudely(조잡하게)는 적절하지 않습니다. ①은 ‘일어나다’, ②는 ‘~와 떼려야 뗄 수 없는’, ③은 ‘장소가 수동적 배경이라는 관념에 도전한다’, ④는 ‘모든 경험의 매개’로 모두 문맥에 맞습니다.",
+ "answer": 2,
+ "why": "③은 조르주 풀레가 이 점을 ‘우아하게(elegantly)’ 표현했다는 긍정의 문맥이므로 crudely(조잡하게)는 적절하지 않습니다. ④는 ‘일어나다’, ⑤는 ‘~와 떼려야 뗄 수 없는’, ①은 ‘장소가 수동적 배경이라는 관념에 도전한다’, ②는 ‘모든 경험의 매개’로 모두 문맥에 맞습니다.",
  "fixed": true
 },
 {
@@ -398,13 +398,13 @@ QUIZ_DATA.items.push(
   "<b>(A)</b> This designation reframes clinical assessment and organizational responsibility, shifting attention to systemic prevention. It invites employers to adopt structural interventions rather than relying solely on individual-level remedies. In practice, this means clinicians should collaborate with occupational health and leadership to address root causes. Individuals can help themselves recover from burnout by changing patterns that contribute to stress."
  ],
  "options": [
-  "(A)-(B)-(C)",
-  "(A)-(C)-(B)",
   "(B)-(A)-(C)",
   "(B)-(C)-(A)",
-  "(C)-(A)-(B)"
+  "(C)-(A)-(B)",
+  "(A)-(B)-(C)",
+  "(A)-(C)-(B)"
  ],
- "answer": 0,
+ "answer": 3,
  "why": "(A)의 This designation은 주어진 글의 WHO 지정을 바로 받으므로 첫 번째로 와야 합니다. 이어서 (B)의 It signaled a shift away...가 그 지정이 의미한 관점의 전환을 설명하고, 마지막으로 (C)의 This reframing is essential이 그 재정의의 의의를 정리하므로 (A)-(B)-(C)입니다.",
  "fixed": true
 },
@@ -465,14 +465,14 @@ QUIZ_DATA.items.push(
   "In 1977, psychologists Lynn Hasher and David Goldstein asked a group of college students <u>① how certain they were</u> that sixty general-knowledge trivia-like statements were either true or false. The students <u>② were asked to evaluate</u> the sixty statements three times, at two-week intervals. Crucially, only twenty of the statements <u>③ were repeated each time</u>; the other forty were new. The researchers then compared the ‘truth-ratings’ of the repeated versus non-repeated statements. What they found was astonishing. <u>④ Regardless of whether the statement was true or false</u>, belief in the truth of the claim went up as a function of repetition. In other words, the more often you hear a statement, the more ‘true’ <u>⑤ it sound</u>. This became known as the illusory truth effect."
  ],
  "options": [
+  "Regardless of whether the statement was true or false",
+  "it sound",
   "how certain they were",
   "were asked to evaluate",
-  "were repeated each time",
-  "Regardless of whether the statement was true or false",
-  "it sound"
+  "were repeated each time"
  ],
- "answer": 4,
- "why": "⑤의 주어 it은 a statement(단수)를 받으므로 동사는 sounds가 되어야 합니다. ①은 how + 형용사 + 주어 + 동사 어순으로 간접의문문이 옳고, ②는 ‘asked to evaluate’ 수동태, ③은 복수 주어 statements에 맞춘 were repeated, ④는 전치사 of 뒤에 whether절이 온 형태로 모두 옳습니다.",
+ "answer": 1,
+ "why": "②의 주어 it은 a statement(단수)를 받으므로 동사는 sounds가 되어야 합니다. ③은 how + 형용사 + 주어 + 동사 어순으로 간접의문문이 옳고, ④는 ‘asked to evaluate’ 수동태, ⑤는 복수 주어 statements에 맞춘 were repeated, ①은 전치사 of 뒤에 whether절이 온 형태로 모두 옳습니다.",
  "fixed": true
 },
 {
@@ -487,14 +487,14 @@ QUIZ_DATA.items.push(
   "The human body on the Earth’s surface experiences constant air pressure equal to 16-18 tons per square meter of its body surface. However, this pressure is not felt because external pressure is balanced by internal pressure in the lungs and air cavities of the body. During dives, in addition to atmospheric pressure, the pressure of the water also acts on the human body. When submerged underwater, to avoid feeling the pressure of the surrounding environment, {{B}}. To achieve this, air or a breathing mixture is supplied to the diver under pressure equal to the pressure applied by the surrounding water. Water pressure increases proportionally with depth. It increases by 1 bar for every 10 meters. It follows that a diver at a depth of 10 meters experiences a pressure of 2 bar, and to stabilize pressure, the supply of a breathing mixture under a pressure of 2 atmospheres is required."
  ],
  "options": [
-  "it is necessary to maintain the condition of equal external and internal pressure",
   "the diver should hold his breath as long as possible",
   "the water pressure must be measured before every dive",
   "the diver has to return to the surface very slowly",
-  "breathing must be stopped until the pressure drops"
+  "breathing must be stopped until the pressure drops",
+  "it is necessary to maintain the condition of equal external and internal pressure"
  ],
- "answer": 0,
- "why": "바로 앞에서 물속에서는 주변 환경의 압력을 느끼지 않으려면 ‘외부 압력과 내부 압력이 같은 상태’를 유지해야 한다고 설명하고, 이어서 그렇게 하기 위해 주변 수압과 같은 압력으로 호흡 기체를 공급한다고 이어집니다. 따라서 ①이 맞고, 나머지는 수압을 맞춘다는 내용과 무관합니다.",
+ "answer": 4,
+ "why": "바로 앞에서 물속에서는 주변 환경의 압력을 느끼지 않으려면 ‘외부 압력과 내부 압력이 같은 상태’를 유지해야 한다고 설명하고, 이어서 그렇게 하기 위해 주변 수압과 같은 압력으로 호흡 기체를 공급한다고 이어집니다. 따라서 ⑤가 맞고, 나머지는 수압을 맞춘다는 내용과 무관합니다.",
  "fixed": true
 },
 {
@@ -509,14 +509,14 @@ QUIZ_DATA.items.push(
   "Researchers recently found that goldenrods that live in peaceful areas without much threat from predators will issue chemical alarm calls, but nearby plants ignore them. In nature, plants face attacks from hungry insects all the time, so many plants have evolved chemical defenses against them. When attacked, goldenrods release volatile organic compounds (VOCs) into the air, and neighboring goldenrods can sense these signals and prepare their own defenses. However, when goldenrods grow in an environment where herbivores have been absent for several generations, they still emit the alarm chemicals when damaged, yet their neighbors no longer respond by activating defensive traits. Producing unnecessary defenses is costly, so plants in safe environments seem to stop paying attention to false alarms."
  ],
  "options": [
+  "초식동물이 있는 지역의 미역취는 이웃 식물에 경보를 전혀 보내지 않는다.",
+  "방어 물질을 만드는 데는 별다른 비용이 들지 않는다.",
   "천적이 여러 세대 동안 없는 환경의 미역취는 피해를 입어도 이웃이 방어 형질을 활성화하지 않는다.",
   "미역취는 곤충의 공격을 받아도 어떤 화학 물질도 내보내지 않는다.",
-  "천적이 없는 안전한 환경의 식물은 거짓 경보에도 더 강하게 반응한다.",
-  "초식동물이 있는 지역의 미역취는 이웃 식물에 경보를 전혀 보내지 않는다.",
-  "방어 물질을 만드는 데는 별다른 비용이 들지 않는다."
+  "천적이 없는 안전한 환경의 식물은 거짓 경보에도 더 강하게 반응한다."
  ],
- "answer": 0,
- "why": "“when goldenrods grow in an environment where herbivores have been absent for several generations, they still emit the alarm chemicals when damaged, yet their neighbors no longer respond by activating defensive traits”에서 확인됩니다. ②는 피해를 입으면 경보 화학 물질을 내보낸다고 했으므로 틀리고, ③은 거짓 경보를 무시한다는 내용과 반대이며, ④는 천적이 있을 때 이웃이 방어를 준비한다고 했으므로 틀립니다. ⑤는 불필요한 방어가 비용이 든다고 했으므로 어긋납니다.",
+ "answer": 2,
+ "why": "“when goldenrods grow in an environment where herbivores have been absent for several generations, they still emit the alarm chemicals when damaged, yet their neighbors no longer respond by activating defensive traits”에서 확인됩니다. ④는 피해를 입으면 경보 화학 물질을 내보낸다고 했으므로 틀리고, ⑤는 거짓 경보를 무시한다는 내용과 반대이며, ①은 천적이 있을 때 이웃이 방어를 준비한다고 했으므로 틀립니다. ②는 불필요한 방어가 비용이 든다고 했으므로 어긋납니다.",
  "fixed": true
 },
 {
@@ -553,14 +553,14 @@ QUIZ_DATA.items.push(
   "Patterns such as infinite scroll, autoplaying videos, or requiring an account just to make a purchase all interfere with the user’s control over their own experience. From a sustainability perspective, many of these patterns encourage overconsumption of data and attention. Infinite scroll keeps loading new content whether the user wants it or not, increasing data usage and device processing. Autoplay forces media to load and play even for people who may never watch it. These choices consume more energy on both the user’s device and the servers delivering the content. Take the decision by a popular music streaming platform to replace static album artwork with short video loops by default. This change significantly increases data usage and battery consumption, while the option to disable it is buried deep in the settings. As a result, most users consume more resources unless they actively search for a way to opt out. It is important to acknowledge that web design always nudges behavior in some way. Showing consequences and highlighting options are all forms of influence. The ethical line is not whether nudging exists, but whether it is transparent, reversible, and aligned with the user’s interests. In many cases, the most responsible approach is to make the lower‐impact option the default, while keeping alternatives clearly available. Defaults are powerful, and when chosen carefully, they can reduce environmental impact without removing user agency."
  ],
  "options": [
+  "The End of Free Music on the Internet",
+  "Measuring Battery Use: A Guide for App Developers",
   "Transparent by Default: Designing Web Nudges Users Can Live With",
   "How Infinite Scroll Makes Your Device Faster",
-  "Why Streaming Platforms Should Charge More",
-  "The End of Free Music on the Internet",
-  "Measuring Battery Use: A Guide for App Developers"
+  "Why Streaming Platforms Should Charge More"
  ],
- "answer": 0,
- "why": "글 전체가 무한 스크롤·자동 재생·영상 기본 재생 같은 설계가 자원을 더 쓰게 한다는 문제를 제시하고, 넛징을 없애는 것이 아니라 ‘투명하고 되돌릴 수 있으며 사용자 이익에 맞는’ 기본값을 설계해야 한다고 주장합니다. ②③④⑤는 글의 일부 소재를 제목으로 삼았을 뿐 중심 논지를 담지 못합니다.",
+ "answer": 2,
+ "why": "글 전체가 무한 스크롤·자동 재생·영상 기본 재생 같은 설계가 자원을 더 쓰게 한다는 문제를 제시하고, 넛징을 없애는 것이 아니라 ‘투명하고 되돌릴 수 있으며 사용자 이익에 맞는’ 기본값을 설계해야 한다고 주장합니다. ④⑤①②는 글의 일부 소재를 제목으로 삼았을 뿐 중심 논지를 담지 못합니다.",
  "fixed": true
 }
 );
