@@ -1736,7 +1736,7 @@ QUIZ_DATA.items.push(
    ],
    "answer": 0,
    "pos": 0,
-   "why": "원문 increasing(늘리는) → 심화 escalating(급증시키는). 데이터 사용량과 기기 처리 부담을 ‘급증시키는’다는 뜻이므로 escalating이고, curbing(억제하는)은 반대입니다."
+   "why": "원문 increasing(늘리는) → 심화 escalating(급증시키는). 데이터 사용량과 기기 처리 부담을 ‘급증시킨다’는 뜻이므로 escalating이고, curbing(억제하는)은 반대입니다."
   },
   {
    "n": 3,
