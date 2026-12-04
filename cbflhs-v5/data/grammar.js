@@ -531,7 +531,7 @@ QUIZ_DATA.items.push(
  "type": "어법·고급어휘 양자택일",
  "instruction": "다음 글의 빈칸 (1)~(6)에서 어법·어휘상 알맞은 것을 고르시오.",
  "paragraphs": [
-  "Sociologists {{1}} that our {{2}} and usage of time are neither merely basic properties of nature, like a clock ticking away in the background, nor simply psychological phenomena of individual experience. Instead, how we perceive and {{3}} time is to a considerable degree shaped by tradition and cultural norms. Eviatar Zerubavel’s work, The Seven Day Circle: The History and Meaning of the Week, demonstrates how the week, a fundamental unit of time, is a social {{4}} that varies across cultures, shaping how people structure their activities and rhythms of life. Why do we regard a nine-to-five job as routine? Why do many of us {{5}} from working on weekends? Why do we usually settle our bills at the end of the month? Why is the retirement age sixty-five? These numbers and patterns are not really dictated by nature or any essential human characteristic, but are rather social {{6}} that we internalize and come to accept as “normal.”"
+  "Sociologists {{1}} that our {{2}} and usage of time are neither merely basic properties of nature, like a clock ticking away in the background, nor simply psychological phenomena of individual experience. Instead, how we perceive and {{3}} time is to a considerable degree shaped by tradition and cultural norms. Eviatar Zerubavel’s work, The Seven Day Circle: The History and Meaning of the Week, demonstrates how the week, a fundamental unit of time, is a social {{4}} that varies across cultures, shaping how people structure their activities and rhythms of life. Why do we regard a nine-to-five job as routine? Why do many of us {{5}} on weekends? Why do we usually settle our bills at the end of the month? Why is the retirement age sixty-five? These numbers and patterns are not really dictated by nature or any essential human characteristic, but are rather social {{6}} that we internalize and come to accept as “normal.”"
  ],
  "blanks": [
   {
@@ -577,12 +577,12 @@ QUIZ_DATA.items.push(
   {
    "n": 5,
    "opts": [
-    "persist",
-    "refrain"
+    "insist on working",
+    "refrain from working"
    ],
    "answer": 1,
    "pos": 1,
-   "why": "원문 don’t work(일하지 않는다) → 심화 refrain from working(일하기를 삼가다). 주말에 ‘일을 삼가는’ 이유를 묻는 문장이므로 refrain이며, persist(계속하다)는 반대입니다."
+   "why": "원문 don’t work(일하지 않는다) → 심화 refrain from working(일하기를 삼가다). 주말에 ‘일을 삼가는’ 이유를 묻는 문장이므로 refrain from working이며, insist on working(고집해 일하다)은 뜻이 반대입니다."
   },
   {
    "n": 6,
@@ -827,18 +827,18 @@ QUIZ_DATA.items.push(
  "type": "어법·고급어휘 양자택일",
  "instruction": "다음 글의 빈칸 (1)~(6)에서 어법·어휘상 알맞은 것을 고르시오.",
  "paragraphs": [
-  "Since hydra and the immortal jellyfish display no obvious signs of aging, they are often {{1}} biologically immortal. This does not mean that they do not die. Nor does it even mean that they cannot die of biological causes. But, unlike almost every animal, their likelihood of dying does not escalate with age. Species such as hydra and the immortal jellyfish excite gerontologists because they may {{2}} clues about how to {{3}} the aging process. But their capacity to regenerate entire body parts, or even a whole organism, makes them more {{4}} to trees than to us. Although we may learn some fascinating things about their lack of apparent aging, it is far from clear how pertinent those findings will be to human aging. Sometimes biology is universal, especially if it relates to fundamental mechanisms. But in other cases, even discoveries in rats or mice, which are mammals and biologically far closer to us, prove difficult to {{5}} to humans. It may be a very long time before any findings {{6}} from hydra or jellyfish become useful to us."
+  "Since hydra and the immortal jellyfish {{1}} no obvious signs of aging, they are often termed biologically immortal. This does not mean that they do not die. Nor does it even mean that they cannot die of biological causes. But, unlike almost every animal, their likelihood of dying does not escalate with age. Species such as hydra and the immortal jellyfish excite gerontologists because they may {{2}} clues about how to {{3}} the aging process. But their capacity to regenerate entire body parts, or even a whole organism, makes them more {{4}} to trees than to us. Although we may learn some fascinating things about their lack of apparent aging, it is far from clear how pertinent those findings will be to human aging. Sometimes biology is universal, especially if it relates to fundamental mechanisms. But in other cases, even discoveries in rats or mice, which are mammals and biologically far closer to us, prove difficult to {{5}} to humans. It may be a very long time before any findings {{6}} from hydra or jellyfish become useful to us."
  ],
  "blanks": [
   {
    "n": 1,
    "opts": [
-    "dismissed",
-    "termed"
+    "conceal",
+    "display"
    ],
    "answer": 1,
    "pos": 1,
-   "why": "원문 called(불린다) → 심화 termed(일컬어진다). 생물학적으로 불멸한다고 ‘일컬어진다’는 뜻이므로 termed이며, dismissed(일축된다)는 의미가 다릅니다."
+   "why": "원문 called(불린다) → 심화 termed(일컬어진다). 노화의 뚜렷한 징후를 ‘보이지 않는다’는 뜻이므로 display이며, conceal(감추다)은 의미가 반대입니다."
   },
   {
    "n": 2,
@@ -948,11 +948,11 @@ QUIZ_DATA.items.push(
    "n": 5,
    "opts": [
     "standpoint",
-    "disregard"
+    "illusion"
    ],
    "answer": 0,
    "pos": 0,
-   "why": "원문 perspective(관점) → 심화 standpoint(입장). 순수한 효율의 ‘관점’에서 보면이라는 뜻이므로 standpoint이고, disregard(무시)는 전치사 of와 어울리지 않습니다."
+   "why": "원문 perspective(관점) → 심화 standpoint(입장). 순수한 효율의 ‘관점’에서 보면이라는 뜻이므로 standpoint이고, illusion(환상)은 의미가 어긋납니다."
   },
   {
    "n": 6,
@@ -1076,11 +1076,11 @@ QUIZ_DATA.items.push(
    "n": 3,
    "opts": [
     "paid heed",
-    "brushed aside"
+    "turned a deaf ear"
    ],
    "answer": 0,
    "pos": 0,
-   "why": "원문 paid attention(주의를 기울였다) → 심화 paid heed(귀 기울였다). 상대가 자기 말에 ‘귀 기울였다’고 느껴야 한다는 뜻이므로 paid heed이며, brushed aside(무시했다)는 반대입니다."
+   "why": "원문 paid attention(주의를 기울였다) → 심화 paid heed(귀 기울였다). 상대가 자기 말에 ‘귀 기울였다’고 느껴야 한다는 뜻이므로 paid heed이며, turned a deaf ear(귀를 막았다)는 반대입니다."
   },
   {
    "n": 4,
@@ -1180,11 +1180,11 @@ QUIZ_DATA.items.push(
    "n": 6,
    "opts": [
     "envelop",
-    "expose"
+    "equate"
    ],
    "answer": 0,
    "pos": 0,
-   "why": "원문 surround(둘러싸다) → 심화 envelop(감싸다). 존재가 자신이 있는 장소로 자신을 ‘감싼다’는 비유이므로 envelop이고, expose(드러내다)는 반대입니다."
+   "why": "원문 surround(둘러싸다) → 심화 envelop(감싸다). 존재가 자신이 있는 장소로 자신을 ‘감싼다’는 비유이므로 envelop이고, equate(동일시하다)는 의미가 다릅니다."
   }
  ]
 },
@@ -1345,7 +1345,7 @@ QUIZ_DATA.items.push(
  "type": "어법·고급어휘 양자택일",
  "instruction": "다음 글의 빈칸 (1)~(6)에서 어법·어휘상 알맞은 것을 고르시오.",
  "paragraphs": [
-  "All sound originates with some kind of motion, something that {{1}} molecules in air, water, steel, wood, or another medium. Isaac Newton {{2}} that light waves are colorless; the perception of color occurs only in the brain of a living organism. The same {{3}} of sound. Thus perception of sound begins at our eardrums — before it reaches our eardrums, it is merely the {{4}} of molecules. We can quantify that disturbance with meters and instruments, but until it reaches a brain, it is not sound. You may have heard the old philosophical riddle, “If a tree falls in the forest and no one is there to hear it, does it make a sound?” No, because sound is a psychological {{5}}, a product of brains. That tree will agitate molecules and {{6}}, but if no creature hears it, no bird, fox, or human, it has not produced sound."
+  "All sound originates with some kind of motion, something that {{1}} molecules in air, water, steel, wood, or another medium. Isaac Newton {{2}} that light waves are colorless; the perception of color occurs only in the brain of a living organism. The same holds true of sound. Thus perception of sound begins at our eardrums — before it reaches our eardrums, it is merely the {{3}} of molecules. We can quantify that disturbance with meters and instruments, but until it reaches a brain, it is not sound. You may have heard the old philosophical {{4}}, “If a tree falls in the forest and no one is there to hear it, does it make a sound?” No, because sound is a psychological {{5}}, a product of brains. That tree will agitate molecules and {{6}}, but if no creature hears it, no bird, fox, or human, it has not produced sound."
  ],
  "blanks": [
   {
@@ -1371,22 +1371,22 @@ QUIZ_DATA.items.push(
   {
    "n": 3,
    "opts": [
-    "holds true",
-    "falls apart"
+    "perturbation",
+    "equilibrium"
    ],
    "answer": 0,
    "pos": 0,
-   "why": "원문 is true(성립한다) → 심화 holds true(성립한다). 소리도 마찬가지로 ‘성립한다’는 뜻이므로 holds true이며, falls apart(무너진다)는 반대입니다."
+   "why": "원문 disturbance(교란) → 심화 perturbation(미세한 교란). 고막에 닿기 전에는 분자의 ‘교란’에 불과하다는 뜻이므로 perturbation이고, equilibrium(평형)은 반대 개념입니다."
   },
   {
    "n": 4,
    "opts": [
-    "equilibrium",
-    "perturbation"
+    "ritual",
+    "riddle"
    ],
    "answer": 1,
    "pos": 1,
-   "why": "원문 disturbance(교란) → 심화 perturbation(미세한 교란). 고막에 닿기 전에는 분자의 ‘교란’에 불과하다는 뜻이므로 perturbation이고, equilibrium(평형)은 반대 개념입니다."
+   "why": "원문 riddle(수수께끼) → 심화 riddle(오래된 난제). ‘오래된 철학적 수수께끼’라는 뜻이므로 riddle이며, ritual(의식)은 의미가 다릅니다."
   },
   {
    "n": 5,
@@ -1520,11 +1520,11 @@ QUIZ_DATA.items.push(
    "n": 3,
    "opts": [
     "instructed",
-    "condense"
+    "permitted"
    ],
    "answer": 0,
    "pos": 0,
-   "why": "원문 asked(요청받았다) → 심화 instructed(지시받았다). 진술 60개를 세 차례 ‘평가하도록 지시받았다’는 뜻이므로 instructed이고, condense(요약하다)는 의미가 다릅니다."
+   "why": "원문 asked(요청받았다) → 심화 instructed(지시받았다). 진술 60개를 세 차례 ‘평가하도록 지시받았다’는 뜻이므로 instructed이고, permitted(허락받았다)는 의미가 다릅니다."
   },
   {
    "n": 4,
