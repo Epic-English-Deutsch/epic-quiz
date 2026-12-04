@@ -1348,7 +1348,7 @@
     var rows = s.rows || [];
     var on = rows.filter(function (r) { return r.active === true; }).length;
     var off = rows.length - on;
-    var out = '<div class="notice" style="margin:0 0 12px">학생 명단은 <b>epic-quiz의 모든 사이트(2026 10모 · 2026 수능 · 2026 9모 · 충북외고 1학년 2학기말)</b>가 같은 표를 함께 씁니다. 여기서 추가·차단하면 모든 사이트에 바로 적용되고, 명단에 없거나 차단된 학생은 문제를 시작할 수 없습니다.</div>';
+    var out = '<div class="notice" style="margin:0 0 12px">학생 명단은 <b>epic-quiz의 모든 사이트(2026 10모 · 2026 수능 · 2026 9모 · 충북외고 1학년 2학기말 1·2차)</b>가 같은 표를 함께 씁니다. 여기서 추가·차단하면 모든 사이트에 바로 적용되고, 명단에 없거나 차단된 학생은 문제를 시작할 수 없습니다.</div>';
     out += '<div class="stu-add">' +
       '<input id="stuNm" class="input" type="text" maxlength="20" placeholder="학생 이름" value="' + esc(s.name) + '" autocomplete="off">' +
       '<input id="stuCd" class="input" type="text" maxlength="20" placeholder="학생 코드" value="' + esc(s.code) + '" autocomplete="off">' +
