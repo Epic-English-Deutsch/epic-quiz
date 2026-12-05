@@ -104,18 +104,18 @@ QUIZ_DATA.items.push(
  "type": "문장 삽입 · 10모 33번",
  "instruction": "다음 글의 (①)~(⑤) 중 주어진 문장이 들어가기에 가장 적절한 곳은?",
  "paragraphs": [
-  "<b>주어진 문장</b> Such an outlook leaves scant room for growth once childhood has passed.",
-  "Human development is increasingly conceptualized as a continuous, malleable and evolving process rather than as a rigid succession of stages. ( ①) At the heart of this conception lies the notion of plasticity. ( ②) Plasticity designates the human capacity to modify, adapt and reorganize cognitive, affective and behavioural patterns in response to lived experience, environmental exigencies and biological transformations. It underscores that individuals are not merely passive receptacles of development but active agents endowed with the capacity for growth throughout their lifespan. ( ③) Under earlier accounts, development was presumed to transpire chiefly during childhood, adulthood being regarded as an epoch of stability and old age as a phase of deterioration. ( ④) The notion of plasticity repudiates this inflexible outlook by insisting that development persists across the entire lifespan. ( ⑤) Although the magnitude of change may fluctuate at different stages, every phase of life affords scope for adaptation and transformation."
+  "<b>주어진 문장</b> The notion of plasticity repudiates this inflexible outlook by insisting that development persists across the entire lifespan.",
+  "Human development is increasingly conceptualized as a continuous, malleable and evolving process rather than as a rigid succession of stages. ( ①) At the heart of this conception lies the notion of plasticity. ( ②) Plasticity designates the human capacity to modify, adapt and reorganize cognitive, affective and behavioural patterns in response to lived experience, environmental exigencies and biological transformations. ( ③) It underscores that individuals are not merely passive receptacles of development but active agents endowed with the capacity for growth throughout their lifespan. ( ④) Under earlier accounts, development was presumed to transpire chiefly during childhood, adulthood being regarded as an epoch of stability and old age as a phase of deterioration. ( ⑤) Although the magnitude of change may fluctuate at different stages, every phase of life affords scope for adaptation and transformation."
  ],
  "options": [
   "①",
-  "④",
-  "③",
   "②",
+  "③",
+  "④",
   "⑤"
  ],
- "answer": 1,
- "why": "주어진 문장은 “그런 관점은 아동기를 지나면 성장할 여지를 거의 남기지 않는다”는 평가다. 바로 앞에서 성인기를 안정의 시기, 노년기를 쇠퇴의 시기로 본 초기 견해를 소개했으므로 그 평가가 ④에 와야 하고, 이어서 “가소성 개념이 이런 경직된 관점을 반박한다”는 문장이 자연스럽게 받는다.",
+ "answer": 4,
+ "why": "주어진 문장은 this inflexible outlook, 곧 ④의 “아동기에 주로 발달하고 성인기는 안정, 노년기는 쇠퇴”라는 초기 견해를 받아, 가소성 개념이 그것을 반박한다고 정리한다. 따라서 초기 견해가 제시된 직후인 ⑤에 와야 하고, 이어지는 “Although the magnitude of change may fluctuate…”가 전 생애 발달을 덧붙인다. ①②③은 가소성 개념을 소개하는 대목이어서 지시어 this가 받을 내용이 없다.",
  "fixed": true
 },
 {
@@ -553,18 +553,18 @@ QUIZ_DATA.items.push(
  "type": "문장 삽입 · 9모 30번",
  "instruction": "다음 글의 (①)~(⑤) 중 주어진 문장이 들어가기에 가장 적절한 곳은?",
  "paragraphs": [
-  "<b>주어진 문장</b> A garden is, in this sense, less a battlefield than a negotiation.",
-  "There is welcome news concerning pests and medicinal herbs: most herbs either repel pests or attract beneficial insects that help keep pest populations in check. ( ①) The more herbs you cultivate, therefore, the more pollinators and “good” bugs that relish devouring the more destructive pests you will draw, which will yield a more flourishing garden! ( ②) Where pest management in the garden is concerned, it is vital to bear in mind that you are altering the ecosystem of an area that existed autonomously before you planted anything in it. The first couple of years in a new garden can therefore feel like successive waves of pests overrunning your plants. ( ③) This is entirely normal. ( ④) The aim of a long-term healthy garden is to collaborate with the environment you are endeavouring to cultivate so as to allow the plants, pollinators and even the irksome pests to attain equilibrium. ( ⑤) Attempting forthwith to eradicate a novel pest entirely from your garden will merely aggravate these initial imbalances and protract the process of helping your garden thrive unaided."
+  "<b>주어진 문장</b> This is entirely normal.",
+  "There is welcome news concerning pests and medicinal herbs: most herbs either repel pests or attract beneficial insects that help keep pest populations in check. ( ①) The more herbs you cultivate, therefore, the more pollinators and “good” bugs that relish devouring the more destructive pests you will draw, which will yield a more flourishing garden! ( ②) Where pest management in the garden is concerned, it is vital to bear in mind that you are altering the ecosystem of an area that existed autonomously before you planted anything in it. ( ③) The first couple of years in a new garden can therefore feel like successive waves of pests overrunning your plants. ( ④) The aim of a long-term healthy garden is to collaborate with the environment you are endeavouring to cultivate so as to allow the plants, pollinators and even the irksome pests to attain equilibrium. ( ⑤) Attempting forthwith to eradicate a novel pest entirely from your garden will merely aggravate these initial imbalances and protract the process of helping your garden thrive unaided."
  ],
  "options": [
   "①",
   "②",
   "③",
-  "⑤",
-  "④"
+  "④",
+  "⑤"
  ],
- "answer": 4,
- "why": "주어진 문장은 “정원은 전장이라기보다 협상”이라는 비유적 정리다. 장기적으로 균형을 이루는 것이 목표라는 문장 바로 뒤(④)에 오면, 새 해충을 완전히 없애려 하면 불균형이 심해진다는 다음 문장의 대조가 자연스럽게 드러난다.",
+ "answer": 3,
+ "why": "주어진 문장의 This는 바로 앞의 “새 정원에서는 몇 해 동안 해충이 물결처럼 몰려오는 것처럼 느껴질 수 있다”를 받아, 그 현상을 정상이라고 안심시키는 문장이다. 따라서 그 서술 직후인 ④에 와야 하고, 이어지는 “The aim of a long-term healthy garden…”이 정원이 세워야 할 목표를 제시한다. ①②는 약초와 생태계 설명, ③은 문제 상황 서술, ⑤는 경고여서 지시어 This가 받을 내용이 없다.",
  "fixed": true
 },
 {

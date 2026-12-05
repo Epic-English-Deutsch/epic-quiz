@@ -150,19 +150,19 @@ QUIZ_DATA.items.push(
  "type": "문장 삽입 · 10모 35번",
  "instruction": "다음 글의 (①)~(⑤) 중 주어진 문장이 들어가기에 가장 적절한 곳은?",
  "paragraphs": [
-  "<b>주어진 문장</b> Jenner’s method became the template for the vaccines that now protect whole populations.",
-  "(①) Medicine has advanced greatly, through scientific discovery, in both the treatment and the prevention of infectious disease. (②) Penicillin, isolated by Alexander Fleming in 1928 — an achievement that later earned him a Nobel Prize — ranks among the most consequential interventions ever devised against infection. Some decades earlier, in 1796, Edward Jenner had demonstrated that persons exposed to cowpox, a virus innocuous to humans, were thereby shielded from smallpox, a pathogen of lethal virulence.",
-  "(③) Vaccines manufactured in laboratories have since lifted an immense share of the burden of bacterial and viral illness, and one viral family, the poxviruses, has been eradicated altogether. (④) Where cholera or malaria is concerned, sanitation and vector control have curbed the devastation; where other pathogens are concerned, pharmacological therapy has converted diseases that once proved fatal into conditions with which people live for years."
+  "<b>주어진 문장</b> Vaccines manufactured in laboratories have since lifted an immense share of the burden of bacterial and viral illness, and one viral family, the poxviruses, has been eradicated altogether.",
+  "(①) Medicine has advanced greatly, through scientific discovery, in both the treatment and the prevention of infectious disease. (②) Penicillin, isolated by Alexander Fleming in 1928 — an achievement that later earned him a Nobel Prize — ranks among the most consequential interventions ever devised against infection. (③) Some decades earlier, in 1796, Edward Jenner had demonstrated that persons exposed to cowpox, a virus innocuous to humans, were thereby shielded from smallpox, a pathogen of lethal virulence.",
+  "(④) Where cholera or malaria is concerned, sanitation and vector control have curbed the devastation. (⑤) Where other pathogens are concerned, pharmacological therapy has converted diseases that once proved fatal into conditions with which people live for years."
  ],
  "options": [
-  "③",
   "①",
   "②",
+  "③",
   "④",
   "⑤"
  ],
- "answer": 0,
- "why": "주어진 문장은 제너의 방법이 오늘날 집단을 보호하는 백신의 원형이 되었다며, 제너 이야기에서 백신 이야기로 넘어가는 연결 역할을 한다. 따라서 제너가 우두 바이러스 노출로 천연두를 막을 수 있음을 보인 문장 바로 뒤, 그리고 “실험실에서 만든 백신이 세균성·바이러스성 질환의 부담을 크게 덜었다”는 문장 앞인 ③에 와야 한다. ①은 전체를 여는 문장, ②는 페니실린 대목이라 제너의 방법을 받을 수 없고, ④⑤는 이미 백신과 위생·약물 치료가 논의된 뒤여서 연결 문장이 늦다.",
+ "answer": 3,
+ "why": "주어진 문장은 since로 1796년 제너의 우두 접종 사례를 받아, 실험실에서 만든 백신이 그 뒤 세균성·바이러스성 질환의 부담을 크게 덜어 냈다는 내용으로 넘어간다. 제너 이야기가 끝난 직후인 ④에 와야 하고, 이어지는 “Where cholera or malaria is concerned…”가 다른 질병 사례로 확장한다. ①②③은 의학 발전의 총론과 페니실린·제너 사례이고, ⑤는 이미 백신·위생 이야기가 진행된 뒤다.",
  "fixed": true
 },
 {
@@ -477,18 +477,18 @@ QUIZ_DATA.items.push(
  "type": "문장 삽입 · 수능 35번",
  "instruction": "다음 글의 (①)~(⑤) 중 주어진 문장이 들어가기에 가장 적절한 곳은?",
  "paragraphs": [
-  "<b>주어진 문장</b> Occasional lapses can be borne; it is when they harden into a habit that they do their damage.",
-  "Almost everyone would welcome more time for self-care — exercise, a hobby, repose. (①) The day begins with the best of intentions, then email inundates us or a meeting is convened, and the intention evaporates. (②) Hastening to complete everything before the deadline, we relinquish self-care first. (③) It befalls all of us now and again, however scrupulously we plan. (④) Missing a grant deadline may, in the short run, exact a greater cost than missing a woodworking class. (⑤) What matters is to discern the cumulative cost of allowing self-care to lapse, and to keep it, over the years, the exception rather than the rule."
+  "<b>주어진 문장</b> Missing a grant deadline may, in the short run, exact a greater cost than missing a woodworking class.",
+  "(①) Almost everyone would welcome more time for self-care — exercise, a hobby, repose. (②) The day begins with the best of intentions, then email inundates us or a meeting is convened, and the intention evaporates. (③) Hastening to complete everything before the deadline, we relinquish self-care first. (④) It befalls all of us now and again, however scrupulously we plan. (⑤) What matters is to discern the cumulative cost of allowing self-care to lapse, and to keep it, over the years, the exception rather than the rule."
  ],
  "options": [
   "①",
-  "⑤",
   "②",
   "③",
-  "④"
+  "④",
+  "⑤"
  ],
- "answer": 1,
- "why": "주어진 문장은 “가끔의 실수는 견딜 수 있지만, 그것이 습관으로 굳을 때 해가 된다”며 양보와 경고를 한 문장에 담는다. 바로 앞에서 “아무리 계획해도 그런 일이 가끔 생긴다”고 인정하고 “단기적으로는 마감을 놓치는 쪽이 더 클 수 있다”고 양보했으므로, 그 양보를 받아 “다만 습관이 되면 문제”라고 넘기는 이 문장은 ⑤에 와야 한다. 곧이어 “자기 돌봄이 밀린 일이 쌓이는 비용을 보고, 오랜 기간 예외로 남게 하라”는 당부가 이어진다. ①~④는 자기 돌봄이 밀리는 상황을 서술하는 대목이라 아직 양보할 내용이 없다.",
+ "answer": 4,
+ "why": "주어진 문장은 마감을 놓치는 비용이 취미 수업을 놓치는 비용보다 단기적으로 클 수 있다는 예를 들어, 앞 문장의 “가끔은 누구에게나 생기는 일”을 구체화한다. 이어지는 “What matters is to discern the cumulative cost…”가 단기 비용과 대비해 장기 누적 비용을 보라고 하므로 ⑤가 적절하다. ①②는 결심과 무너짐, ③④는 누구에게나 생기는 일이라는 양보여서 이 예시가 들어갈 자리가 아니다.",
  "fixed": true
 },
 {

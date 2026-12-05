@@ -197,20 +197,20 @@ QUIZ_DATA.items.push(
  "type": "문장 삽입 · 10모 37번",
  "instruction": "다음 글의 (①)~(⑤) 중 주어진 문장이 들어가기에 가장 적절한 곳은?",
  "paragraphs": [
-  "<b>주어진 문장</b> Over a lifetime, such small shifts in how we interpret events may matter more than any single episode of feeling better.",
+  "<b>주어진 문장</b> This example illustrates how reappraisal might powerfully transform short-term emotional responses.",
   "Reappraisal—changing the way one thinks about emotional situations—might present a particularly effective avenue to regulating emotions because it transforms emotions at their root.",
   "(①) Take, for example, someone who is going through a divorce. This is often an adverse event, and yet, it can be construed in different ways. (②) One might view it as an overpowering loss that will mark one’s family for life. Alternatively, one might see it as something that is painful but that might lead to positive outcomes in the long run, such as improved relationships.",
-  "(③) As a result of these different construals, one might feel different emotions. The first construal may bring intense sadness and anger. The second construal might also bring sadness and anger but perhaps at lower levels. Crucially, it might also bring some positive emotions, such as hope, strength, or gratitude. (④) This example illustrates how reappraisal might powerfully transform short-term emotional responses. When repeated over time, these short-term emotional consequences of reappraisal might accumulate to shape people’s psychological health. (⑤) Thereby, reappraisal might be a key to resilience."
+  "(③) As a result of these different construals, one might feel different emotions. The first construal may bring intense sadness and anger. The second construal might also bring sadness and anger but perhaps at lower levels. Crucially, it might also bring some positive emotions, such as hope, strength, or gratitude. (④) When repeated over time, these short-term emotional consequences of reappraisal might accumulate to shape people’s psychological health. (⑤) Thereby, reappraisal might be a key to resilience."
  ],
  "options": [
-  "⑤",
   "①",
   "②",
   "③",
-  "④"
+  "④",
+  "⑤"
  ],
- "answer": 0,
- "why": "주어진 문장은 “평생에 걸쳐 보면 사건을 해석하는 작은 변화가 한 번의 기분 개선보다 더 중요할 수 있다”며 단기 효과를 장기 효과로 확장한다. 바로 앞에서 “재해석의 단기적 정서적 결과가 반복되어 누적되면 심리적 건강을 형성한다”고 했으므로, 그 누적 효과를 강조하는 이 문장은 ⑤에 와야 하고, 곧이어 “그러므로 재해석은 회복력의 열쇠일 수 있다”는 결론으로 이어진다. ①~④는 이혼 사례와 단기 정서 반응을 설명하는 부분이라 누적 효과를 말하기 이르다.",
+ "answer": 3,
+ "why": "주어진 문장은 This example로 이혼 사례를 되받아, 재해석이 단기 정서 반응을 바꾼다는 점을 정리한다. 이어지는 “When repeated over time, these short-term emotional consequences…”가 ‘단기 정서 반응’을 받아 장기 효과로 확장하므로 ④가 적절하다. ①②③은 사례와 두 해석, 그 정서적 결과를 서술하는 대목이고 ⑤는 결론이라 자리가 아니다.",
  "fixed": true
 },
 {
@@ -227,12 +227,12 @@ QUIZ_DATA.items.push(
  ],
  "options": [
   "①",
+  "②",
   "③",
   "④",
-  "⑤",
-  "②"
+  "⑤"
  ],
- "answer": 4,
+ "answer": 1,
  "why": "글은 ‘깨끗한 물’이 맑아 보이는 물이 아니라 정해진 기준(benchmarks)을 따르는 것이라고 규정하고, 그 기준이 물속에 들어갈 수 있는 물리적·화학적·생물학적 물질의 양을 알려 주며 식수·농업용수·산업용수 등 쓰임에 따라 안전을 보장한다고 설명한다. 이어 물을 다양하게 쓰기 때문에 하나의 기준을 쓸 수 없고 용도에 따라 안전 한도가 달라진다고 마무리한다. ②의 “병입수가 수돗물보다 수백 배 비싸게 팔린다”는 가격 이야기는 수질 기준과 용도별 한도라는 논지와 무관하다. ①③④⑤는 기준의 의미 → 기준의 기능 → 용도별 차등이라는 흐름에 모두 맞는다.",
  "fixed": true
 },
@@ -461,13 +461,13 @@ QUIZ_DATA.items.push(
   "Ideally, the law is the embodiment of those political principles that all rational beings would freely choose. (⑤) If such laws forbid them to do something that they would not rationally choose to do anyway, then the law cannot be understood as a restraint on their freedom."
  ],
  "options": [
-  "②",
   "①",
+  "②",
   "③",
   "④",
   "⑤"
  ],
- "answer": 0,
+ "answer": 1,
  "why": "글은 칸트가 법의 지배를 안보·평화뿐 아니라 자유의 궁극적 보장으로 옹호했고, 사회가 합리적 형태로 발전한다고 믿은 이유가 인간 본성에 대한 낙관이 아니라 홉스적 관점, 즉 인간의 폭력적·갈등적 본성 때문임을 설명한다. 이어 법이 모든 시민을 동등하게 구속할 때 악마의 나라도 평화롭게 살 수 있고, 이상적으로 법은 이성적 존재가 자유롭게 선택했을 정치 원리의 구현이라는 점을 덧붙인다. ②의 “칸트가 고향을 거의 떠나지 않았고 결혼하지 않았다”는 개인적 이력은 법의 지배와 인간 본성이라는 논지와 무관하다. ①③④⑤는 모두 칸트의 법 사상과 그 근거를 잇는다.",
  "fixed": true
 },
@@ -528,19 +528,19 @@ QUIZ_DATA.items.push(
  "type": "문장 삽입 · 9모 29번",
  "instruction": "다음 글의 (①)~(⑤) 중 주어진 문장이 들어가기에 가장 적절한 곳은?",
  "paragraphs": [
-  "<b>주어진 문장</b> In other words, empathy is a tool for understanding others, not merely a matter of being nice.",
+  "<b>주어진 문장</b> Utilized in this way, empathy can be considered a crucial part of maintaining employee satisfaction.",
   "Leaders come in all shapes and sizes, but successful leaders tend to have one thing in common: the ability to share someone else’s feelings, known as empathy. (①) While empathy forms in everyone to some degree, effective leaders know how to develop this emotional guidance system to connect with others’ feelings and perspectives. However, empathy in leaders is more than simply being kind to employees, clients, and customers.",
-  "(②) Empathetic people seem more approachable, focusing on the words of others. Listening to the needs of employees enables leaders to clearly identify what makes them feel heard. (③) Utilized in this way, empathy can be considered a crucial part of maintaining employee satisfaction. (④) Leaders who are unable to surround themselves with competent employees will not be successful. Indeed, a leader’s failure to empathize with talented workers is one of the main situations that could lead them to leave an organization. (⑤) In this case, the organization must spend precious time and money to find suitable replacements for them."
+  "(②) Empathetic people seem more approachable, focusing on the words of others. Listening to the needs of employees enables leaders to clearly identify what makes them feel heard. (③) Leaders who are unable to surround themselves with competent employees will not be successful. (④) Indeed, a leader’s failure to empathize with talented workers is one of the main situations that could lead them to leave an organization. (⑤) In this case, the organization must spend precious time and money to find suitable replacements for them."
  ],
  "options": [
   "①",
+  "②",
   "③",
   "④",
-  "②",
   "⑤"
  ],
- "answer": 3,
- "why": "주어진 문장은 “공감은 단순히 친절한 태도가 아니라 타인을 이해하는 도구”라는 정리다. 바로 앞 문장이 “리더의 공감은 직원·고객에게 단순히 친절한 것 이상”이라고 했으므로, 이를 다른 말로 바꾼 이 문장은 ②에 와야 하고, 이어서 “공감적인 사람은 말에 집중하며 다가가기 쉽게 보인다”는 설명으로 자연스럽게 이어진다. ①은 공감의 정의가 나오는 지점이라 아직 ‘친절 이상’이라는 내용이 없고, ③은 이미 공감의 활용과 만족도 유지가 논의된 뒤이며, ④⑤는 인재 유지와 이직 비용을 다루는 결론부여서 정리 문장이 늦다.",
+ "answer": 2,
+ "why": "주어진 문장은 Utilized in this way로 앞 문장(직원의 말에 귀 기울여 무엇이 필요한지 파악하는 것)을 받아, 그렇게 쓰일 때 공감이 직원 만족을 유지하는 핵심이 된다고 정리한다. 따라서 그 활용이 제시된 직후인 ③에 와야 하고, 이어지는 “Leaders who are unable to surround themselves with competent employees…”가 반대 사례로 넘어간다. ①②는 공감의 정의와 리더의 공감, ④⑤는 인재 이탈과 그 비용이라 자리가 아니다.",
  "fixed": true
 },
 {

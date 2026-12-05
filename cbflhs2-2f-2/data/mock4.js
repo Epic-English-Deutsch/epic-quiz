@@ -8,19 +8,19 @@ QUIZ_DATA.items.push(
  "type": "문장 삽입 · 10모 29번",
  "instruction": "다음 글의 (①)~(⑤) 중 주어진 문장이 들어가기에 가장 적절한 곳은?",
  "paragraphs": [
-  "<b>주어진 문장</b> Such waste is not confined to plants, and it shaped human history as well.",
+  "<b>주어진 문장</b> Almost a quarter of baboons born in the wild die before they are a year old, which is fairly typical for primates.",
   "You might think of survival as a race in which a hurdle has to be jumped every year. (①) The early hurdles were once very high, and many people fell before clearing the first few. (②) Demographically, humankind was living close to a state of nature, and nature is extremely wasteful of life. (③) From only a very small number of figs will even one of many seeds become a fig tree.",
-  "(④) Almost a quarter of baboons born in the wild die before they are a year old, which is fairly typical for primates. Infant mortality rates for humans in pre-modern agricultural societies were similar to, and sometimes higher, than those of apes. (⑤) Things were little better for our hunter-gatherer ancestors, a quarter of whom failed to reach their first birthday, while another quarter didn’t live long enough to reproduce just about everywhere until the nineteenth century. Had it been otherwise, the huge recent growth in human population would have occurred much earlier."
+  "(④) Infant mortality rates for humans in pre-modern agricultural societies were similar to, and sometimes higher, than those of apes. (⑤) Things were little better for our hunter-gatherer ancestors, a quarter of whom failed to reach their first birthday, while another quarter didn’t live long enough to reproduce just about everywhere until the nineteenth century. Had it been otherwise, the huge recent growth in human population would have occurred much earlier."
  ],
  "options": [
-  "④",
   "①",
   "②",
   "③",
+  "④",
   "⑤"
  ],
- "answer": 0,
- "why": "주어진 문장은 “이러한 낭비는 식물에만 국한되지 않고 인류의 역사도 형성했다”고 하면서, 식물(무화과) 예시에서 동물·인간의 사망률로 화제를 전환한다. 따라서 무화과 씨앗 이야기가 끝난 직후인 ④에 와야 하고, 바로 뒤에 영장류와 인류의 유아 사망률 통계가 이어져 자연스럽다. ①~③은 아직 식물 예시가 나오지 않았으므로 “식물에만 국한되지 않는다”는 말을 받을 수 없고, ⑤는 이미 영장류·인간 사망률 예시가 진행된 뒤여서 전환의 위치로 늦다.",
+ "answer": 3,
+ "why": "주어진 문장은 야생에서 태어난 개코원숭이(비비)의 사분의 일이 첫돌 전에 죽는다는 통계로, 식물(무화과) 예시에서 동물로 화제를 옮긴다. 바로 뒤 문장이 “인간의 유아 사망률도 유인원과 비슷하거나 때로는 더 높았다”고 이어 받으므로 ④가 적절하다. ①②③은 식물 예시 이전이거나 그 예시 자체이고, ⑤는 이미 인간 사망률 이야기가 진행된 뒤다.",
  "fixed": true
 },
 {
@@ -316,19 +316,19 @@ QUIZ_DATA.items.push(
  "type": "문장 삽입 · 10모 42번",
  "instruction": "다음 글의 (①)~(⑤) 중 주어진 문장이 들어가기에 가장 적절한 곳은?",
  "paragraphs": [
-  "<b>주어진 문장</b> In this sense, being bored is a sign of safety rather than a waste of time.",
+  "<b>주어진 문장</b> Thus, it is paramount to utilize idle moments for profound self-reflection.",
   "It is crucial to recognize that boredom can give rise to harmful emotions such as depression, despair, and irritation if not adequately addressed. (①) When we believe that the only way to be happy is by searching for fun activities, then we become dependent on those activities, and negative thoughts and emotions arise. It is suggested that ‘Idle time is the devil’s workshop’ implies that those with too much time on their hands may fill that time with troubling thoughts and behavior. (②) The balance is to not see it as idle time, wasted time, or boredom but rather as a perfect time for self-improvement, self-identification, and positive reflection time.",
-  "Reflecting, just how lucky are we to be bored? Boredom doesn’t exist in the presence of danger, as it is only an indulgence pastime in a safe zone. (③) Boredom can be perceived as a luxury that typically manifests in safe and inactive situations, providing an occasion to appreciate and comprehend the environment. In hazardous circumstances, the luxury of boredom is unavailable. (④) Thus, it is paramount to utilize idle moments for profound self-reflection. It represents an occasion to listen, observe, and appreciate before expressing. (⑤) Rather than viewing boredom as fruitful, it should be regarded as an opportunity for personal development and constructive contemplation."
+  "Reflecting, just how lucky are we to be bored? Boredom doesn’t exist in the presence of danger, as it is only an indulgence pastime in a safe zone. (③) Boredom can be perceived as a luxury that typically manifests in safe and inactive situations, providing an occasion to appreciate and comprehend the environment. In hazardous circumstances, the luxury of boredom is unavailable. (④) It represents an occasion to listen, observe, and appreciate before expressing. (⑤) Rather than viewing boredom as fruitful, it should be regarded as an opportunity for personal development and constructive contemplation."
  ],
  "options": [
   "①",
   "②",
   "③",
-  "⑤",
-  "④"
+  "④",
+  "⑤"
  ],
- "answer": 4,
- "why": "주어진 문장은 “지루함은 시간 낭비가 아니라 안전의 표시”라는 정리다. 바로 앞에서 “위험이 있는 상황에서는 지루함이라는 사치를 누릴 수 없다”고 했으므로, 그 내용을 “안전의 표시”로 뒤집어 정리하는 이 문장은 ④에 와야 하고, 곧이어 “그러므로 유휴 시간을 깊은 자기 성찰에 써야 한다”는 결론으로 자연스럽게 이어진다. ①은 지루함의 폐해를 말하기 시작하는 지점, ②는 자기 개선의 시간으로 보자는 제안, ③은 지루함이 사치라는 규정이 나오기 전이라 앞 내용을 받을 수 없고, ⑤는 이미 결론이 제시된 뒤다.",
+ "answer": 3,
+ "why": "주어진 문장은 Thus로 시작해, 지루함이 위험이 없는 안전한 상황에서만 누릴 수 있는 사치라는 설명(③)을 받아 유휴 시간을 깊은 자기 성찰에 쓰라고 정리한다. 이어지는 “It represents an occasion to listen, observe, and appreciate…”가 그 활용법을 구체화하므로 ④가 적절하다. ①②는 지루함의 폐해와 균형, ⑤는 이미 결론이 나온 뒤여서 자리가 아니다.",
  "fixed": true
 },
 {
@@ -560,12 +560,12 @@ QUIZ_DATA.items.push(
  ],
  "options": [
   "①",
+  "②",
   "③",
   "④",
-  "⑤",
-  "②"
+  "⑤"
  ],
- "answer": 4,
+ "answer": 1,
  "why": "글은 약초가 해충을 쫓고 익충을 끌어들여 정원을 건강하게 돕는다는 좋은 소식에서 시작해, 정원 가꾸기는 원래 있던 생태계를 바꾸는 일이므로 새 정원에서 몇 해 동안 해충이 몰려오는 것은 정상이며, 목표는 식물·수분자·해충이 균형을 이루게 하는 것이라고 설명한다. ②의 “라벤더·민트 같은 약초가 요리와 향기 요법에 쓰인다”는 문장은 약초의 활용처를 말할 뿐 해충 관리와 생태계 균형이라는 논지와 무관하다. ①③④⑤는 좋은 소식 → 생태계 변화 → 정상적 현상 → 목표라는 흐름에 모두 맞는다.",
  "fixed": true
 },
@@ -578,9 +578,9 @@ QUIZ_DATA.items.push(
  "type": "문장 삽입 · 9모 31번",
  "instruction": "다음 글의 (①)~(⑤) 중 주어진 문장이 들어가기에 가장 적절한 곳은?",
  "paragraphs": [
-  "<b>주어진 문장</b> In other words, what we fear is not the audience itself but being cast out of the group.",
+  "<b>주어진 문장</b> To prepare for what might happen if you are evaluated and socially shamed ― and thus alienated from the group ― your brain fires up the stress system and your heart begins to beat harder.",
   "What stresses you out more than anything? Perhaps it’s speaking in front of others. (①) For many, this is so stressful that it even has a name: glossophobia. (②) The explanation for why it’s uncomfortable to have everyone’s eyes on you is probably that, for almost all of our evolution, it’s been extremely important not to be excluded from the group.",
-  "(③) To prepare for what might happen if you are evaluated and socially shamed ― and thus alienated from the group ― your brain fires up the stress system and your heart begins to beat harder. Our natural sensitivity to being evaluated by other people is another example of our brain not being adapted to the modern world.",
+  "(③) Our natural sensitivity to being evaluated by other people is another example of our brain not being adapted to the modern world.",
   "(④) If we give a bad presentation at work, we are unlikely to lose our job and thus risk starving to death. But in the world we long ago evolved for, exclusion from the group could be a matter of life and death. (⑤) Belonging was not merely a matter of safety but also of survival. You simply couldn’t make it on your own."
  ],
  "options": [
@@ -591,7 +591,7 @@ QUIZ_DATA.items.push(
   "⑤"
  ],
  "answer": 2,
- "why": "주어진 문장은 “두려움의 대상은 청중이 아니라 집단에서 배제되는 것”이라는 정리다. 바로 앞에서 사람들 앞에 서는 것이 불편한 이유가 “진화 과정에서 집단에서 배제되지 않는 것이 극히 중요했기 때문”이라고 밝혔으므로, 이를 다른 말로 정리한 이 문장은 ③에 와야 하고, 이어서 “평가받고 사회적으로 망신당할 상황에 대비해 뇌가 스트레스 체계를 가동한다”는 설명으로 자연스럽게 연결된다. ①은 글의 문제 제기, ②는 병명이 나오는 지점, ④는 현대 사회와의 불일치를 말하는 지점이라 이유 제시 전이고, ⑤는 결론부여서 정리 문장이 늦다.",
+ "why": "주어진 문장은 평가받고 사회적으로 낙인찍혀 집단에서 밀려나는 상황에 대비해 뇌가 스트레스 체계를 가동한다는 내용이다. 바로 앞 ②에서 “집단에서 배제되지 않는 것이 중요했다”고 했으므로 그 생리적 반응을 설명하는 이 문장은 ③에 와야 하고, 이어지는 “Our natural sensitivity to being evaluated…”가 이를 현대 사회에 적용한다. ①②는 발표 공포증 소개, ④⑤는 현대의 직장 상황과 결론이라 자리가 아니다.",
  "fixed": true
 },
 {

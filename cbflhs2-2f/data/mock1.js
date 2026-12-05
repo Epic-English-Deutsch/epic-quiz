@@ -11,13 +11,13 @@ QUIZ_DATA.items.push(
   "( ①) You might think of survival as a race in which a hurdle has to be jumped every year. ( ②) The early hurdles were once very high, and many people fell before clearing the first few. Demographically, humankind was living close to a state of nature, and nature is extremely wasteful of life. ( ③) From only a very small number of figs will even one of many seeds become a fig tree. ( ④) The fig wasp, which pollinates fig trees, is a textbook example of mutualism in nature. Almost a quarter of baboons born in the wild die before they are a year old, which is fairly typical for primates. ( ⑤) Infant mortality rates for humans in pre-modern agricultural societies were similar to, and sometimes higher, than those of apes. Things were little better for our hunter-gatherer ancestors, a quarter of whom failed to reach their first birthday, while another quarter didn’t live long enough to reproduce just about everywhere until the nineteenth century. Had it been otherwise, the huge recent growth in human population would have occurred much earlier."
  ],
  "options": [
-  "④",
+  "①",
   "②",
   "③",
-  "①",
+  "④",
   "⑤"
  ],
- "answer": 0,
+ "answer": 3,
  "why": "글은 생존을 매년 넘어야 하는 장애물 경주에 비유하고, 자연이 생명을 극도로 낭비해 왔기 때문에 인구가 쉽게 늘지 못했다는 흐름을 이어 간다. 무화과 씨앗의 비유(③) 다음에 놓인 무화과나무와 말벌의 공생 관계 설명은 씨앗이 남는 비율이 낮다는 앞뒤 논지와 이어지지 않는 곁가지다. 나머지 문장은 높은 사망률 → 인구 증가 지연이라는 결론으로 자연스럽게 연결된다.",
  "fixed": true
 },
@@ -30,18 +30,18 @@ QUIZ_DATA.items.push(
  "type": "문장 삽입 · 10모 30번",
  "instruction": "다음 글의 (①)~(⑤) 중 주어진 문장이 들어가기에 가장 적절한 곳은?",
  "paragraphs": [
-  "<b>주어진 문장</b> In other words, when the two channels disagree, it is the unspoken one that prevails.",
-  "A study by Eva McMahan, professor of speech communication, confirmed the dominance of nonverbal signals. ( ①) The phenomenon, however, was especially pronounced when adults found themselves in situations with conflicting messages (i.e., situations in which the contents of the verbal and nonverbal messages differ). ( ②) Attempts to manipulate another person verbally are therefore likely to fail if the accompanying nonverbal communication does not match the spoken message. This is because people trust nonverbal messages more than verbal ones. ( ③) When somebody tells you that they enjoy spending time with you, but you notice how they are looking away and are forcing a smile, you are probably less inclined to believe their words. ( ④) The same is probably true when you are back at the office after a sickness and your colleague tells you with a smiling expression that they were happy to take over your workload. ( ⑤) You might not believe that they enjoyed replacing you while you were gone."
+  "<b>주어진 문장</b> The same is probably true when you are back at the office after a sickness and your colleague tells you with a smiling expression that they were happy to take over your workload.",
+  "A study by Eva McMahan, professor of speech communication, confirmed the dominance of nonverbal signals. ( ①) The phenomenon, however, was especially pronounced when adults found themselves in situations with conflicting messages (i.e., situations in which the contents of the verbal and nonverbal messages differ). ( ②) Attempts to manipulate another person verbally are therefore likely to fail if the accompanying nonverbal communication does not match the spoken message. ( ③) This is because people trust nonverbal messages more than verbal ones. ( ④) When somebody tells you that they enjoy spending time with you, but you notice how they are looking away and are forcing a smile, you are probably less inclined to believe their words. ( ⑤) You might not believe that they enjoyed replacing you while you were gone."
  ],
  "options": [
   "①",
-  "③",
   "②",
+  "③",
   "④",
   "⑤"
  ],
- "answer": 1,
- "why": "주어진 문장은 “말과 비언어 신호가 어긋날 때는 비언어 쪽이 이긴다”는 요약이다. 바로 앞 문장이 “사람들이 비언어 메시지를 더 신뢰하기 때문”이라고 이유를 밝히고 있으므로, 그 이유를 다른 말로 정리한 이 문장은 그 뒤(③)에 와야 하고, 곧이어 “누군가 함께 있어 즐겁다고 말하지만 시선을 피한다면 믿기 어렵다”는 예시로 자연스럽게 이어진다.",
+ "answer": 4,
+ "why": "주어진 문장은 The same is probably true when…으로 시작해, 앞에 나온 ‘말과 표정이 어긋나면 그 말을 믿지 않게 된다’는 예시와 같은 일이 직장에서도 벌어진다는 점을 이어 간다. 따라서 그 예시(④)가 끝난 직후인 ⑤에 와야 하고, 이어지는 “You might not believe that they enjoyed replacing you while you were gone.”이 이 동료 사례에 대한 반응을 마무리한다. ①~④는 아직 두 번째 예시가 나오기 전이거나 첫 번째 예시 자체여서 The same이 받을 내용이 없다.",
  "fixed": true
 },
 {
@@ -152,12 +152,12 @@ QUIZ_DATA.items.push(
  ],
  "options": [
   "①",
-  "③",
   "②",
+  "③",
   "④",
   "⑤"
  ],
- "answer": 1,
+ "answer": 2,
  "why": "글은 의학 발전이 전염병 치료·예방에 큰 진전을 가져왔다는 점을 페니실린, 우두 접종, 백신, 위생 관리, 치료법의 순서로 설명한다. “민간 재단이 의학 연구에 자금을 지원한다”는 문장은 그 구체적 성과들과 이어지지 않는 무관한 내용이다.",
  "fixed": true
 },

@@ -107,12 +107,12 @@ QUIZ_DATA.items.push(
  ],
  "options": [
   "①",
-  "③",
   "②",
+  "③",
   "④",
   "⑤"
  ],
- "answer": 1,
+ "answer": 2,
  "why": "글은 가소성 개념과 그것이 발달관을 어떻게 바꾸는지를 설명한다. 가소성의 정의(②) 다음에 놓인 “교사들도 학생의 뇌 발달을 이해하면 도움이 된다”는 문장은 개념 설명의 흐름에서 벗어난 실용적 조언이다. 나머지는 수동적 수용자가 아니라 능동적 행위자라는 설명, 이전 견해와의 대조, 전 생애 발달이라는 결론으로 이어진다.",
  "fixed": true
 },
@@ -243,18 +243,18 @@ QUIZ_DATA.items.push(
  "type": "문장 삽입 · 10모 39번",
  "instruction": "다음 글의 (①)~(⑤) 중 주어진 문장이 들어가기에 가장 적절한 곳은?",
  "paragraphs": [
-  "<b>주어진 문장</b> Diaries kept by servants, for instance, survive only in the rarest of cases.",
-  "Like all historians, social historians draw from a variety of primary sources. ( ①) Social history often emphasizes ordinary people rather than elites. ( ②) Yet, in most places and times, non-elites lacked access to education and, thus, did not produce substantial amounts of documentation. ( ③) Even when they did produce documentation, these materials rarely ended up in archives where they could be preserved and made available to researchers. Because of such biases in the historical record, social historians have to be very creative in their work. ( ④) Like other historians, social historians analyze textual sources produced by government officials, employers, and other elites. ( ⑤) Yet rather than simply take such sources at face value, they read them “against the grain.” So, for example, a social historian will read legal documents not only for the “facts” provided by slaveowners; she will also examine the silences, interruptions, rumors, and other details that offer hints about the enslaved peoples’ attitudes and actions."
+  "<b>주어진 문장</b> Even when they did produce documentation, these materials rarely ended up in archives where they could be preserved and made available to researchers.",
+  "Like all historians, social historians draw from a variety of primary sources. ( ①) Social history often emphasizes ordinary people rather than elites. ( ②) Yet, in most places and times, non-elites lacked access to education and, thus, did not produce substantial amounts of documentation. ( ③) Because of such biases in the historical record, social historians have to be very creative in their work. ( ④) Like other historians, social historians analyze textual sources produced by government officials, employers, and other elites. ( ⑤) Yet rather than simply take such sources at face value, they read them “against the grain.” So, for example, a social historian will read legal documents not only for the “facts” provided by slaveowners; she will also examine the silences, interruptions, rumors, and other details that offer hints about the enslaved peoples’ attitudes and actions."
  ],
  "options": [
   "①",
-  "③",
   "②",
+  "③",
   "④",
   "⑤"
  ],
- "answer": 1,
- "why": "주어진 문장은 비엘리트의 기록이 거의 남지 않았다는 구체적 예시다. “비엘리트는 교육에서 배제되어 문서를 거의 만들지 못했다”는 문장 뒤(③)에 예시로 들어가고, 이어서 “문서를 만들었더라도 보관소에 남는 경우가 드물었다”는 문장으로 확장된다. 따라서 ③이 적절하다.",
+ "answer": 2,
+ "why": "주어진 문장은 Even when they did produce documentation…으로 시작해 앞 문장의 “did not produce substantial amounts of documentation”을 되받아, 문서를 만든 경우에도 보관소에 남지 않았다는 더 강한 예외를 제시한다. 비엘리트의 기록 부재를 설명하는 ② 다음인 ③에 와야 하고, 이어지는 “Because of such biases in the historical record…”가 두 문장을 묶어 결론을 맺는다. ①은 일반론, ④⑤는 엘리트 자료를 다루는 후반부여서 이 예외가 들어갈 자리가 아니다.",
  "fixed": true
 },
 {
@@ -266,18 +266,18 @@ QUIZ_DATA.items.push(
  "type": "문장 삽입 · 10모 40번",
  "instruction": "다음 글의 (①)~(⑤) 중 주어진 문장이 들어가기에 가장 적절한 곳은?",
  "paragraphs": [
-  "<b>주어진 문장</b> It is this division of labour, rather than any single all-purpose centre, that lets the animal make sense of a flood of echoes at once.",
-  "Dolphins’ brains have evolved specialized areas dedicated to echolocation, allowing them to process acoustic information more quickly and with less energy. ( ①) One key adaptation is the structure of the dolphin’s auditory pathway. The signals from the ears are rapidly transmitted to the auditory cortex, the brain region responsible for processing sound. ( ②) However, unlike many other mammals, dolphins have a highly specialized auditory cortex with distinct areas dedicated to processing different aspects of echolocation signals. Some areas may be responsible for analyzing the timing of echoes, while others focus on the frequency content or the intensity of the sound. ( ③) This specialization allows the dolphin’s brain to process echo information in parallel, rather than sequentially. ( ④) Imagine a factory assembly line, where different workers are responsible for different tasks. By dividing the work among specialized areas, the brain can process information much faster and more efficiently. ( ⑤) This parallel processing reduces the cognitive load associated with echolocation, allowing dolphins to react quickly to changes in their environment."
+  "<b>주어진 문장</b> Imagine a factory assembly line, where different workers are responsible for different tasks.",
+  "Dolphins’ brains have evolved specialized areas dedicated to echolocation, allowing them to process acoustic information more quickly and with less energy. ( ①) One key adaptation is the structure of the dolphin’s auditory pathway. The signals from the ears are rapidly transmitted to the auditory cortex, the brain region responsible for processing sound. ( ②) However, unlike many other mammals, dolphins have a highly specialized auditory cortex with distinct areas dedicated to processing different aspects of echolocation signals. Some areas may be responsible for analyzing the timing of echoes, while others focus on the frequency content or the intensity of the sound. ( ③) This specialization allows the dolphin’s brain to process echo information in parallel, rather than sequentially. ( ④) By dividing the work among specialized areas, the brain can process information much faster and more efficiently. ( ⑤) This parallel processing reduces the cognitive load associated with echolocation, allowing dolphins to react quickly to changes in their environment."
  ],
  "options": [
   "①",
   "②",
-  "④",
   "③",
+  "④",
   "⑤"
  ],
- "answer": 2,
- "why": "주어진 문장은 “전담 영역들의 분업”이 핵심이라는 정리다. 청각 피질이 병렬로 처리한다는 문장 바로 뒤(④)에 오면, 이어지는 공장 조립 라인 비유로 자연스럽게 연결된다. 다른 위치에서는 이미 나온 내용을 반복하거나 비유의 흐름을 끊는다.",
+ "answer": 3,
+ "why": "주어진 문장은 공장 조립 라인이라는 비유로 분업을 설명한다. 바로 앞 ③에서 돌고래의 뇌가 메아리 정보를 ‘병렬로’ 처리한다고 했으므로, 그 분업을 구체적 비유로 옮긴 이 문장은 ④에 와야 하고, 이어지는 “By dividing the work among specialized areas…”가 비유를 설명으로 되돌린다. ①~③은 청각 피질의 구조를 소개하는 대목, ⑤는 병렬 처리의 효과를 정리하는 대목이라 비유가 들어갈 자리가 아니다.",
  "fixed": true
 },
 {
@@ -335,8 +335,8 @@ QUIZ_DATA.items.push(
  "type": "문장 삽입 · 수능 29번",
  "instruction": "다음 글의 (①)~(⑤) 중 주어진 문장이 들어가기에 가장 적절한 곳은?",
  "paragraphs": [
-  "<b>주어진 문장</b> No single mind, in other words, could ever have devised the toolkit of a foraging society on its own.",
-  "We are exceptionally smart, and this helps us adapt to a wide range of environments. ( ①) But we are not nearly smart enough as individuals to solve the adaptive problems that confronted modern humans as they spread across the globe. ( ②) The package of tools, foraging techniques, ecological knowledge, and social arrangements used by any group of foragers is far too complex for any individual to create. ( ③) We are able to learn all the things we need to know in each of the many different environments in which we live only because we acquire information from others. ( ④) We are much better at learning from others than other species are, and we are motivated to learn from others even when we do not understand why our models are doing what they are doing. ( ⑤) This psychology allows human populations to accumulate pools of adaptive information that greatly exceed the inventive capacities of individuals."
+  "<b>주어진 문장</b> We are much better at learning from others than other species are, and we are motivated to learn from others even when we do not understand why our models are doing what they are doing.",
+  "( ①) We are exceptionally smart, and this helps us adapt to a wide range of environments. ( ②) But we are not nearly smart enough as individuals to solve the adaptive problems that confronted modern humans as they spread across the globe. ( ③) The package of tools, foraging techniques, ecological knowledge, and social arrangements used by any group of foragers is far too complex for any individual to create. ( ④) We are able to learn all the things we need to know in each of the many different environments in which we live only because we acquire information from others. ( ⑤) This psychology allows human populations to accumulate pools of adaptive information that greatly exceed the inventive capacities of individuals."
  ],
  "options": [
   "①",
@@ -345,8 +345,8 @@ QUIZ_DATA.items.push(
   "④",
   "⑤"
  ],
- "answer": 1,
- "why": "주어진 문장은 “개인의 머리로는 수렵 채집 사회의 도구 체계를 만들어 낼 수 없다”는 요약이다. “개인으로서는 적응 문제를 해결할 만큼 똑똑하지 않다”는 문장 뒤(②)에 오면 “어떤 집단이 쓰는 도구·기술·생태 지식의 묶음은 개인이 만들기에는 너무 복잡하다”는 다음 문장으로 자연스럽게 이어진다.",
+ "answer": 4,
+ "why": "주어진 문장은 다른 종보다 다른 사람에게서 훨씬 잘 배우고, 이유를 몰라도 배우려 한다는 심리적 특성을 설명한다. 이어지는 “This psychology allows human populations…”가 바로 이 심리(psychology)를 받아 적응 정보의 축적이라는 결론으로 넘어가므로 ⑤에 와야 한다. ①~③은 개인의 한계를 설명하는 대목, ④는 ‘다른 사람에게서 배운다’는 일반 진술이라 이 구체적 특성이 들어갈 자리가 아니다.",
  "fixed": true
 },
 {
@@ -451,18 +451,18 @@ QUIZ_DATA.items.push(
  "type": "문장 삽입 · 수능 34번",
  "instruction": "다음 글의 (①)~(⑤) 중 주어진 문장이 들어가기에 가장 적절한 곳은?",
  "paragraphs": [
-  "<b>주어진 문장</b> Freedom, on this view, is not the absence of law but its product.",
-  "Kant was a strong defender of the rule of law as the ultimate guarantee, not only of security and peace, but also of freedom. ( ①) He believed that human societies were moving towards more rational forms regulated by effective and binding legal frameworks because only such frameworks enabled people to live in harmony, to prosper and to co-operate. ( ②) However, his belief in inevitable progress was not based on an optimistic or high-minded view of human nature. ( ③) On the contrary, it comes close to Hobbes’s outlook: man’s violent and conflict-prone nature makes it necessary to establish and maintain an effective legal framework in order to secure peace. ( ④) We cannot count on people’s benevolence or goodwill, but even ‘a nation of devils’ can live in harmony in a legal system that binds every citizen equally. Ideally, the law is the embodiment of those political principles that all rational beings would freely choose. ( ⑤) If such laws forbid them to do something that they would not rationally choose to do anyway, then the law cannot be understood as a restraint on their freedom."
+  "<b>주어진 문장</b> However, his belief in inevitable progress was not based on an optimistic or high-minded view of human nature.",
+  "Kant was a strong defender of the rule of law as the ultimate guarantee, not only of security and peace, but also of freedom. ( ①) He believed that human societies were moving towards more rational forms regulated by effective and binding legal frameworks because only such frameworks enabled people to live in harmony, to prosper and to co-operate. ( ②) On the contrary, it comes close to Hobbes’s outlook: man’s violent and conflict-prone nature makes it necessary to establish and maintain an effective legal framework in order to secure peace. ( ③) We cannot count on people’s benevolence or goodwill, but even ‘a nation of devils’ can live in harmony in a legal system that binds every citizen equally. ( ④) Ideally, the law is the embodiment of those political principles that all rational beings would freely choose. ( ⑤) If such laws forbid them to do something that they would not rationally choose to do anyway, then the law cannot be understood as a restraint on their freedom."
  ],
  "options": [
   "①",
-  "④",
-  "③",
   "②",
+  "③",
+  "④",
   "⑤"
  ],
- "answer": 3,
- "why": "주어진 문장은 “자유는 법이 없다는 뜻이 아니라 법이 만들어 내는 결과”라는 정리다. 칸트가 법의 지배를 평화뿐 아니라 자유의 궁극적 보증으로 보았다는 문장 바로 뒤(②)에 오면, 법이 있어야 사람들이 조화롭게 살고 번영할 수 있다는 이어지는 설명과 잘 맞는다.",
+ "answer": 1,
+ "why": "주어진 문장은 However로 시작해 앞 문장의 ‘진보에 대한 그의 믿음’을 되받으면서, 그 근거가 인간 본성에 대한 낙관이 아니라고 못 박는다. 곧이어 “On the contrary, it comes close to Hobbes’s outlook…”이 그 이유를 이어 받으므로 ②가 적절하다. ③은 이미 그 이유를 설명하는 대목이고, ④⑤는 법과 자유에 대한 결론부여서 이 전환이 들어갈 자리가 아니다.",
  "fixed": true
 },
 {
@@ -497,18 +497,18 @@ QUIZ_DATA.items.push(
  "type": "문장 삽입 · 수능 36번",
  "instruction": "다음 글의 (①)~(⑤) 중 주어진 문장이 들어가기에 가장 적절한 곳은?",
  "paragraphs": [
-  "<b>주어진 문장</b> Anything that fails to repeat itself cannot, strictly speaking, serve as a clock.",
-  "We usually think of a clock as a physical thing, like an alarm clock or a wristwatch. ( ①) But a clock is really a process embodied in a machine, and the nature of that process is repetitive. ( ②) A clock can be almost any process that repeats itself over and over again for an indefinite period. Water clocks drip at a steady pace; quartz crystals vibrate regularly. Indeed, it is almost impossible to think of a clock that does not depend on a repetitive cycle of events. ( ③) The only example that comes to mind readily is a candle marked in hours. ( ④) But here too there is iteration ― the repeated burning of molecules of wax ― so this too is an iterative process, although at first masked. The use of radiocarbon dating is another, much longer scale clock that also appears to be like this. ( ⑤) It seems to yield a smooth time scale but in fact does not: the decay of atoms of carbon-14 is repetitive, although on a large scale it gives the appearance of being continuous."
+  "<b>주어진 문장</b> The only example that comes to mind readily is a candle marked in hours.",
+  "We usually think of a clock as a physical thing, like an alarm clock or a wristwatch. ( ①) But a clock is really a process embodied in a machine, and the nature of that process is repetitive. ( ②) A clock can be almost any process that repeats itself over and over again for an indefinite period. Water clocks drip at a steady pace; quartz crystals vibrate regularly. Indeed, it is almost impossible to think of a clock that does not depend on a repetitive cycle of events. ( ③) But here too there is iteration ― the repeated burning of molecules of wax ― so this too is an iterative process, although at first masked. ( ④) The use of radiocarbon dating is another, much longer scale clock that also appears to be like this. ( ⑤) It seems to yield a smooth time scale but in fact does not: the decay of atoms of carbon-14 is repetitive, although on a large scale it gives the appearance of being continuous."
  ],
  "options": [
   "①",
   "②",
-  "④",
   "③",
+  "④",
   "⑤"
  ],
- "answer": 3,
- "why": "주어진 문장은 “되풀이하지 않는 것은 시계가 될 수 없다”는 원리의 강조다. 반복 주기에 의존하지 않는 시계는 상상하기 어렵다는 문장 바로 뒤(③)에 오면 그 원리를 한 번 더 못 박고, 이어지는 양초의 예외 검토로 자연스럽게 넘어간다.",
+ "answer": 2,
+ "why": "주어진 문장은 앞 문장의 “되풀이하지 않는 시계는 상상하기 어렵다”는 말에 대한 예외 후보를 꺼내는 문장이다. 바로 뒤의 “But here too there is iteration…”이 이 예시(시간 단위로 눈금을 그은 초)를 받아 다시 되풀이 원리로 되돌리므로 ③에 와야 한다. ①②는 시계의 정의를 세우는 대목, ④⑤는 이 예외를 검토한 뒤의 설명이라 자리가 아니다.",
  "fixed": true
 },
 {
