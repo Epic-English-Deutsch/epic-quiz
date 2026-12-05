@@ -646,7 +646,7 @@
       var n = itemsByCat(c.id).length;
       return '<button class="cat" data-act="pick-cat" data-cat="' + c.id + '" aria-pressed="' + (state.cat === c.id) + '">' +
         '<span class="dot" style="background:' + c.color + '">' + esc(c.name.slice(0, 2)) + "</span>" +
-        '<span><span class="t">' + esc(c.name) + '<span class="tag">' + n + "세트</span></span>" +
+        '<span><span class="t">' + esc(c.name) + '<span class="tag">' + n + "문항</span></span>" +
         '<span class="d">' + esc(c.desc || "") + "</span></span></button>";
     }).join("");
     return '<div class="wrap">' +
