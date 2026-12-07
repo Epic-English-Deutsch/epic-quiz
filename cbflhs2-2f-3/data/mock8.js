@@ -56,7 +56,7 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "instruction": "다음 글의 밑줄 친 (a)~(e) 중에서 어법상 틀린 것은?",
 "paragraphs": [
 "A person who lives eighty years lives some twenty-nine thousand days, and the overwhelming majority of the behaviour packed into them (a) [[a]]runs on settings[[/a]] (b) [[b]]laying down[[/b]], most of them, decades earlier and rarely inspected since. This need not be a hopeless thought. In one light it is a triumph of engineering. If you had to consciously decide every footstep and every fork-grip and every word, you would never make it out of bed; the deliberate mind is far too slow and too costly to run a whole life in real time, and any creature that tried (c) [[c]]would be outcompeted by[[/c]] a creature that didn’t.",
-"The automation (d) [[d]]is precisely what frees[[/d]] the captain to come up on deck for the few problems (e) [[e]]that actually require[[/e]] him. The default is not a flaw in the human design. It is arguably the central feature, the thing that makes a complex life affordable at all."
+"The automation (d) [[d]]is precisely what frees[[/d]] the captain to come up on deck for the few problems (e) [[e]]that actually require him[[/e]]. The default is not a flaw in the human design. It is arguably the central feature, the thing that makes a complex life affordable at all."
 ],
 "options": [
 "(a) runs on settings",
