@@ -124,23 +124,22 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "no": "6",
 "num": 6,
 "title": "상호 연결과 복합적 실패",
-"type": "글의 순서 · 10모 34번",
-"instruction": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+"type": "어법 · 10모 34번",
+"instruction": "다음 글의 밑줄 친 (a)~(e) 중에서 어법상 틀린 것은?",
 "paragraphs": [
-"Social media has altered business, politics, and friendships, making going viral a household term. The global financial industry links every bank and countless households in every country, making us vulnerable to human error taking place on the other side of the world.",
-"(A) As Columbia University strategy professor Rita McGrath explains, years ago most of our institutions were separate and thereby buffered from the effects of errors outside their walls. That is no longer the case.",
-"(B) The digitization of massive amounts of information has continued to grow enormously as the cost of computing power has decreased. The development of smart systems that communicate autonomously gave rise to an infinite variety of potential breakdowns. This interdependence is a breeding ground for complex failure.",
-"(C) As Rita puts it, when “things that used to be kept separate bump up against each other, it becomes far more difficult to predict what’s going to happen next.” Information technology creates new vulnerabilities because interconnectedness instantly spreads the impact of small failures."
+"Social media has altered business, politics, and friendships, (a) [[a]]making going viral a household term[[/a]]. The global financial industry links every bank and countless households in every country, (b) [[b]]making us vulnerable to human error taking place on the other side of the world[[/b]]. As Columbia University strategy professor Rita McGrath explains, years ago most of our institutions (c) [[c]]were separate and thereby buffered from the effects of errors outside their walls[[/c]].",
+"That is no longer the case. The digitization of massive amounts of information (d) [[d]]have continued to grow enormously[[/d]] as the cost of computing power has decreased. The development of smart systems that communicate autonomously gave rise to an infinite variety of potential breakdowns.",
+"(e) [[e]]This interdependence is a breeding ground for complex failure[[/e]]. As Rita puts it, when “things that used to be kept separate bump up against each other, it becomes far more difficult to predict what’s going to happen next.” Information technology creates new vulnerabilities because interconnectedness instantly spreads the impact of small failures."
 ],
 "options": [
-"(C)-(A)-(B)",
-"(B)-(C)-(A)",
-"(A)-(C)-(B)",
-"(B)-(A)-(C)",
-"(A)-(B)-(C)"
+"(a) making going viral a household term",
+"(b) making us vulnerable to human error taking place on the other side of the world",
+"(c) were separate and thereby buffered from the effects of errors outside their walls",
+"(d) have continued to grow enormously",
+"(e) This interdependence is a breeding ground for complex failure"
 ],
-"answer": 4,
-"why": "제시문은 소셜 미디어와 금융 산업의 사례로 상호 연결이 커졌음을 보여 준다. 이어 (A)에서 과거에는 제도들이 분리되어 외부 오류에서 완충되었지만 ‘더 이상 그렇지 않다’고 전환하고, (B)에서 정보의 디지털화와 자율적 스마트 시스템이 다양한 고장을 낳아 상호 의존이 복합적 실패의 온상이 되었다고 설명하며, (C)에서 그 이유를 맥그래스의 인용으로 마무리한다. 따라서 (A)-(B)-(C) 순서다.",
+"answer": 3,
+"why": "(d)가 틀렸다. 이 문장의 주어는 The digitization(단수)이므로 has continued to grow가 되어야 한다. 바로 뒤에 오는 amounts of information에 이끌려 have를 쓰면 주어와 수가 맞지 않는다. (a) 앞 절을 이어 받는 분사구문 making, (b) 「make + 목적어 + 형용사」에서 목적격 보어 vulnerable, (c) 제도가 ‘완충되는’ 대상이므로 수동의 과거분사 buffered, (e) 단수 주어 This interdependence에 맞춘 is와 명사 breeding ground는 모두 옳다.",
 "fixed": true
 },
 {
@@ -149,22 +148,23 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "no": "7",
 "num": 7,
 "title": "의학의 발전과 전염병",
-"type": "내용 불일치 · 10모 35번",
-"instruction": "다음 글의 내용과 일치하지 않는 것은?",
+"type": "어법 · 10모 35번",
+"instruction": "다음 글의 밑줄 친 (a)~(e) 중에서 어법상 틀린 것은?",
 "paragraphs": [
-"Scientific developments and technologies in medical practice have brought us enormous progress in the treatment and prevention of infectious diseases.",
-"The discovery of penicillin in 1928 by Alexander Fleming, for which he later received the Nobel Prize, was one of the biggest breakthroughs in the battle against infectious diseases. Edward Jenner discovered around 1796 that humans were protected against the deadly smallpox virus after exposure to the cowpox virus, which is harmless to humans.",
-"Vaccines developed in laboratories have contributed enormously to the reduction of the burden of bacterial and viral diseases and have even led to the elimination of poxvirus. For other infectious diseases (for example cholera and malaria), control and hygiene management measures have reduced their burden, while for others treatment therapies turned viral diseases that were deadly into chronic manageable diseases."
+"Scientific developments and technologies in medical practice have brought us enormous progress (a) [[a]]in the treatment and prevention of infectious diseases[[/a]].",
+"The discovery of penicillin in 1928 by Alexander Fleming, (b) [[b]]for which he later received the Nobel Prize[[/b]], was one of the biggest breakthroughs in the battle against infectious diseases.",
+"Edward Jenner discovered around 1796 that humans were protected against the deadly smallpox virus after exposure to the cowpox virus, (c) [[c]]which is harmless to humans[[/c]].",
+"Vaccines developed in laboratories have contributed enormously to the reduction of the burden of bacterial and viral diseases (d) [[d]]and have even led to the elimination of poxvirus[[/d]]. For other infectious diseases (for example cholera and malaria), (e) [[e]]control and hygiene management measures has reduced their burden[[/e]], while for others treatment therapies turned viral diseases that were deadly into chronic manageable diseases."
 ],
 "options": [
-"제너는 우두 바이러스에 노출된 사람이 천연두 바이러스로부터 보호된다는 사실을 밝혀냈다.",
-"실험실에서 개발된 백신은 두창바이러스과의 박멸에 이르기까지 했다.",
-"콜레라와 말라리아는 치료제 개발에 힘입어 지구상에서 완전히 사라졌다.",
-"치료법의 발전으로 한때 치명적이던 바이러스 질환이 만성적이고 관리 가능한 질환이 되었다.",
-"페니실린은 1928년 플레밍이 발견했으며 그는 훗날 노벨상을 받았다."
+"(a) in the treatment and prevention of infectious diseases",
+"(b) for which he later received the Nobel Prize",
+"(c) which is harmless to humans",
+"(d) and have even led to the elimination of poxvirus",
+"(e) control and hygiene management measures has reduced their burden"
 ],
-"answer": 2,
-"why": "콜레라와 말라리아는 백신이나 치료제로 박멸된 것이 아니라 통제와 위생 관리 조치로 부담이 줄어든 사례라고 본문은 말한다. ⑤는 1928년 플레밍의 페니실린 발견과 노벨상 수상, ①은 제너가 우두 바이러스 노출 뒤 천연두에 대한 보호를 발견한 것, ②는 백신이 두창바이러스과의 박멸까지 이끈 것, ④는 치명적 바이러스 질환이 만성·관리 가능 질환이 되었다는 내용으로 모두 일치한다.",
+"answer": 4,
+"why": "(e)가 틀렸다. 주어 control and hygiene management measures가 복수이므로 have reduced their burden가 되어야 한다. has는 단수 주어에 쓰는 형태다. (a) 전치사 in 뒤에서 and로 연결된 두 명사의 병렬, (b) 전치사 for와 관계대명사 which, (c) 단수 선행사 the cowpox virus를 받는 which와 단수 동사 is, (d) 앞의 have contributed와 병렬을 이루는 have led는 모두 옳다.",
 "fixed": true
 },
 {
@@ -173,22 +173,24 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "no": "8",
 "num": 8,
 "title": "사용성 테스트와 디자이너의 착각",
-"type": "문장 삽입 · 10모 36번",
-"instruction": "다음 글의 (①)~(⑤) 중 주어진 문장이 들어가기에 가장 적절한 곳은?",
+"type": "빈칸 추론 · 10모 36번",
+"instruction": "다음 글의 빈칸에 들어갈 말로 가장 적절한 것은?",
 "paragraphs": [
-"<b>주어진 문장</b> An incredibly effective way is with usability testing.",
-"A simple truth that designers must embrace in order to create more effective products and experiences is the fact that we are not the user. We’re much too close to what we build to objectively see it and understand how users will interact with it. (①) The best user interfaces are those that have been shaped by observations of real users and their interactions with them. (②) So how can designers shape their work to be more effective? (③)",
-"The goal of this method is to uncover problems in a design, discover existing opportunities, and learn more about the behaviors and preferences of users by asking participants to engage in realistic activities. (④) This technique is effective for understanding how well a design will perform once it is in the hands of real users. Designers can use this method to improve their work through subsequent revisions based on the findings from representative users. (⑤)"
+"A simple truth that designers must embrace in order to create more effective products and experiences is the fact that we are not the user. We’re much too close to what we build to objectively see it and understand how users will interact with it.",
+"The best user interfaces are those that have been shaped by observations of real users and their interactions with them. So how can designers shape their work to be more effective? An incredibly effective way is with usability testing.",
+"The goal of this method is to uncover problems in a design, discover existing opportunities, and learn more about the behaviors and preferences of users by asking participants to engage in realistic activities.",
+"This technique is effective for understanding {{B}}.",
+"Designers can use this method to improve their work through subsequent revisions based on the findings from representative users."
 ],
 "options": [
-"①",
-"②",
-"③",
-"④",
-"⑤"
+"how well a design will perform once it is in the hands of real users",
+"how much time and money the design will save the company",
+"which features the development team should add first",
+"how closely the design matches what the designer originally intended",
+"how quickly the design can be completed and released"
 ],
-"answer": 2,
-"why": "주어진 문장은 ‘매우 효과적인 방법은 사용성 테스트’라고 답하는 문장으로, 바로 앞의 ‘디자이너는 자기 작업을 어떻게 더 효과적으로 만들 수 있을까?’라는 질문에 대한 응답이다. 뒤에는 그 방법의 목적과 효용이 이어지므로 ③이 적절하다. ①·②는 사용성 테스트가 무엇을 위한 것인지 나오기 전이라 이르고, ④·⑤는 이미 방법의 목적이 설명된 뒤라 늦다.",
+"answer": 0,
+"why": "빈칸 앞에서는 사용성 테스트의 목적(설계의 문제 발견, 기존 기회 탐색, 사용자의 행동과 선호 파악)을 설명하고, 뒤에서는 대표 사용자에게서 얻은 발견을 바탕으로 수정해 작업을 개선한다고 이어진다. 따라서 이 기법은 설계가 ‘실제 사용자의 손에 들어갔을 때’ 얼마나 잘 작동하는지 이해하는 데 효과적이라는 ①이 적절하다. ④는 ‘우리는 사용자가 아니다’라는 이 글의 출발점과 정반대이고, ②·③·⑤는 본문에 없는 내용이다.",
 "fixed": true
 },
 {
@@ -197,22 +199,24 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "no": "9",
 "num": 9,
 "title": "재해석과 감정 조절",
-"type": "연결어 · 10모 37번",
+"type": "빈칸 추론 · 10모 37번",
 "instruction": "다음 글의 빈칸에 들어갈 말로 가장 적절한 것은?",
 "paragraphs": [
 "Reappraisal—changing the way one thinks about emotional situations—might present a particularly effective avenue to regulating emotions because it transforms emotions at their root.",
-"Take, for example, someone who is going through a divorce. This is often an adverse event, and yet, it can be construed in different ways. One might view it as an overpowering loss that will mark one’s family for life. Alternatively, one might see it as something that is painful but that might lead to positive outcomes in the long run, such as improved relationships.",
-"{{B}}, one might feel different emotions. The first construal may bring intense sadness and anger. The second construal might also bring sadness and anger but perhaps at lower levels. Crucially, it might also bring some positive emotions, such as hope, strength, or gratitude. This example illustrates how reappraisal might powerfully transform short-term emotional responses. When repeated over time, these short-term emotional consequences of reappraisal might accumulate to shape people’s psychological health. Thereby, reappraisal might be a key to resilience."
+"Take, for example, someone who is going through a divorce. This is often an adverse event, and yet, it can be construed in different ways.",
+"One might view it as an overpowering loss that will mark one’s family for life. Alternatively, one might see it as something that is painful but that might lead to positive outcomes in the long run, such as improved relationships.",
+"As a result of these different construals, one might feel different emotions. The first construal may bring intense sadness and anger. The second construal might also bring sadness and anger but perhaps at lower levels. Crucially, it might also bring some positive emotions, such as hope, strength, or gratitude.",
+"This example illustrates how reappraisal might powerfully transform short-term emotional responses. When repeated over time, these short-term emotional consequences of reappraisal might accumulate to shape people’s psychological health. Thereby, reappraisal might be {{B}}."
 ],
 "options": [
-"In contrast",
-"Similarly",
-"Above all",
-"As a result of these different construals",
-"For example"
+"a temporary escape from stressful situations",
+"a fixed trait that is difficult to change",
+"a key to resilience",
+"a source of the negative emotions it is meant to reduce",
+"a habit that makes people avoid difficult experiences"
 ],
-"answer": 3,
-"why": "앞에서 이혼이라는 같은 사건을 ‘가족을 평생 상처 입히는 상실’로 보는 해석과 ‘장기적으로 관계 개선으로 이어질 수 있는 일’로 보는 해석을 나란히 제시했다. 뒤에서는 그렇게 서로 다른 해석 때문에 느끼는 감정이 달라진다고 이어지므로 인과의 ‘As a result of these different construals’가 적절하다. In contrast는 두 해석을 대조할 때, For example은 예시, Above all은 강조, Similarly는 유사성을 나타내는 연결어다.",
+"answer": 2,
+"why": "앞에서 재해석을 반복하면 단기적 정서 반응이 누적되어 심리 건강을 형성한다고 했고, 이혼을 다른 방식으로 해석하면 희망·힘·감사 같은 긍정 정서까지 생긴다고 했다. 그 결론을 정리하는 문장이므로 재해석이 ‘회복 탄력성의 열쇠’가 될 수 있다는 ③이 적절하다. ①·⑤는 회피를 뜻해 재해석의 정의와 어긋나고, ②는 재해석이 바꿀 수 있는 것이라는 본문과 반대이며, ④는 재해석이 감정을 낳는 원천이라는 뜻이 되어 글의 논지와 다르다.",
 "fixed": true
 },
 {
@@ -221,21 +225,22 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "no": "10",
 "num": 10,
 "title": "용도에 따라 달라지는 수질 기준",
-"type": "요지 · 10모 38번",
-"instruction": "다음 글의 요지로 가장 적절한 것은?",
+"type": "어법 · 10모 38번",
+"instruction": "다음 글의 밑줄 친 (a)~(e) 중에서 어법상 틀린 것은?",
 "paragraphs": [
-"When we say that water is “clean,” we don’t just mean that it looks like a glass of water. Water quality is about following a certain set of criteria, or “benchmarks.” These guidelines inform us exactly how much physical, chemical, or biological stuff can be in the water. These rules ensure the water is safe for anything we want to do with it, whether that’s drinking it at home, watering crops on a farm, or running it through a huge industrial boiler.",
-"We can’t utilize the same “one size fits all” rule for everyone because we use water for so many diverse things. For instance, the water that cools down a huge power plant generator doesn’t need to be as clean as the water you drink from the kitchen tap. This is why groups set different “safety limits” for the water depending on how it will be utilized."
+"When we say that water is “clean,” (a) [[a]]we don’t just mean that it looks like a glass of water[[/a]]. Water quality is about following a certain set of criteria, or “benchmarks.” (b) [[b]]These guidelines inform us exactly how much physical, chemical, or biological stuff can be in the water[[/b]].",
+"These rules ensure the water is safe for anything we want to do with it, (c) [[c]]whether that’s drinking it at home, watering crops on a farm, or running it through a huge industrial boiler[[/c]].",
+"We can’t utilize the same “one size fits all” rule for everyone because we use water for so many diverse things. For instance, the water that cools down a huge power plant generator (d) [[d]]doesn’t need to be as cleaner as the water you drink from the kitchen tap[[/d]]. This is why groups set different “safety limits” for the water (e) [[e]]depending on how it will be utilized[[/e]]."
 ],
 "options": [
-"수돗물에는 공업용수보다 항상 더 엄격한 기준이 적용된다",
-"물의 청결은 눈으로 보이는 투명도만으로 판단할 수 있다",
-"수질 오염은 주로 발전소 냉각수에서 비롯된다",
-"물의 ‘깨끗함’은 용도에 따라 다른 기준을 충족하는 것이므로, 쓰임에 맞는 서로 다른 안전 기준이 필요하다",
-"수질 기준은 모든 용도에 똑같이 적용해야 공평하다"
+"(a) we don’t just mean that it looks like a glass of water",
+"(b) These guidelines inform us exactly how much physical, chemical, or biological stuff can be in the water",
+"(c) whether that’s drinking it at home, watering crops on a farm, or running it through a huge industrial boiler",
+"(d) doesn’t need to be as cleaner as the water you drink from the kitchen tap",
+"(e) depending on how it will be utilized"
 ],
 "answer": 3,
-"why": "글은 물이 ‘깨끗하다’는 것이 특정 기준(benchmarks)을 따르는 문제이며, 그 기준은 물을 무엇에 쓰는지에 따라 달라져야 한다고 말한다. 발전소 냉각수는 식수만큼 깨끗할 필요가 없다는 예에서처럼 하나의 기준으로는 모든 용도를 감당할 수 없기 때문에 쓰임에 맞는 서로 다른 안전 한도가 필요하다. ⑤는 글의 주장과 반대이고, ①·②·③은 본문에 없는 내용이다.",
+"why": "(d)가 틀렸다. 「as + 원급 + as」 비교 구문이므로 as clean as가 되어야 한다. cleaner를 쓰면 비교급이 겹쳐 문법에 맞지 않는다. (a) mean의 목적어로 쓰인 접속사 that, (b) 셀 수 없는 명사 stuff에 맞는 how much, (c) drinking·watering·running의 동명사 병렬과 「whether A, B, or C」, (e) 전치사 on 뒤의 의문사절과 수동태 will be utilized는 모두 옳다.",
 "fixed": true
 },
 {
@@ -267,21 +272,24 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "no": "12",
 "num": 12,
 "title": "돌고래의 병렬 처리",
-"type": "지칭 추론 · 10모 40번",
-"instruction": "다음 글에서 밑줄 친 (a)가 가리키는 대상으로 가장 적절한 것은?",
+"type": "어법 · 10모 40번",
+"instruction": "다음 글의 밑줄 친 (a)~(e) 중에서 어법상 틀린 것은?",
 "paragraphs": [
-"Dolphins’ brains have evolved specialized areas dedicated to echolocation, allowing them to process acoustic information more quickly and with less energy. One key adaptation is the structure of the dolphin’s auditory pathway. The signals from the ears are rapidly transmitted to the auditory cortex, the brain region responsible for processing sound.",
-"However, unlike many other mammals, dolphins have a highly specialized auditory cortex with distinct areas dedicated to processing different aspects of echolocation signals. Some areas may be responsible for analyzing the timing of echoes, while others focus on the frequency content or the intensity of the sound. (a) [[a]]This specialization[[/a]] allows the dolphin’s brain to process echo information in parallel, rather than sequentially. Imagine a factory assembly line, where different workers are responsible for different tasks. By dividing the work among specialized areas, the brain can process information much faster and more efficiently. This parallel processing reduces the cognitive load associated with echolocation, allowing dolphins to react quickly to changes in their environment."
+"Dolphins’ brains have evolved specialized areas dedicated to echolocation, allowing them to process acoustic information more quickly and with less energy. (a) [[a]]One key adaptation is the structure of the dolphin’s auditory pathway[[/a]].",
+"The signals from the ears are rapidly transmitted to the auditory cortex, the brain region responsible for processing sound. However, unlike many other mammals, (b) [[b]]dolphins have a highly specialized auditory cortex with distinct areas dedicated to processing different aspects of echolocation signals[[/b]].",
+"Some areas may be responsible for analyzing the timing of echoes, (c) [[c]]while others focuses on the frequency content or the intensity of the sound[[/c]].",
+"This specialization allows the dolphin’s brain to process echo information in parallel, rather than sequentially. Imagine a factory assembly line, where different workers are responsible for different tasks. (d) [[d]]By dividing the work among specialized areas, the brain can process information much faster and more efficiently[[/d]].",
+"This parallel processing reduces the cognitive load associated with echolocation, (e) [[e]]allowing dolphins to react quickly to changes in their environment[[/e]]."
 ],
 "options": [
-"돌고래가 반향 위치 파악을 위해 청각 정보를 더 빠르게 처리하는 것",
-"공장 조립 라인에서 여러 작업자가 일을 나누어 맡는 방식",
-"귀에서 들어온 신호가 청각 피질로 빠르게 전달되는 경로",
-"돌고래가 환경 변화에 빠르게 반응하도록 돕는 인지 부하",
-"소리를 처리하는 청각 피질이 여러 영역으로 나뉘어 서로 다른 측면을 맡는 것"
+"(a) One key adaptation is the structure of the dolphin’s auditory pathway",
+"(b) dolphins have a highly specialized auditory cortex with distinct areas dedicated to processing different aspects of echolocation signals",
+"(c) while others focuses on the frequency content or the intensity of the sound",
+"(d) By dividing the work among specialized areas, the brain can process information much faster and more efficiently",
+"(e) allowing dolphins to react quickly to changes in their environment"
 ],
-"answer": 4,
-"why": "밑줄 앞에서 돌고래의 청각 피질은 다른 포유류와 달리 반향 위치 파악 신호의 여러 측면을 처리하는 별개 영역들로 특화되어 있고, 어떤 영역은 메아리의 시점을, 다른 영역은 주파수나 강도를 맡는다고 했다. This specialization은 바로 이 ‘영역별 분업’을 가리킨다. ②는 이를 설명하기 위한 공장 비유이고, ①·③·④는 그 결과이거나 앞서 나온 내용이다.",
+"answer": 2,
+"why": "(c)가 틀렸다. 주어 others가 복수이므로 while others focus on ~이 되어야 한다. focuses는 단수 주어에 쓰는 형태다. (a) 단수 주어 One key adaptation에 맞는 is, (b) 「be dedicated to + 동명사」, (d) 전치사 By 뒤의 동명사 dividing, (e) 「allow + 목적어 + to부정사」는 모두 옳다.",
 "fixed": true
 },
 {
@@ -290,22 +298,22 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "no": "13",
 "num": 13,
 "title": "지루함이라는 사치",
-"type": "문장 삽입 · 10모 41번",
-"instruction": "다음 글의 (①)~(⑤) 중 주어진 문장이 들어가기에 가장 적절한 곳은?",
+"type": "빈칸 추론 · 10모 41번",
+"instruction": "다음 글의 빈칸에 들어갈 말로 가장 적절한 것은?",
 "paragraphs": [
-"<b>주어진 문장</b> Thus, it is paramount to utilize idle moments for profound self-reflection.",
-"It is crucial to recognize that boredom can give rise to harmful emotions such as depression, despair, and irritation if not adequately addressed. When we believe that the only way to be happy is by searching for fun activities, then we become dependent on those activities, and negative thoughts and emotions arise. (①) It is suggested that ‘Idle time is the devil’s workshop’ implies that those with too much time on their hands may fill that time with troubling thoughts and behavior. The balance is to not see it as idle time, wasted time, or boredom but rather as a perfect time for self-improvement, self-identification, and positive reflection time. (②)",
-"Reflecting, just how lucky are we to be bored? Boredom doesn’t exist in the presence of danger, as it is only an indulgence pastime in a safe zone. Boredom can be perceived as a luxury that typically manifests in safe and inactive situations, providing an occasion to appreciate and comprehend the environment. (③) In hazardous circumstances, the luxury of boredom is unavailable. (④) It represents an occasion to listen, observe, and appreciate before expressing. (⑤) Rather than viewing boredom as unproductive, it should be regarded as an opportunity for personal development and constructive contemplation."
+"It is crucial to recognize that boredom can give rise to harmful emotions such as depression, despair, and irritation {{B}}. When we believe that the only way to be happy is by searching for fun activities, then we become dependent on those activities, and negative thoughts and emotions arise. It is suggested that ‘Idle time is the devil’s workshop’ implies that those with too much time on their hands may fill that time with troubling thoughts and behavior. The balance is to not see it as idle time, wasted time, or boredom but rather as a perfect time for self-improvement, self-identification, and positive reflection time.",
+"Reflecting, just how lucky are we to be bored? Boredom doesn’t exist in the presence of danger, as it is only an indulgence pastime in a safe zone. Boredom can be perceived as a luxury that typically manifests in safe and inactive situations, providing an occasion to appreciate and comprehend the environment. In hazardous circumstances, the luxury of boredom is unavailable.",
+"Thus, it is paramount to utilize idle moments for profound self-reflection. It represents an occasion to listen, observe, and appreciate before expressing. Rather than viewing boredom as unproductive, it should be regarded as an opportunity for personal development and constructive contemplation."
 ],
 "options": [
-"①",
-"②",
-"③",
-"④",
-"⑤"
+"as long as it is kept under control",
+"even when it is deliberately encouraged",
+"because it rarely lasts for a long time",
+"if it is not adequately addressed",
+"unless it is combined with physical activity"
 ],
 "answer": 3,
-"why": "주어진 문장은 ‘그러므로 유휴 시간을 깊은 자기 성찰에 활용하는 것이 중요하다’는 결론이다. 앞에서 위험이 없는 안전한 상황에서만 지루함을 느낄 수 있다는 설명이 끝나고, 뒤에 그 성찰이 ‘듣고 관찰하고 감상하는 기회’라고 이어지므로 ④가 적절하다. ③은 지루함이 사치라는 설명이 채 끝나기 전이라 이르고, ⑤는 성찰의 의미를 풀어 놓은 뒤라 늦다.",
+"why": "이 글은 지루함을 낭비나 무의미한 시간이 아니라 자기 계발과 성찰의 기회로 보라고 말하지만, 먼저 지루함을 제대로 다루지 않았을 때의 위험을 경고한다. 이어 재미있는 활동에만 의존하면 부정적 생각과 감정이 생긴다고 설명하므로 ‘제대로 다루지 않으면(if it is not adequately addressed)’이라는 조건이 ④에 들어가야 한다. ①·②·⑤는 뒤의 ‘균형’ 설명과 이어지지 않고, ③은 원인과 결과가 뒤바뀐 표현이다.",
 "fixed": true
 },
 {
@@ -649,22 +657,22 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "no": "28",
 "num": 28,
 "title": "농담의 메커니즘, 놀라움",
-"type": "요약문 완성 · 9모 34번",
-"instruction": "다음 글의 내용을 한 문장으로 요약한 것으로 가장 적절한 것은?",
+"type": "빈칸 추론 · 9모 34번",
+"instruction": "다음 글의 빈칸에 들어갈 말로 가장 적절한 것은?",
 "paragraphs": [
-"<b>요약문</b> 농담의 효과는 (A)_______________에 달려 있으며, 농담꾼은 청중의 이해 수준과 편안함을 고려해 (B)_______________.",
-"Surprise is the fundamental joke mechanism. Most punch lines rely on an element of surprise for their effect ― that’s why they’re not funny the third time you hear them. The joke-teller’s skill lies in judging exactly how much of a surprise the audience is prepared to take. He must make a series of assumptions about what they will understand, what their reference points are, and how relaxed they appear to be.",
-"Jerry Seinfeld once compared telling a joke to attempting to leap a metaphorical canyon, taking the audience with you. The setup to the joke is the near-side cliff, and the punch line is the far side. If they’re too far apart, the listeners don’t make it to the other side. And if they are too close together, the audience just steps across the gap and doesn’t experience a thrilling leap of any kind. The joke-hearers get far more pleasure from the joke if they have to do a little work."
+"Surprise is the fundamental joke mechanism. Most punch lines rely on an element of surprise for their effect ― that’s why they’re not funny the third time you hear them. The joke-teller’s skill lies in judging exactly how much of a surprise the audience is prepared to take.",
+"He must make a series of assumptions about what they will understand, what their reference points are, and how relaxed they appear to be. Jerry Seinfeld once compared telling a joke to attempting to leap a metaphorical canyon, taking the audience with you. The setup to the joke is the near-side cliff, and the punch line is the far side. If they’re too far apart, the listeners don’t make it to the other side.",
+"And if they are too close together, the audience just steps across the gap and {{B}}. The joke-hearers get far more pleasure from the joke if they have to do a little work."
 ],
 "options": [
-"(A) 청중이 감당할 수 있는 놀라움의 정도 / (B) 설정과 펀치라인 사이의 간격을 조절한다",
-"(A) 이야기가 얼마나 사실적인지 / (B) 같은 농담을 반복한다",
-"(A) 농담꾼의 목소리 크기 / (B) 청중의 반응을 무시한다",
-"(A) 얼마나 빠르게 말하는지 / (B) 농담의 결말을 미리 알려 준다",
-"(A) 얼마나 많은 정보를 주는지 / (B) 최대한 짧게 말한다"
+"misses the point of the joke entirely",
+"loses interest in what comes next",
+"has to ask the joke-teller to repeat it",
+"feels the surprise more strongly than before",
+"doesn’t experience a thrilling leap of any kind"
 ],
-"answer": 0,
-"why": "글은 대부분의 펀치라인이 놀라움에 의존하며, 농담꾼의 솜씨는 청중이 감당할 수 있는 놀라움의 정도를 판단하는 데 있다고 말한다. 이어 설정과 펀치라인의 거리가 너무 멀면 청중이 건너오지 못하고 너무 가까우면 도약의 재미가 없다는 비유를 들므로, 청중의 이해 수준과 편안함을 고려해 그 간격을 조절한다는 ①이 요약으로 가장 적절하다. ⑤·②·③·④는 본문에 없는 내용이다.",
+"answer": 4,
+"why": "앞에서 농담을 ‘은유적 협곡을 뛰어넘는 일’에 비유하며 준비 부분을 가까운 쪽 절벽, 펀치라인을 먼 쪽 절벽이라 했다. 두 절벽이 너무 가까우면 청중은 그 틈을 그냥 걸어서 건널 뿐이므로 ‘짜릿한 도약’을 경험하지 못한다는 ⑤가 적절하다. ①·②·③은 협곡 비유로 설명되지 않고, ④는 너무 가까울 때의 효과라는 조건과 반대다.",
 "fixed": true
 },
 {
