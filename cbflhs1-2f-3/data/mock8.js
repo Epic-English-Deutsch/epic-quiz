@@ -188,13 +188,13 @@ QUIZ_DATA.items.push(
   "Sociologists argue that our perception and usage of time are not just basic properties of nature, like a clock ticking away in the background, nor are they simply psychological phenomena of individual experience. Instead, how we perceive and understand time is to a large degree {{B}}. Eviatar Zerubavel’s work, The Seven Day Circle: The History and Meaning of the Week, demonstrates how the week, a fundamental unit of time, is a social invention that varies across cultures, influencing how people structure their activities and rhythms of life. Why do we consider a nine-to-five job routine? Why don’t many of us work on the weekends? Why do we usually pay our bills at the end of the month? Why is the retirement age sixty-five? These numbers and patterns aren’t really dictated by nature or any essential human characteristic, but are rather social creations that we internalize and come to accept as “normal.”"
  ],
  "options": [
+  "the places where they find themselves",
+  "the user wants it or not",
   "shaped by tradition and cultural norms",
-  "a microscope to function properly",
-  "an invaluable tool for scientists worldwide",
-  "the statements were repeated each time",
-  "the user wants it or not"
+  "the other person understood what they said",
+  "those findings will be to human aging"
  ],
- "answer": 0,
+ "answer": 2,
  "why": "시간에 대한 지각과 이해는 자연의 속성이나 개인의 심리 현상이 아니라 전통과 문화적 규범에 의해 크게 형성된다고 말합니다.",
  "fixed": true
 },
@@ -210,13 +210,13 @@ QUIZ_DATA.items.push(
   "The very fact that all of our experiences “take place” in a physical space makes the space inseparable from what defines it, from the event that took place in it. The tree and the ground beneath are inseparable from what took place there. This intertwining of space, place, and experience challenges the idea of place as a passive backdrop. If place and space are central to the very heart of experience, we must accept the possibility that the spatial framework is {{B}} — actions, thoughts, memories, and feelings of every place — not merely a background or context exterior to experience (as commonly supposed). Belgian literary critic Georges Poulet made the point elegantly, writing of the space created in Marcel Proust’s great novel In Search of Lost Time: “Beings surround themselves with the places where they find themselves, the way one wraps oneself up in a garment that is at one and the same time a disguise and a characterization. Without places, beings would be only abstractions.”"
  ],
  "options": [
-  "its compatibility with phone cameras",
-  "the microscopic structures of living organisms",
-  "a million lives annually",
-  "a product of brains",
-  "the medium of all experiences"
+  "a radar technician in the U",
+  "these achievements could not have occurred",
+  "the medium of all experiences",
+  "the repeated versus non-repeated statements",
+  "a way to opt out"
  ],
- "answer": 4,
+ "answer": 2,
  "why": "장소와 공간이 경험의 중심에 있다면, 공간적 틀이 경험의 외부 배경이 아니라 모든 경험의 ‘매개’임을 받아들여야 한다고 말합니다.",
  "fixed": true
 },
@@ -233,10 +233,10 @@ QUIZ_DATA.items.push(
  ],
  "options": [
   "balanced by internal pressure",
-  "the very heart of experience",
-  "a very low cost",
-  "its compatibility with phone cameras",
-  "the task and communication space"
+  "a million lives annually",
+  "the corporate level has grown",
+  "a suitable compromise",
+  "a three-story fall"
  ],
  "answer": 0,
  "why": "지표에서는 대기압이 느껴지지 않는데, 그것은 외부 압력이 폐와 공동의 내부 압력과 균형을 이루기 때문이라고 설명합니다.",
@@ -254,13 +254,13 @@ QUIZ_DATA.items.push(
   "Researchers recently found that goldenrods that live in peaceful areas without much threat from predators will issue chemical alarm calls, but nearby plants ignore them. In nature, plants face attacks from hungry insects all the time, so many plants have evolved chemical defenses against them. When attacked, goldenrods release volatile organic compounds (VOCs) into the air, and neighboring goldenrods can sense these signals and prepare their own defenses. However, when goldenrods grow in an environment where herbivores have been absent for several generations, they still emit the alarm chemicals when damaged, yet their neighbors no longer respond by activating defensive traits. {{B}}, so plants in safe environments seem to stop paying attention to false alarms."
  ],
  "options": [
-  "the Foldscope is built to last",
-  "their particular mass and charge",
-  "Producing unnecessary defenses is costly",
-  "the natural air current to enter",
-  "a microscope to function properly"
+  "the surface of the earth",
+  "the idea of a goal",
+  "the University of California",
+  "a function of repetition",
+  "Producing unnecessary defenses is costly"
  ],
- "answer": 2,
+ "answer": 4,
  "why": "포식자가 없는 환경의 미역취 이웃이 방어 형질을 활성화하지 않는 이유는 ‘불필요한 방어를 만드는 데 비용이 들기’ 때문이라고 설명합니다.",
  "fixed": true
 },
@@ -276,11 +276,11 @@ QUIZ_DATA.items.push(
   "Subsidies, taxes, and regulations can all lead to power plants that pollute less by {{B}}. In all cases, profits can be higher from making the transition, even taking the related costs into account. The power plants prefer subsidies over regulations or taxes. The reason is obvious. They prefer to receive money from the government rather than pay the costs themselves. But the “expansion” of their opportunity set through subsidies has to be matched by the contraction of the opportunity set of others. The electricity companies’ “freedom” is decreased at the expense of the ordinary individual, who must suffer from increased taxation to pay for the subsidy. Moreover, from the perspective of pure efficiency, the subsidy distorts the economy because the electricity company is not facing the full costs of what it does, even if it is successful in limiting emissions. Indeed, electricity prices may end up lower than they should be and electricity consumption higher, which will worsen global warming, even though the emissions per unit of electricity have been reduced."
  ],
  "options": [
-  "the here and now",
-  "the same game",
-  "the last quarter",
+  "the perfect job or career",
+  "the alarm chemicals when damaged",
+  "a three-story fall",
   "switching away from coal",
-  "a psychological concept"
+  "a whole organism"
  ],
  "answer": 3,
  "why": "보조금·세금·규제 모두 발전소가 석탄에서 벗어나게 해 오염을 줄일 수 있으며, 관련 비용을 고려해도 이익이 더 높을 수 있다고 말합니다.",
@@ -296,18 +296,18 @@ QUIZ_DATA.items.push(
  "instruction": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
  "paragraphs": [
   "All sound begins with some kind of motion, something that disturbs molecules in air, water, steel, wood, or other medium.",
-  "<b>(A)</b> We can measure that disturbance with gauges and instruments, but until it hits a brain, it is not sound. You may have heard the old philosophical riddle, “If a tree falls in the forest and no one is there to hear it, does it make a sound?”",
-  "<b>(B)</b> No, because sound is a psychological concept, a product of brains. That tree will disturb molecules and make a mess, but if no creature hears it, no bird, fox, or human, it has not made sound.",
-  "<b>(C)</b> Isaac Newton noted that light waves are colorless; the perception of color only occurs in the brain of a living organism. The same is true of sound. Thus perception of sound begins at our eardrums — before it hits our eardrums, it is nothing more than the disturbance of molecules."
+  "<b>(A)</b> Isaac Newton noted that light waves are colorless; the perception of color only occurs in the brain of a living organism. The same is true of sound. Thus perception of sound begins at our eardrums — before it hits our eardrums, it is nothing more than the disturbance of molecules.",
+  "<b>(B)</b> We can measure that disturbance with gauges and instruments, but until it hits a brain, it is not sound. You may have heard the old philosophical riddle, “If a tree falls in the forest and no one is there to hear it, does it make a sound?”",
+  "<b>(C)</b> No, because sound is a psychological concept, a product of brains. That tree will disturb molecules and make a mess, but if no creature hears it, no bird, fox, or human, it has not made sound."
  ],
  "options": [
   "C-A-B",
-  "B-A-C",
   "A-C-B",
+  "B-A-C",
   "A-B-C",
   "B-C-A"
  ],
- "answer": 0,
+ "answer": 3,
  "why": "주어진 글은 소리가 분자의 운동에서 시작된다고 한 뒤, (C)는 빛과 마찬가지로 소리의 지각이 뇌에서 일어난다는 점, (A)는 고막에 도달하기 전에는 단지 분자의 교란일 뿐이라는 점, (B)는 숲에서 나무가 쓰러져도 듣는 생물이 없으면 소리가 아니라는 결론으로 이어집니다. 따라서 C-A-B입니다.",
  "fixed": true
 },
@@ -321,18 +321,18 @@ QUIZ_DATA.items.push(
  "instruction": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
  "paragraphs": [
   "Few people may view the Star Trek universe through an economic lens, but doing so provides a window into a world that might soon be upon us.",
-  "<b>(A)</b> Technology has allowed that society to reproduce any food they want, transport themselves thousands of miles in the blink of an eye, communicate over light-years, and travel among the stars. All of humanity in that world has been fully educated so that they can participate in this prosperity.",
+  "<b>(A)</b> All of classical economics is based on the notion that there isn’t usually enough of anything to give everyone everything they want or need. Because of that, we use markets and pricing to allocate those goods, services, and resources to where they might result in the highest benefit. In Star Trek, however, there isn’t much scarcity.",
   "<b>(B)</b> Everyone is an explorer, researcher, engineer, artist, doctor, or counselor. Generative AI has the potential to allow many dimensions of our own society to be similarly highly abundant.",
-  "<b>(C)</b> All of classical economics is based on the notion that there isn’t usually enough of anything to give everyone everything they want or need. Because of that, we use markets and pricing to allocate those goods, services, and resources to where they might result in the highest benefit. In Star Trek, however, there isn’t much scarcity."
+  "<b>(C)</b> Technology has allowed that society to reproduce any food they want, transport themselves thousands of miles in the blink of an eye, communicate over light-years, and travel among the stars. All of humanity in that world has been fully educated so that they can participate in this prosperity."
  ],
  "options": [
   "C-A-B",
+  "A-B-C",
   "B-C-A",
-  "C-B-A",
   "A-C-B",
-  "B-A-C"
+  "C-B-A"
  ],
- "answer": 0,
+ "answer": 3,
  "why": "주어진 글은 스타트렉을 경제학의 렌즈로 보자고 제안하고, (C)는 고전경제학이 희소성을 전제한다는 설명, (A)는 스타트렉에는 희소성이 거의 없다는 대조, (B)는 그 사회의 교육과 직업, 생성형 AI의 가능성으로 이어집니다. 따라서 C-A-B입니다.",
  "fixed": true
 },
@@ -346,16 +346,16 @@ QUIZ_DATA.items.push(
  "instruction": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
  "paragraphs": [
   "Sociologists argue that our perception and usage of time are not just basic properties of nature, like a clock ticking away in the background, nor are they simply psychological phenomena of individual experience.",
-  "<b>(A)</b> Why don’t many of us work on the weekends? Why do we usually pay our bills at the end of the month?",
-  "<b>(B)</b> Why is the retirement age sixty-five? These numbers and patterns aren’t really dictated by nature or any essential human characteristic, but are rather social creations that we internalize and come to accept as “normal.”",
-  "<b>(C)</b> Instead, how we perceive and understand time is to a large degree shaped by tradition and cultural norms. Eviatar Zerubavel’s work, The Seven Day Circle: The History and Meaning of the Week, demonstrates how the week, a fundamental unit of time, is a social invention that varies across cultures, influencing how people structure their activities and rhythms of life. Why do we consider a nine-to-five job routine?"
+  "<b>(A)</b> Why is the retirement age sixty-five? These numbers and patterns aren’t really dictated by nature or any essential human characteristic, but are rather social creations that we internalize and come to accept as “normal.”",
+  "<b>(B)</b> Instead, how we perceive and understand time is to a large degree shaped by tradition and cultural norms. Eviatar Zerubavel’s work, The Seven Day Circle: The History and Meaning of the Week, demonstrates how the week, a fundamental unit of time, is a social invention that varies across cultures, influencing how people structure their activities and rhythms of life. Why do we consider a nine-to-five job routine?",
+  "<b>(C)</b> Why don’t many of us work on the weekends? Why do we usually pay our bills at the end of the month?"
  ],
  "options": [
-  "C-A-B",
   "B-C-A",
-  "A-C-B",
   "B-A-C",
-  "A-B-C"
+  "A-C-B",
+  "C-A-B",
+  "C-B-A"
  ],
  "answer": 0,
  "why": "주어진 글은 시간 인식이 문화적 규범에 의해 형성된다고 주장하고, (C)는 주 7일이 사회적 발명임을 보여 주는 Zerubavel의 연구, (A)는 9시 출근·주말 휴무·월말 청구·65세 정년이라는 구체적 예, (B)는 이런 패턴이 자연이 아니라 사회적 창조물이라는 정리로 이어집니다. 따라서 C-A-B입니다.",

@@ -166,13 +166,13 @@ QUIZ_DATA.items.push(
   "Subsidies, taxes, and regulations can all lead to power plants that pollute less by switching away from coal. In all cases, profits can be {{B}}, even taking the related costs into account. The power plants prefer subsidies over regulations or taxes. The reason is obvious. They prefer to receive money from the government rather than pay the costs themselves. But the “expansion” of their opportunity set through subsidies has to be matched by the contraction of the opportunity set of others. The electricity companies’ “freedom” is decreased at the expense of the ordinary individual, who must suffer from increased taxation to pay for the subsidy. Moreover, from the perspective of pure efficiency, the subsidy distorts the economy because the electricity company is not facing the full costs of what it does, even if it is successful in limiting emissions. Indeed, electricity prices may end up lower than they should be and electricity consumption higher, which will worsen global warming, even though the emissions per unit of electricity have been reduced."
  ],
  "options": [
-  "the here and now",
   "higher from making the transition",
-  "a mysterious day in the future",
-  "a fundamental unit of time",
-  "a matter of individual resilience"
+  "much closer to us",
+  "a product of brains",
+  "a dollar in parts",
+  "the very heart of experience"
  ],
- "answer": 1,
+ "answer": 0,
  "why": "보조금·세금·규제는 모두 석탄에서 벗어나게 해 배출을 줄이며, 관련 비용을 고려하더라도 전환을 통해 이익이 더 높을 수 있다고 말합니다.",
  "fixed": true
 },
@@ -210,13 +210,13 @@ QUIZ_DATA.items.push(
   "Dear Ms. Palmer, My name is Karen Whitfield, a marketing assistant in the marketing department. As part of my efforts to contribute more to the department, I would like to receive additional training to further develop my skills. Over the last quarter, I noticed our department needs to better attract potential customers for our products online. For this reason, I’m requesting that the company {{B}}. I have recently searched for training courses and found Smart Growth Training’s two-week course that focuses on digital marketing strategies. It costs $1,600, and I strongly believe it would be helpful for my current work. I hope you will consider my request positively. Sincerely, Karen Whitfield"
  ],
  "options": [
-  "their lack of apparent aging",
-  "the task and communication space",
-  "a professor at the MIT Media Lab",
   "cover part of my training cost",
-  "a clock ticking away in the background"
+  "a way to opt out",
+  "the finest level of detail",
+  "the idea of global citizenship",
+  "the blink of an eye"
  ],
- "answer": 3,
+ "answer": 0,
  "why": "Karen은 온라인에서 잠재 고객을 더 잘 끌어들이기 위해 연수 과정을 찾았고, 그 비용의 일부를 회사가 부담해 주기를 요청합니다. 따라서 빈칸에는 연수 비용 지원 요청이 들어가야 합니다.",
  "fixed": true
 },
@@ -232,13 +232,13 @@ QUIZ_DATA.items.push(
   "Among unsatisfied professionals, there’s a repeating theme — the belief that someday (a mysterious day in the future) things will miraculously change and they’ll stumble into the perfect job or career. At the same time, they (typically) do little to meaningfully alter their current situation. They don’t like their job, so what do they do? They head to job boards and search for roles with a similar job title, hoping that the universe will {{B}} if they just hit the refresh button in a different department or company. Efforts like this make professionals feel like they are doing something, when really they’re just setting themselves up to take a new role and quickly become just as disenchanted as they were before. It’s like rearranging deck chairs on the Titanic. You’ve got to completely switch up your approach. If you keep playing the same game, you’ll win the same prizes."
  ],
  "options": [
+  "many of us work on the weekends",
+  "a person to mentally enjoy the desired future",
   "sprinkle a bit of magic on their career",
-  "the number of illegal actions in particular at",
-  "many of the remote collaborator’s communication cues at",
-  "a large degree shaped by tradition and cultural",
-  "a professor at the MIT Media Lab"
+  "the same time a disguise and a characterization",
+  "a social invention that varies across cultures"
  ],
- "answer": 0,
+ "answer": 2,
  "why": "같은 직함의 일자리만 찾는 것은 타이타닉호의 갑판 의자를 다시 배열하는 것과 같다고 비판하며, 저자들은 접근 방식 자체를 완전히 바꿔야 한다고 말합니다.",
  "fixed": true
 },
@@ -254,13 +254,13 @@ QUIZ_DATA.items.push(
   "Since hydra and the immortal jellyfish don’t exhibit obvious signs of aging, they are often called biologically immortal. This doesn’t mean they don’t die. Nor does it even mean that they cannot die of biological causes. But, unlike most every animal, their likelihood of dying {{B}}. Species such as hydra and the immortal jellyfish excite gerontologists because they may provide clues about how to defeat the aging process. But their property of being able to regenerate entire body parts, or even a whole organism, making them more similar to trees than to us. Although we may learn some fascinating things about their lack of apparent aging, it is not at all clear how relevant those findings will be to human aging. Sometimes biology is universal, especially if it relates to fundamental mechanisms. But in other cases, even discoveries in rats or mice, which are mammals and biologically much closer to us, are difficult to translate into humans. It may be a very long time before any findings gained from hydra or jellyfish are useful to us."
  ],
  "options": [
-  "does not increase with age",
+  "a monumental event in computer history",
+  "the perfect job or career",
+  "the natural air current to enter",
   "the very heart of experience",
-  "their activities and rhythms of life",
-  "a shared document on another",
-  "such as infinite scroll"
+  "does not increase with age"
  ],
- "answer": 0,
+ "answer": 4,
  "why": "히드라와 불멸 해파리는 생물학적으로 불멸이라 불리지만 죽지 않는 것은 아니며, 다른 동물과 달리 ‘나이가 들어도 죽을 확률이 높아지지 않는다’는 점이 핵심입니다.",
  "fixed": true
 },
@@ -276,13 +276,13 @@ QUIZ_DATA.items.push(
   "All sound begins with some kind of motion, something that disturbs molecules in air, water, steel, wood, or other medium. Isaac Newton noted that light waves are colorless; the perception of color only occurs in the brain of a living organism. The same is true of sound. Thus perception of sound begins at our eardrums — before it hits our eardrums, it is nothing more than the disturbance of molecules. We can measure that disturbance with gauges and instruments, but until it hits a brain, it is not sound. You may have heard the old philosophical riddle, “If a tree falls in the forest and no one is there to hear it, does it make a sound?” No, because sound is a psychological concept, {{B}}. That tree will disturb molecules and make a mess, but if no creature hears it, no bird, fox, or human, it has not made sound."
  ],
  "options": [
+  "the United States",
+  "the idea of a change",
   "a product of brains",
-  "the microscope sitting unused",
-  "a nine-to-five job routine",
-  "a paper microscope they invented",
-  "most every animal"
+  "the company itself",
+  "the same game"
  ],
- "answer": 0,
+ "answer": 2,
  "why": "소리는 분자들의 교란일 뿐이며, 뇌에 도달해야 비로소 소리로 인식된다는 논지이므로 빈칸에는 소리가 두뇌의 산물이라는 심리적 개념이라는 말이 들어가야 합니다.",
  "fixed": true
 },
@@ -296,18 +296,18 @@ QUIZ_DATA.items.push(
  "instruction": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
  "paragraphs": [
   "Douglas Carl Engelbart was an American engineer and inventor who transformed the field of human-computer interaction.",
-  "<b>(A)</b> After serving, he earned master’s and doctoral degrees in electrical engineering from the University of California, Berkeley, where he focused on computer-related research. In the 1968 Fall Joint Computer Conference held in San Francisco, he demonstrated his technologies including the computer mouse, which became a monumental event in computer history.",
-  "<b>(B)</b> For his contributions to computer science, he received the Turing Award in 1997 and the National Medal of Technology three years later.",
-  "<b>(C)</b> He was born in Portland, Oregon, in 1925 to a European immigrant family. During World War II, he served as a radar technician in the U.S. Navy in the Philippines. It was during this time that he read an article that influenced his vision of using computers to enhance human abilities and solve complex problems."
+  "<b>(A)</b> For his contributions to computer science, he received the Turing Award in 1997 and the National Medal of Technology three years later.",
+  "<b>(B)</b> He was born in Portland, Oregon, in 1925 to a European immigrant family. During World War II, he served as a radar technician in the U.S. Navy in the Philippines. It was during this time that he read an article that influenced his vision of using computers to enhance human abilities and solve complex problems.",
+  "<b>(C)</b> After serving, he earned master’s and doctoral degrees in electrical engineering from the University of California, Berkeley, where he focused on computer-related research. In the 1968 Fall Joint Computer Conference held in San Francisco, he demonstrated his technologies including the computer mouse, which became a monumental event in computer history."
  ],
  "options": [
-  "A-B-C",
-  "B-C-A",
-  "C-A-B",
   "B-A-C",
-  "C-B-A"
+  "C-A-B",
+  "A-C-B",
+  "A-B-C",
+  "B-C-A"
  ],
- "answer": 2,
+ "answer": 4,
  "why": "주어진 글은 Engelbart를 소개하고, (C)는 출생과 제2차 세계대전 복무, (A)는 복무 후 버클리에서의 학위와 1968년 마우스 시연, (B)는 그 공로로 받은 상을 시간 순으로 잇습니다. 따라서 C-A-B입니다.",
  "fixed": true
 },
@@ -321,18 +321,18 @@ QUIZ_DATA.items.push(
  "instruction": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
  "paragraphs": [
   "The very fact that all of our experiences “take place” in a physical space makes the space inseparable from what defines it, from the event that took place in it.",
-  "<b>(A)</b> This intertwining of space, place, and experience challenges the idea of place as a passive backdrop. If place and space are central to the very heart of experience, we must accept the possibility that the spatial framework is the medium of all experiences — actions, thoughts, memories, and feelings of every place — not merely a background or context exterior to experience (as commonly supposed).",
-  "<b>(B)</b> Belgian literary critic Georges Poulet made the point elegantly, writing of the space created in Marcel Proust’s great novel In Search of Lost Time: “Beings surround themselves with the places where they find themselves, the way one wraps oneself up in a garment that is at one and the same time a disguise and a characterization. Without places, beings would be only abstractions.”",
-  "<b>(C)</b> The tree and the ground beneath are inseparable from what took place there."
+  "<b>(A)</b> The tree and the ground beneath are inseparable from what took place there.",
+  "<b>(B)</b> This intertwining of space, place, and experience challenges the idea of place as a passive backdrop. If place and space are central to the very heart of experience, we must accept the possibility that the spatial framework is the medium of all experiences — actions, thoughts, memories, and feelings of every place — not merely a background or context exterior to experience (as commonly supposed).",
+  "<b>(C)</b> Belgian literary critic Georges Poulet made the point elegantly, writing of the space created in Marcel Proust’s great novel In Search of Lost Time: “Beings surround themselves with the places where they find themselves, the way one wraps oneself up in a garment that is at one and the same time a disguise and a characterization. Without places, beings would be only abstractions.”"
  ],
  "options": [
   "B-A-C",
-  "C-A-B",
   "A-C-B",
-  "C-B-A",
-  "A-B-C"
+  "A-B-C",
+  "C-A-B",
+  "C-B-A"
  ],
- "answer": 1,
+ "answer": 2,
  "why": "주어진 글에서 공간과 경험이 분리될 수 없다고 한 뒤, (C)는 공간과 장소가 경험의 중심에 있다면 공간적 틀이 모든 경험의 매개임을 받아들여야 한다고 이어 가고, (A)는 그것이 장소를 수동적 배경으로 보는 관점에 도전한다고 정리하며, (B)는 Poulet의 인용으로 마무리합니다. 따라서 C-A-B입니다.",
  "fixed": true
 },
@@ -346,18 +346,18 @@ QUIZ_DATA.items.push(
  "instruction": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
  "paragraphs": [
   "In 1977, psychologists Lynn Hasher and David Goldstein asked a group of college students how certain they were that sixty general-knowledge trivia-like statements were either true or false.",
-  "<b>(A)</b> What they found was astonishing. Regardless of whether the statement was true or false, belief in the truth of the claim went up as a function of repetition.",
-  "<b>(B)</b> In other words, the more often you hear a statement, the more ‘true’ it sounds. This became known as the illusory truth effect.",
-  "<b>(C)</b> The students were asked to evaluate the sixty statements three times, at two-week intervals. Crucially, only twenty of the statements were repeated each time; the other forty were new. The researchers then compared the ‘truth-ratings’ of the repeated versus non-repeated statements."
+  "<b>(A)</b> The students were asked to evaluate the sixty statements three times, at two-week intervals. Crucially, only twenty of the statements were repeated each time; the other forty were new. The researchers then compared the ‘truth-ratings’ of the repeated versus non-repeated statements.",
+  "<b>(B)</b> What they found was astonishing. Regardless of whether the statement was true or false, belief in the truth of the claim went up as a function of repetition.",
+  "<b>(C)</b> In other words, the more often you hear a statement, the more ‘true’ it sounds. This became known as the illusory truth effect."
  ],
  "options": [
-  "B-C-A",
-  "C-A-B",
-  "B-A-C",
   "A-C-B",
-  "C-B-A"
+  "C-A-B",
+  "B-C-A",
+  "B-A-C",
+  "A-B-C"
  ],
- "answer": 1,
+ "answer": 4,
  "why": "주어진 글은 실험 방법을 소개하고, (C)는 반복된 문장과 새 문장의 진실 평가를 비교했다는 절차, (A)는 반복될수록 참이라고 믿는 정도가 높아졌다는 결과, (B)는 이를 가리켜 ‘착각적 진실 효과’라 부른다는 결론 순으로 이어집니다. 따라서 C-A-B입니다.",
  "fixed": true
 },

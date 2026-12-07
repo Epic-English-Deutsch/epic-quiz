@@ -188,13 +188,13 @@ QUIZ_DATA.items.push(
   "After drawing various designs on paper, Prakash and Cybulski realized that paper could be an excellent medium for their microscope. It was cheap, easy to cut and fold with precision, and widely available. They faced many challenges during their attempts to develop the perfect design. Ultimately, they settled on waterproof cardboard paper with a small glass ball lens and named their invention the Foldscope.\n\nThe Foldscope provides a magnification of 140 times, making it capable of examining blood cells, bacteria, and single-celled organisms. It is incredibly portable, weighs just 8 grams, fits easily in a pocket, and requires no external power source. Moreover, the Foldscope is built to last, capable of surviving a three-story fall. Its usefulness is further enhanced by its compatibility with phone cameras, allowing users to take pictures and record images of the specimen. It is also possible to project a high-resolution image on a wall using the phone light. It is no surprise that over 1.8 million Foldscopes have been {{B}}, making it an invaluable tool for scientists worldwide."
  ],
  "options": [
-  "the related costs into account",
-  "such as infinite scroll",
-  "their particular mass and charge",
-  "a similar job title",
-  "distributed in over 160 countries"
+  "distributed in over 160 countries",
+  "the here and now",
+  "a model of atomic bonds",
+  "the places where they find themselves",
+  "the natural air current to enter"
  ],
- "answer": 4,
+ "answer": 0,
  "why": "폴드스코프는 180만 대 이상이 160개국 이상에 보급되어 과학자들에게 귀중한 도구가 되었다고 말합니다.",
  "fixed": true
 },
@@ -210,13 +210,13 @@ QUIZ_DATA.items.push(
   "People, whether customers or otherwise, want to feel heard. When someone calls customer service, asks to speak to a manager, or comes into your office with something on their mind, they want to feel like someone is listening to their concerns and going to address them. But for someone to feel heard, three things have to happen. First, they have to feel like the other person {{B}}. Second, they have to feel like the other person understood what they said. And third, the other person has to demonstrate that they listened. This last part is key. Imagine talking to someone who provided no response. They might have attended to everything we said. They might even have understood it completely. But without some sort of outward signal that indicates they listened, it’s impossible to know whether or not they actually did."
  ],
  "options": [
-  "paid attention to what they said",
-  "the pressure applied by the surrounding water",
-  "a complete accounting of what’s happening",
-  "our fantasy is not yet our future",
-  "the task and communication space"
+  "the blink of an eye",
+  "a structural issue rooted in organizational culture",
+  "the other forty were new",
+  "a different department or company",
+  "paid attention to what they said"
  ],
- "answer": 0,
+ "answer": 4,
  "why": "사람이 들었다고 느끼려면 상대가 자기 말에 주의를 기울였다고 느껴야 하고, 이해했다고 느껴야 하며, 들었다는 사실을 겉으로 드러내야 한다고 말합니다.",
  "fixed": true
 },
@@ -232,13 +232,13 @@ QUIZ_DATA.items.push(
   "Patterns such as infinite scroll, autoplaying videos, or requiring an account just to make a purchase all interfere with the user’s control over their own experience. From a sustainability perspective, many of these patterns encourage overconsumption of data and attention. Infinite scroll keeps loading new content whether the user wants it or not, increasing data usage and device processing. Autoplay forces media to load and play even for people who may never watch it. These choices consume more energy on both the user’s device and the servers delivering the content. Take the decision by a popular music streaming platform to replace static album artwork with short video loops by default. This change significantly increases data usage and battery consumption, while the option to disable it is buried deep in the settings. As a result, most users consume more resources unless they actively search for a way to opt out. It is important to acknowledge that web design always nudges behavior in some way. Showing consequences and highlighting options are all forms of influence. The ethical line is not whether nudging exists, but whether it is transparent, reversible, and aligned with the user’s interests. In many cases, the most responsible approach is to make the lower‐impact option the default, while {{B}}. Defaults are powerful, and when chosen carefully, they can reduce environmental impact without removing user agency."
  ],
  "options": [
-  "its compatibility with phone cameras",
-  "a solution to the problem",
-  "a three-story fall",
-  "the last quarter",
-  "keeping alternatives clearly available"
+  "most every animal",
+  "keeping alternatives clearly available",
+  "the same prizes",
+  "most of human history",
+  "their particular mass and charge"
  ],
- "answer": 4,
+ "answer": 1,
  "why": "영향이 적은 선택을 기본값으로 두되 대안을 분명히 이용할 수 있게 유지하는 것이 가장 책임 있는 접근이라고 말합니다.",
  "fixed": true
 },
@@ -254,13 +254,13 @@ QUIZ_DATA.items.push(
   "The recognition of burnout as an occupational phenomenon by the WHO in 2019 marked an important moment in the discourse on workplace mental health. This designation reframes clinical assessment and organizational responsibility, shifting attention to systemic prevention. It invites employers to adopt structural interventions rather than relying solely on individual-level remedies. In practice, this means clinicians should collaborate with occupational health and leadership to address root causes. Individuals can help themselves recover from burnout by changing patterns that contribute to stress. It signaled a shift away from viewing burnout as a personal failing or a matter of individual resilience, toward understanding it as a structural issue {{B}}, leadership practices, and the broader socio-economic context of work. This reframing is essential, as it opens the door to systemic interventions and policy-level changes rather than placing the burden solely on individuals to cope or adapt."
  ],
  "options": [
-  "the belief that someday",
-  "the aging process",
-  "rooted in organizational culture",
-  "the common challenges we face",
-  "a fundamental unit of time"
+  "the corporate level has grown",
+  "a delicate and expensive instrument",
+  "those around the world",
+  "its compatibility with phone cameras",
+  "rooted in organizational culture"
  ],
- "answer": 2,
+ "answer": 4,
  "why": "번아웃을 개인의 실패가 아니라 조직 문화와 리더십, 노동의 사회경제적 맥락에 ‘뿌리 둔’ 구조적 문제로 이해하는 전환이 필요하다고 말합니다.",
  "fixed": true
 },
@@ -269,21 +269,21 @@ QUIZ_DATA.items.push(
  "cat": "mock9",
  "no": "13",
  "num": 13,
- "title": "9회 · 13번 · 내부고발자 보호",
+ "title": "9회 · 13번 · 시간의 사회적 구성",
  "type": "빈칸 추론",
  "instruction": "다음 글의 빈칸에 들어갈 말로 가장 적절한 것은?",
  "paragraphs": [
-  "In recent years, the number of illegal actions in particular at the corporate level has grown, or at least the number of cases that came to light, increased. Such misconduct has often only been exposed because brave informants have risked a great deal in order to put an end to it. Hence, it is no surprise that whistleblower protection has come into focus. If violations of law and order go undetected and unpunished for years because employees of a company fear to report illegal activities for fear of reprisals or consequences, it can have several negative effects. It can harm the company itself, but also third-parties, the economy in general, the general public, and even the rule of law could be affected. Protecting those who would assist in reducing unlawful or even criminal behaviour has two main functions: Protecting the individual’s actions as well as {{B}}. A well-balanced whistleblower protection may have positive effects on both of these."
+  "Sociologists argue that our perception and usage of time are not just basic properties of nature, like a clock ticking away in the background, nor are they simply psychological phenomena of individual experience. Instead, how we perceive and understand time is to a large degree shaped by tradition and cultural norms. Eviatar Zerubavel’s work, The Seven Day Circle: The History and Meaning of the Week, demonstrates how the week, a fundamental unit of time, is a social invention that varies across cultures, influencing how people structure their {{B}}. Why do we consider a nine-to-five job routine? Why don’t many of us work on the weekends? Why do we usually pay our bills at the end of the month? Why is the retirement age sixty-five? These numbers and patterns aren’t really dictated by nature or any essential human characteristic, but are rather social creations that we internalize and come to accept as “normal.”"
  ],
  "options": [
-  "the finest level of detail",
-  "protecting the public good",
-  "a way to opt out",
-  "a positive future",
-  "much closer to us"
+  "a similar job title",
+  "his technologies including the computer mouse",
+  "activities and rhythms of life",
+  "the surface of the earth",
+  "the microscopic structures of living organisms"
  ],
- "answer": 1,
- "why": "불법 행위를 줄이려는 사람을 보호하는 일은 개인의 신고 행위를 지키는 동시에 ‘공공의 이익’을 지키는 두 기능을 한다고 말합니다.",
+ "answer": 2,
+ "why": "주 7일이라는 시간 단위가 문화마다 다른 사회적 발명이며, 사람들이 활동을 구조화하고 삶의 리듬을 만드는 방식에 영향을 준다고 말합니다.",
  "fixed": true
 },
 {
@@ -297,17 +297,17 @@ QUIZ_DATA.items.push(
  "paragraphs": [
   "Subsidies, taxes, and regulations can all lead to power plants that pollute less by switching away from coal.",
   "<b>(A)</b> They prefer to receive money from the government rather than pay the costs themselves. But the “expansion” of their opportunity set through subsidies has to be matched by the contraction of the opportunity set of others.",
-  "<b>(B)</b> The electricity companies’ “freedom” is decreased at the expense of the ordinary individual, who must suffer from increased taxation to pay for the subsidy. Moreover, from the perspective of pure efficiency, the subsidy distorts the economy because the electricity company is not facing the full costs of what it does, even if it is successful in limiting emissions. Indeed, electricity prices may end up lower than they should be and electricity consumption higher, which will worsen global warming, even though the emissions per unit of electricity have been reduced.",
-  "<b>(C)</b> In all cases, profits can be higher from making the transition, even taking the related costs into account. The power plants prefer subsidies over regulations or taxes. The reason is obvious."
+  "<b>(B)</b> In all cases, profits can be higher from making the transition, even taking the related costs into account. The power plants prefer subsidies over regulations or taxes. The reason is obvious.",
+  "<b>(C)</b> The electricity companies’ “freedom” is decreased at the expense of the ordinary individual, who must suffer from increased taxation to pay for the subsidy. Moreover, from the perspective of pure efficiency, the subsidy distorts the economy because the electricity company is not facing the full costs of what it does, even if it is successful in limiting emissions. Indeed, electricity prices may end up lower than they should be and electricity consumption higher, which will worsen global warming, even though the emissions per unit of electricity have been reduced."
  ],
  "options": [
-  "A-B-C",
   "B-C-A",
-  "C-A-B",
   "B-A-C",
-  "C-B-A"
+  "C-A-B",
+  "C-B-A",
+  "A-B-C"
  ],
- "answer": 2,
+ "answer": 1,
  "why": "주어진 글은 보조금·세금·규제가 모두 석탄에서 벗어나게 한다고 한 뒤, (C)는 전력회사가 보조금을 선호하는 이유, (A)는 보조금이 다른 사람의 기회 집합을 줄인다는 점, (B)는 효율성 관점에서 경제가 왜곡되고 전력 소비가 늘어난다는 결론으로 이어집니다. 따라서 C-A-B입니다.",
  "fixed": true
 },
@@ -321,16 +321,16 @@ QUIZ_DATA.items.push(
  "instruction": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
  "paragraphs": [
   "When people are collaborating face to face they can easily see each other and the range of different communication cues being used, so the task space is a subset of the communication space.",
-  "<b>(A)</b> In this case, it is impossible to see many of the remote collaborator’s communication cues at the same time as looking at the task space. So, there is an artificial seam between the communication space and task space.",
-  "<b>(B)</b> This is the type of impact of remote communication technology that needs to be predicted through communication models.",
-  "<b>(C)</b> Ishii, a professor at the MIT Media Lab, describes this as seamless communication because there is no functional separation between the task and communication space. However, when people are working remotely, the task space is often separated from the communication space. For example, when video conferencing, people may have the face of their collaborator on one screen, while looking at a shared document on another."
+  "<b>(A)</b> Ishii, a professor at the MIT Media Lab, describes this as seamless communication because there is no functional separation between the task and communication space. However, when people are working remotely, the task space is often separated from the communication space. For example, when video conferencing, people may have the face of their collaborator on one screen, while looking at a shared document on another.",
+  "<b>(B)</b> In this case, it is impossible to see many of the remote collaborator’s communication cues at the same time as looking at the task space. So, there is an artificial seam between the communication space and task space.",
+  "<b>(C)</b> This is the type of impact of remote communication technology that needs to be predicted through communication models."
  ],
  "options": [
+  "B-C-A",
   "B-A-C",
   "A-B-C",
   "C-A-B",
-  "A-C-B",
-  "B-C-A"
+  "A-C-B"
  ],
  "answer": 2,
  "why": "주어진 글은 대면 협업에서 과업 공간이 의사소통 공간의 부분집합임을 말하고, (C)는 원격에서는 두 공간이 분리된다는 점, (A)는 화상회의에서 얼굴과 문서를 동시에 보기 어렵다는 예, (B)는 그 결과 인위적 이음새가 생기고 이를 모델로 예측해야 한다는 결론으로 이어집니다. 따라서 C-A-B입니다.",
@@ -341,21 +341,21 @@ QUIZ_DATA.items.push(
  "cat": "mock9",
  "no": "16",
  "num": 16,
- "title": "9회 · 16번 · 시간의 사회적 구성",
+ "title": "9회 · 16번 · 커리어 전환의 착각",
  "type": "글의 순서",
  "instruction": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
  "paragraphs": [
-  "Sociologists argue that our perception and usage of time are not just basic properties of nature, like a clock ticking away in the background, nor are they simply psychological phenomena of individual experience.",
-  "<b>(A)</b> Why don’t many of us work on the weekends? Why do we usually pay our bills at the end of the month?",
-  "<b>(B)</b> Why is the retirement age sixty-five? These numbers and patterns aren’t really dictated by nature or any essential human characteristic, but are rather social creations that we internalize and come to accept as “normal.”",
-  "<b>(C)</b> Instead, how we perceive and understand time is to a large degree shaped by tradition and cultural norms. Eviatar Zerubavel’s work, The Seven Day Circle: The History and Meaning of the Week, demonstrates how the week, a fundamental unit of time, is a social invention that varies across cultures, influencing how people structure their activities and rhythms of life. Why do we consider a nine-to-five job routine?"
+  "Among unsatisfied professionals, there’s a repeating theme — the belief that someday (a mysterious day in the future) things will miraculously change and they’ll stumble into the perfect job or career.",
+  "<b>(A)</b> Efforts like this make professionals feel like they are doing something, when really they’re just setting themselves up to take a new role and quickly become just as disenchanted as they were before. It’s like rearranging deck chairs on the Titanic.",
+  "<b>(B)</b> You’ve got to completely switch up your approach. If you keep playing the same game, you’ll win the same prizes.",
+  "<b>(C)</b> At the same time, they (typically) do little to meaningfully alter their current situation. They don’t like their job, so what do they do? They head to job boards and search for roles with a similar job title, hoping that the universe will sprinkle a bit of magic on their career if they just hit the refresh button in a different department or company."
  ],
  "options": [
   "C-A-B",
+  "A-B-C",
   "B-C-A",
-  "A-C-B",
   "B-A-C",
-  "A-B-C"
+  "C-B-A"
  ],
  "answer": 0,
  "why": "주어진 글은 시간 인식이 전통과 문화적 규범에 의해 형성된다고 주장하고, (C)는 주 7일이 사회적 발명임을 보여 주는 Zerubavel의 연구, (A)는 9시 출근·주말 휴무·월말 청구·65세 정년이라는 예, (B)는 이런 패턴이 자연이 아니라 사회적 창조물이라는 정리로 이어집니다. 따라서 C-A-B입니다.",
