@@ -235,18 +235,18 @@ QUIZ_DATA.items.push(
  "type": "어법·어휘 양자택일",
  "instruction": "다음 글의 빈칸 (1)~(6)에서 어법·어휘상 알맞은 것을 고르시오.",
  "paragraphs": [
-  "Dear Ms. Palmer, My name is Karen Whitfield, a marketing assistant in the marketing department. {{1}} to contribute more to the department, I would like to receive additional training {{2}} my skills. {{3}}, I noticed our department needs to better attract potential customers for our products online. For this reason, I’m requesting that the company cover part of my training cost. I have recently searched for training courses and found Smart Growth Training’s {{4}} that focuses on digital marketing strategies. It costs $1,600, and I {{5}} it would be {{6}}. I hope you will consider my request positively. Sincerely, Karen Whitfield"
+  "Dear Ms. Palmer, My name is Karen Whitfield, a marketing assistant in the marketing department. As part of my efforts {{1}}, I would like to receive additional training {{2}} my skills. {{3}}, I noticed our department needs to better attract potential customers for our products online. For this reason, I’m requesting that the company cover part of my training cost. I have recently searched for training courses and found Smart Growth Training’s {{4}} that focuses on digital marketing strategies. It costs $1,600, and I {{5}} it would be {{6}}. I hope you will consider my request positively. Sincerely, Karen Whitfield"
  ],
  "blanks": [
   {
    "n": 1,
    "opts": [
-    "As part of my effort",
-    "As part of my efforts"
+    "to contribute more for the department",
+    "to contribute more to the department"
    ],
    "answer": 1,
    "pos": 1,
-   "why": "여러 노력 중 ‘그 일부’라는 뜻이므로 복수 efforts가 자연스럽습니다."
+   "why": "‘~에 기여하다’는 contribute to이므로 contribute more to the department가 맞습니다. contribute for는 쓰지 않습니다."
   },
   {
    "n": 2,
@@ -292,11 +292,11 @@ QUIZ_DATA.items.push(
    "n": 6,
    "opts": [
     "helpful for my current work",
-    "helpful to my current work"
+    "helpful of my current work"
    ],
    "answer": 0,
    "pos": 0,
-   "why": "‘현재 업무에 도움이 되는’이라는 뜻으로 helpful for를 씁니다."
+   "why": "‘현재 업무에 도움이 되는’이라는 뜻으로 helpful for를 씁니다. helpful of는 쓰지 않습니다."
   }
  ]
 },
@@ -309,7 +309,7 @@ QUIZ_DATA.items.push(
  "type": "어법·어휘 양자택일",
  "instruction": "다음 글의 빈칸 (1)~(6)에서 어법·어휘상 알맞은 것을 고르시오.",
  "paragraphs": [
-  "It was the last day of school before summer vacation. {{1}} quizzes and assignments, I couldn’t wait to leave everything behind. Could {{2}}? I practically danced while cleaning out my locker, and nothing could ruin my mood. As I zipped up my backpack, ready to leave, my science teacher, Mr. Manta, called me aside. “Rafe,” he said, “you {{3}} your final lab report, despite {{4}} this past month.” The words hit me like cold water. He was right, but I totally forgot about it. “To make up for it, you {{5}} summer school,” he added. Instead of lazy mornings and endless free time, I’d be spending {{6}} at a lab table — the last thing I wanted to do with my precious summer."
+  "It was the last day of school before summer vacation. {{1}} quizzes and assignments, I couldn’t wait to leave everything behind. Could {{2}}? I practically danced while cleaning out my locker, and nothing could ruin my mood. As I zipped up my backpack, ready to leave, my science teacher, Mr. Manta, called me aside. “Rafe,” he said, “you haven’t turned in your final lab report, {{3}} this past month.” The words hit me like cold water. {{4}}, but I totally forgot about it. “To make up for it, you {{5}} summer school,” he added. Instead of lazy mornings and endless free time, I’d be spending {{6}} at a lab table — the last thing I wanted to do with my precious summer."
  ],
  "blanks": [
   {
@@ -325,32 +325,32 @@ QUIZ_DATA.items.push(
   {
    "n": 2,
    "opts": [
-    "something be sweeter",
+    "anything be more sweeter",
     "anything be sweeter"
    ],
    "answer": 1,
    "pos": 1,
-   "why": "의문문에서 ‘무언가 더 달콤할 수 있을까’라는 뜻으로 anything을 씁니다."
+   "why": "의문문에서 ‘더 달콤한 것이 있을까’라는 뜻으로 anything을 쓰며, sweeter가 이미 비교급이므로 more를 겹쳐 쓰지 않습니다."
   },
   {
    "n": 3,
    "opts": [
-    "haven’t turned in",
-    "didn't turn in"
+    "despite all my warnings",
+    "although all my warnings"
    ],
    "answer": 0,
    "pos": 0,
-   "why": "‘아직 제출하지 않았다’는 현재까지의 미완료 상태를 강조하므로 현재완료 haven't turned in이 맞습니다."
+   "why": "‘~에도 불구하고’라는 양보의 전치사는 despite이며 뒤에 명사구가 옵니다. although는 절을 이끄는 접속사라 명사구 all my warnings와 함께 쓸 수 없습니다."
   },
   {
    "n": 4,
    "opts": [
-    "every my warnings",
-    "all my warnings"
+    "He were right",
+    "He was right"
    ],
    "answer": 1,
    "pos": 1,
-   "why": "every는 한정사 my와 함께 쓸 수 없습니다. ‘나의 모든 경고’는 all my warnings입니다."
+   "why": "주어 He가 단수이므로 was가 맞습니다."
   },
   {
    "n": 5,
@@ -908,11 +908,11 @@ QUIZ_DATA.items.push(
    "n": 1,
    "opts": [
     "higher from making",
-    "higher by making"
+    "higher from make"
    ],
    "answer": 0,
    "pos": 0,
-   "why": "‘~함으로써 더 높아지다’라는 뜻으로 from을 씁니다."
+   "why": "전치사 from 뒤에는 동명사 making이 와야 합니다. higher from make는 전치사 뒤에 동사원형이 온 형태라 틀립니다."
   },
   {
    "n": 2,
@@ -1049,7 +1049,7 @@ QUIZ_DATA.items.push(
  "type": "어법·어휘 양자택일",
  "instruction": "다음 글의 빈칸 (1)~(6)에서 어법·어휘상 알맞은 것을 고르시오.",
  "paragraphs": [
-  "People, whether customers or otherwise, {{1}}. When someone calls customer service, asks to speak to a manager, or comes into your office with something on their mind, they want to feel like {{2}} to their concerns and going to address them. But for someone to feel heard, {{3}}. First, they have to feel like the other person paid attention to what they said. Second, they have to feel like the other person understood what they said. And third, the other person has to demonstrate that they listened. This last part {{4}}. Imagine talking to someone who {{5}}. They might have {{6}} we said. They might even have understood it completely. But without some sort of outward signal that indicates they listened, it’s impossible to know whether or not they actually did."
+  "People, whether customers or otherwise, {{1}}. When someone calls customer service, asks to speak to a manager, or comes into your office with something on their mind, they want to feel like {{2}} to their concerns and going to address them. But for someone to feel heard, {{3}}. First, they have to feel like the other person paid attention to what they said. Second, they have to feel like the other person understood what they said. And third, the other person has to demonstrate that they listened. {{4}} is key. Imagine talking to someone who {{5}}. They might have {{6}} we said. They might even have understood it completely. But without some sort of outward signal that indicates they listened, it’s impossible to know whether or not they actually did."
  ],
  "blanks": [
   {
@@ -1085,12 +1085,12 @@ QUIZ_DATA.items.push(
   {
    "n": 4,
    "opts": [
-    "is a key",
-    "is key"
+    "This last parts",
+    "This last part"
    ],
    "answer": 1,
    "pos": 1,
-   "why": "‘핵심이다’라는 뜻의 형용사 key는 관사 없이 보어로 씁니다."
+   "why": "‘이 마지막 부분’은 단수이므로 This last part가 맞습니다. parts는 복수라 This와 맞지 않습니다."
   },
   {
    "n": 5,
@@ -1197,7 +1197,7 @@ QUIZ_DATA.items.push(
  "type": "어법·어휘 양자택일",
  "instruction": "다음 글의 빈칸 (1)~(6)에서 어법·어휘상 알맞은 것을 고르시오.",
  "paragraphs": [
-  "No matter how you choose to delineate your evolutionary {{1}} — {{2}} cell phones — {{3}} that your model just needs to take as a given, such as the fact that new ideas emerge at particular times. Indeed, all models must make simplifying assumptions of this nature. When Wallace and Darwin presented {{4}} of biological evolution, there was little knowledge of how variation generation and inheritance worked. They just took as a given that {{5}} somehow. Even at the finest level of detail, we need simplifying assumptions. Physicists, for example, must take as a given {{6}} of fundamental particles. In a model of atomic bonds, physicists don’t attempt to explain why electrons have their particular mass and charge, they just accept the measured values and move on. The key point is that we can build useful models at one level of analysis without a complete accounting of what’s happening."
+  "No matter how you choose to delineate your evolutionary {{1}} — {{2}} cell phones — {{3}} that your model just needs to take as a given, such as the fact that new ideas emerge at particular times. Indeed, all models must make simplifying assumptions of this nature. When Wallace and Darwin presented {{4}} of biological evolution, there was little knowledge of how variation generation and inheritance worked. They just took as a given that {{5}} somehow. Even at the finest level of detail, we need simplifying assumptions. Physicists, for example, must take as a given the mass and charge of {{6}}. In a model of atomic bonds, physicists don’t attempt to explain why electrons have their particular mass and charge, they just accept the measured values and move on. The key point is that we can build useful models at one level of analysis without a complete accounting of what’s happening."
  ],
  "blanks": [
   {
@@ -1253,12 +1253,12 @@ QUIZ_DATA.items.push(
   {
    "n": 6,
    "opts": [
-    "the mass and charges",
-    "the mass and charge"
+    "fundamental particle",
+    "fundamental particles"
    ],
    "answer": 1,
    "pos": 1,
-   "why": "‘질량과 전하’라는 하나의 물리량 쌍은 단수 charge로 씁니다."
+   "why": "‘기본 입자들’은 복수이므로 fundamental particles가 맞습니다. particle은 단수라 복수의 의미를 담지 못합니다."
   }
  ]
 },
@@ -1567,7 +1567,7 @@ QUIZ_DATA.items.push(
  "type": "어법·어휘 양자택일",
  "instruction": "다음 글의 빈칸 (1)~(6)에서 어법·어휘상 알맞은 것을 고르시오.",
  "paragraphs": [
-  "{{1}} on the Earth’s surface experiences constant air pressure equal to 16-18 tons per square meter of its body surface. However, this pressure is not felt because external pressure is balanced by internal {{2}} and air cavities of the body. During dives, in addition to atmospheric pressure, the pressure of the water also acts on the human body. When submerged underwater, to avoid feeling the pressure of the surrounding environment, it is necessary to maintain the condition of equal external and internal pressure. To achieve this, air or a breathing mixture is {{3}} under pressure equal to the pressure applied by the surrounding water. {{4}} proportionally with depth. It increases by 1 bar {{5}}. It follows that a diver at a depth of 10 meters experiences a pressure of 2 bar, and to stabilize pressure, the supply of a breathing mixture under a pressure of {{6}} is required."
+  "{{1}} on the Earth’s surface experiences constant air pressure equal to 16-18 tons per square meter of its body surface. However, this pressure is not felt because external pressure is balanced by internal {{2}} and air cavities of the body. During dives, in addition to atmospheric pressure, the pressure of the water also acts on the human body. When submerged underwater, to avoid feeling the pressure of the surrounding environment, it is necessary to maintain the condition of equal external and internal pressure. To achieve this, air or a breathing mixture is {{3}} under pressure equal to the pressure applied by the surrounding water. Water pressure increases proportionally with depth. It increases by 1 bar {{4}}. It follows that {{5}} experiences a pressure of 2 bar, and to stabilize pressure, the supply of a breathing mixture under a pressure of {{6}} is required."
  ],
  "blanks": [
   {
@@ -1603,22 +1603,22 @@ QUIZ_DATA.items.push(
   {
    "n": 4,
    "opts": [
-    "Water pressure increases",
-    "The water pressure increases"
+    "for every 10 meters",
+    "for every 10 meter"
    ],
    "answer": 0,
    "pos": 0,
-   "why": "일반적인 수압의 원리를 말하므로 관사 없이 Water pressure로 씁니다."
+   "why": "10 뒤에는 복수 meters를 씁니다."
   },
   {
    "n": 5,
    "opts": [
-    "for every 10 meter",
-    "for every 10 meters"
+    "the diver at a depth of 10 meters",
+    "a diver at a depth of 10 meters"
    ],
    "answer": 1,
    "pos": 1,
-   "why": "10 뒤에는 복수 meters를 씁니다."
+   "why": "‘수심 10미터의 잠수부’를 처음 언급하므로 부정관사 a가 맞습니다."
   },
   {
    "n": 6,

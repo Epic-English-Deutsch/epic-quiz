@@ -133,12 +133,12 @@ QUIZ_DATA.items.push(
   {
    "n": 5,
    "opts": [
-    "is positioned facing",
+    "is positioned to facing",
     "is positioned to face"
    ],
    "answer": 1,
    "pos": 1,
-   "why": "‘~을 향하도록 배치되다’는 be positioned to do 구문입니다."
+   "why": "‘~을 향하도록 배치되다’는 be positioned to do 구문이므로 to face가 맞습니다. to facing은 to 뒤에 동명사가 온 형태라 틀립니다."
   },
   {
    "n": 6,
@@ -235,7 +235,7 @@ QUIZ_DATA.items.push(
  "type": "어법·어휘 양자택일",
  "instruction": "다음 글의 빈칸 (1)~(6)에서 어법·어휘상 알맞은 것을 고르시오.",
  "paragraphs": [
-  "Dear Ms. Palmer, My name is Karen Whitfield, a marketing assistant in the marketing department. As part of my efforts to {{1}}, I would like to receive additional training to further develop {{2}}. Over the last quarter, I {{3}} {{4}} potential customers for our products online. For this reason, I’m requesting that the company cover part of my training cost. I {{5}} for training courses and found Smart Growth Training’s two-week course that focuses on {{6}}. It costs $1,600, and I strongly believe it would be helpful for my current work. I hope you will consider my request positively. Sincerely, Karen Whitfield"
+  "Dear Ms. Palmer, My name is Karen Whitfield, a marketing assistant in the marketing department. As part of my efforts to {{1}}, I would like to receive additional training to further develop {{2}}. Over the last quarter, I noticed our department needs {{3}} potential customers for our products online. For this reason, I’m requesting that the company cover part of my training cost. I {{4}} for training courses and found Smart Growth Training’s two-week course that focuses on {{5}}. It costs $1,600, and I strongly believe it would be helpful for my current work. I hope you will consider {{6}}. Sincerely, Karen Whitfield"
  ],
  "blanks": [
   {
@@ -261,42 +261,42 @@ QUIZ_DATA.items.push(
   {
    "n": 3,
    "opts": [
-    "noticed our department needed",
-    "noticed our department needs"
+    "to better attracting",
+    "to better attract"
    ],
    "answer": 1,
    "pos": 1,
-   "why": "편지를 쓰는 현재에도 유효한 부서의 필요를 말하므로 현재형 needs가 맞습니다."
+   "why": "need to do 구문 뒤에 부사 better와 동사원형 attract가 이어져야 합니다."
   },
   {
    "n": 4,
    "opts": [
-    "to better attract",
-    "to better attracting"
+    "have recently searched",
+    "had recently searched"
    ],
    "answer": 0,
    "pos": 0,
-   "why": "need to do 구문 뒤에 부사 better와 동사원형 attract가 이어져야 합니다."
+   "why": "현재까지의 경험을 말하고 있으므로 현재완료 have searched가 맞습니다. 과거완료는 과거의 한 시점보다 앞선 일을 나타낼 때 씁니다."
   },
   {
    "n": 5,
    "opts": [
-    "had recently searched",
-    "have recently searched"
+    "digitally marketing strategies",
+    "digital marketing strategies"
    ],
    "answer": 1,
    "pos": 1,
-   "why": "현재까지의 경험을 말하고 있으므로 현재완료 have searched가 맞습니다. 과거완료는 과거의 한 시점보다 앞선 일을 나타낼 때 씁니다."
+   "why": "marketing strategies를 꾸미는 형용사 자리이므로 digital이 맞습니다."
   },
   {
    "n": 6,
    "opts": [
-    "digital marketing strategies",
-    "digitally marketing strategies"
+    "my request positively",
+    "my request positive"
    ],
    "answer": 0,
    "pos": 0,
-   "why": "marketing strategies를 꾸미는 형용사 자리이므로 digital이 맞습니다."
+   "why": "동사 consider의 목적격 보어로 ‘긍정적으로’라는 부사가 필요하므로 positively가 맞습니다. positive는 형용사라 request를 꾸미는 부사 자리에 올 수 없습니다."
   }
  ]
 },
@@ -568,11 +568,11 @@ QUIZ_DATA.items.push(
    "n": 4,
    "opts": [
     "how people structure",
-    "how people structured"
+    "how people structures"
    ],
    "answer": 0,
    "pos": 0,
-   "why": "일반적인 현재의 습관을 말하므로 현재형 structure가 맞습니다."
+   "why": "주어 people이 복수이므로 동사는 structure가 맞습니다. structures는 3인칭 단수형이라 주어와 맞지 않습니다."
   },
   {
    "n": 5,
@@ -736,11 +736,11 @@ QUIZ_DATA.items.push(
    "n": 6,
    "opts": [
     "a necessity to act",
-    "a necessity of acting"
+    "a necessity to acting"
    ],
    "answer": 0,
    "pos": 0,
-   "why": "‘행동해야 할 필요’라는 뜻으로 to부정사가 necessity를 수식합니다."
+   "why": "‘행동해야 할 필요’라는 뜻으로 to부정사가 necessity를 수식하므로 a necessity to act가 맞습니다. to acting은 to 뒤에 동명사가 온 형태라 틀립니다."
   }
  ]
 },
@@ -1076,11 +1076,11 @@ QUIZ_DATA.items.push(
    "n": 3,
    "opts": [
     "demonstrate that they listened",
-    "demonstrate that they listen"
+    "demonstrate that they listening"
    ],
    "answer": 0,
    "pos": 0,
-   "why": "이미 들은 과거의 일을 증명하는 것이므로 listened가 맞습니다."
+   "why": "demonstrate that절의 주어 they가 복수이고 ‘들은’ 과거의 일이므로 they listened가 맞습니다. they listening은 절의 동사가 없는 형태라 틀립니다."
   },
   {
    "n": 4,
@@ -1297,12 +1297,12 @@ QUIZ_DATA.items.push(
   {
    "n": 3,
    "opts": [
-    "systematic prevention",
+    "system prevention",
     "systemic prevention"
    ],
    "answer": 1,
    "pos": 1,
-   "why": "‘체계(구조)적 예방’이라는 뜻으로 systemic이 맞습니다. systematic은 ‘방법론적으로 체계적인’이라는 뜻입니다."
+   "why": "‘체계(구조)적 예방’이라는 뜻으로 systemic prevention이 맞습니다. system prevention은 명사+명사로 이 뜻을 나타내지 못합니다."
   },
   {
    "n": 4,
@@ -1328,11 +1328,11 @@ QUIZ_DATA.items.push(
    "n": 6,
    "opts": [
     "a matter of individual resilience",
-    "a matter for individual resilience"
+    "a matter of individual resilient"
    ],
    "answer": 0,
    "pos": 0,
-   "why": "‘~의 문제’라는 뜻의 관용 표현은 a matter of입니다."
+   "why": "‘개인의 회복력’이라는 명사구가 필요하므로 resilient이 아니라 명사 resilience가 와야 합니다."
   }
  ]
 },
@@ -1345,7 +1345,7 @@ QUIZ_DATA.items.push(
  "type": "어법·어휘 양자택일",
  "instruction": "다음 글의 빈칸 (1)~(6)에서 어법·어휘상 알맞은 것을 고르시오.",
  "paragraphs": [
-  "{{1}} begins with some kind of motion, something that disturbs molecules in air, water, steel, wood, or other medium. Isaac Newton noted that light waves are colorless; {{2}} only occurs in the brain of a living organism. The same is true of sound. {{3}} of sound begins at our eardrums — before it hits our eardrums, it is nothing more than the disturbance of molecules. {{4}} that disturbance with gauges and instruments, but until it hits a brain, it is not sound. You may have heard the old philosophical riddle, “If a tree falls in the forest and no one is {{5}}, does it make a sound?” No, because sound is a psychological concept, a product of brains. That tree will disturb molecules and make a mess, but if no creature hears it, {{6}}, it has not made sound."
+  "{{1}} begins with some kind of motion, something that disturbs molecules in air, water, steel, wood, or other medium. Isaac Newton noted that light waves are colorless; the perception of color {{2}} in the brain of a living organism. The same is true of sound. {{3}} of sound begins at our eardrums — before it hits our eardrums, it is nothing more than the disturbance of molecules. {{4}} that disturbance with gauges and instruments, but until it hits a brain, it is not sound. You may have heard the old philosophical riddle, “If a tree falls in the forest and no one is {{5}}, does it make a sound?” No, because sound is a psychological concept, a product of brains. That tree will disturb molecules and make a mess, but if no creature hears it, {{6}}, it has not made sound."
  ],
  "blanks": [
   {
@@ -1361,12 +1361,12 @@ QUIZ_DATA.items.push(
   {
    "n": 2,
    "opts": [
-    "the perception of colors",
-    "the perception of color"
+    "only occur",
+    "only occurs"
    ],
    "answer": 1,
    "pos": 1,
-   "why": "빛의 색을 지각하는 일반적 개념이므로 단수 color가 맞습니다."
+   "why": "주어 the perception of color가 단수이므로 동사는 occurs가 맞습니다. occur는 복수 주어와 함께 씁니다."
   },
   {
    "n": 3,
@@ -1529,12 +1529,12 @@ QUIZ_DATA.items.push(
   {
    "n": 4,
    "opts": [
-    "the repeated versus non-repeating statements",
+    "the repeated versus not-repeated statements",
     "the repeated versus non-repeated statements"
    ],
    "answer": 1,
    "pos": 1,
-   "why": "‘반복된 것 대 반복되지 않은 것’이라는 대조이므로 non-repeated가 맞습니다."
+   "why": "‘반복된 것 대 반복되지 않은 것’이라는 대조이므로 not-repeated가 아니라 non-repeated가 맞습니다."
   },
   {
    "n": 5,
@@ -1715,7 +1715,7 @@ QUIZ_DATA.items.push(
  "type": "어법·어휘 양자택일",
  "instruction": "다음 글의 빈칸 (1)~(6)에서 어법·어휘상 알맞은 것을 고르시오.",
  "paragraphs": [
-  "Patterns such as {{1}}, autoplaying videos, or requiring an account just to make a purchase all interfere with the user’s control over their own experience. From a sustainability perspective, many of these patterns encourage overconsumption of data and attention. Infinite scroll keeps loading new content {{2}} it or not, increasing data usage and device processing. Autoplay forces media to load and play even for people who may never watch it. These choices consume more energy on both the user’s device and {{3}} the content. Take {{4}} music streaming platform to replace static album artwork with short video loops by default. This change significantly increases data usage and battery consumption, while the option {{5}} is buried deep in the settings. As a result, most users consume more resources unless they {{6}} for a way to opt out. It is important to acknowledge that web design always nudges behavior in some way. Showing consequences and highlighting options are all forms of influence. The ethical line is not whether nudging exists, but whether it is transparent, reversible, and aligned with the user’s interests. In many cases, the most responsible approach is to make the lower‐impact option the default, while keeping alternatives clearly available. Defaults are powerful, and when chosen carefully, they can reduce environmental impact without removing user agency."
+  "Patterns such as {{1}}, autoplaying videos, or requiring an account just to make a purchase all interfere with the user’s control over their own experience. From a sustainability perspective, many of these patterns encourage overconsumption of data and attention. Infinite scroll keeps loading new content {{2}} it or not, increasing data usage and device processing. Autoplay forces media to load and play even for people who may never watch it. These choices consume more energy on both the user’s device and {{3}} the content. Take the decision by {{4}} to replace static album artwork with short video loops by default. This change significantly increases data usage and battery consumption, while the option {{5}} is buried deep in the settings. As a result, most users consume more resources unless they {{6}} for a way to opt out. It is important to acknowledge that web design always nudges behavior in some way. Showing consequences and highlighting options are all forms of influence. The ethical line is not whether nudging exists, but whether it is transparent, reversible, and aligned with the user’s interests. In many cases, the most responsible approach is to make the lower‐impact option the default, while keeping alternatives clearly available. Defaults are powerful, and when chosen carefully, they can reduce environmental impact without removing user agency."
  ],
  "blanks": [
   {
@@ -1751,12 +1751,12 @@ QUIZ_DATA.items.push(
   {
    "n": 4,
    "opts": [
-    "the decision by a popular",
-    "the decision of a popular"
+    "a popular music streaming platform",
+    "a popularly music streaming platform"
    ],
    "answer": 0,
    "pos": 0,
-   "why": "‘어떤 업체가 내린 결정’이라는 행위의 주체는 by로 나타냅니다."
+   "why": "platform을 꾸미는 형용사 자리이므로 popular가 맞습니다. popularly는 부사라 명사를 수식하지 못합니다."
   },
   {
    "n": 5,

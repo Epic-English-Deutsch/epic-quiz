@@ -87,18 +87,18 @@ QUIZ_DATA.items.push(
  "type": "어법·어휘 양자택일",
  "instruction": "다음 글의 빈칸 (1)~(6)에서 어법·어휘상 알맞은 것을 고르시오.",
  "paragraphs": [
-  "Nowadays, it is easy to get ice by simply opening the refrigerator, but ice was extremely scarce in the past. {{1}} ice, people used Seokbinggo, {{2}} designed to keep ice from melting for a long period. {{3}} still some Seokbinggos remaining in South Korea.\n\nThere were {{4}} used in the design and construction of Seokbinggo. Around half of each Seokbinggo was constructed below {{5}}, making it possible to maintain a lower temperature. Moreover, the entrance of Seokbinggo is positioned to face the wind, allowing {{6}} to enter. In the past, Seokbinggo improved the lives of many people thanks to the implementation of basic scientific principles."
+  "Nowadays, it is easy to get ice by simply opening the refrigerator, but ice was extremely scarce in the past. {{1}} ice, people used Seokbinggo, {{2}} designed to keep ice from melting for a long period. {{3}} still some Seokbinggos remaining in South Korea.\n\nThere were {{4}} used in the design and construction of Seokbinggo. Around half of each Seokbinggo was constructed below {{5}}, making it possible to maintain a lower temperature. Moreover, the entrance of Seokbinggo is positioned to face the wind, allowing the natural air current to enter. {{6}}, Seokbinggo improved the lives of many people thanks to the implementation of basic scientific principles."
  ],
  "blanks": [
   {
    "n": 1,
    "opts": [
-    "Storing",
+    "For store",
     "To store"
    ],
    "answer": 1,
    "pos": 1,
-   "why": "문장 첫머리에서 ‘얼음을 저장하기 위해’라는 목적을 나타내므로 to부정사 To store가 맞습니다. Storing은 목적의 뜻을 살리지 못합니다."
+   "why": "문장 첫머리에서 ‘얼음을 저장하기 위해’라는 목적을 나타내므로 to부정사 To store가 맞습니다. For store는 전치사 for 뒤에 동사원형이 온 형태라 틀립니다."
   },
   {
    "n": 2,
@@ -143,12 +143,12 @@ QUIZ_DATA.items.push(
   {
    "n": 6,
    "opts": [
-    "the natural air current",
-    "the natural air currents"
+    "In the past",
+    "In past"
    ],
    "answer": 0,
    "pos": 0,
-   "why": "석빙고 입구로 들어오는 하나의 자연 기류를 가리키므로 단수 the natural air current가 맞습니다."
+   "why": "‘과거에는’이라는 뜻의 부사구는 In the past입니다. past 앞에는 정관사 the가 필요하므로 In past는 틀립니다."
   }
  ]
 },
@@ -901,7 +901,7 @@ QUIZ_DATA.items.push(
  "type": "어법·어휘 양자택일",
  "instruction": "다음 글의 빈칸 (1)~(6)에서 어법·어휘상 알맞은 것을 고르시오.",
  "paragraphs": [
-  "Subsidies, taxes, and regulations {{1}} to power plants that {{2}} by switching away from coal. {{3}}, profits can be higher from making the transition, even taking the related costs {{4}}. The power plants {{5}} regulations or taxes. The reason is obvious. They prefer to receive money from the government rather than pay the costs themselves. But the “expansion” of their opportunity set {{6}} has to be matched by the contraction of the opportunity set of others. The electricity companies’ “freedom” is decreased at the expense of the ordinary individual, who must suffer from increased taxation to pay for the subsidy. Moreover, from the perspective of pure efficiency, the subsidy distorts the economy because the electricity company is not facing the full costs of what it does, even if it is successful in limiting emissions. Indeed, electricity prices may end up lower than they should be and electricity consumption higher, which will worsen global warming, even though the emissions per unit of electricity have been reduced."
+  "Subsidies, taxes, and regulations {{1}} to power plants that {{2}} by switching away from coal. {{3}}, profits can be higher from making the transition, even taking the related costs {{4}}. The power plants {{5}} regulations or taxes. The reason is obvious. They prefer to receive money from the government rather than pay the costs themselves. But the {{6}} through subsidies has to be matched by the contraction of the opportunity set of others. The electricity companies’ “freedom” is decreased at the expense of the ordinary individual, who must suffer from increased taxation to pay for the subsidy. Moreover, from the perspective of pure efficiency, the subsidy distorts the economy because the electricity company is not facing the full costs of what it does, even if it is successful in limiting emissions. Indeed, electricity prices may end up lower than they should be and electricity consumption higher, which will worsen global warming, even though the emissions per unit of electricity have been reduced."
  ],
  "blanks": [
   {
@@ -957,12 +957,12 @@ QUIZ_DATA.items.push(
   {
    "n": 6,
    "opts": [
-    "by subsidies",
-    "through subsidies"
+    "expand of their opportunity set",
+    "“expansion” of their opportunity set"
    ],
    "answer": 1,
    "pos": 1,
-   "why": "‘보조금을 통해서’라는 수단의 뜻으로 through가 맞습니다. by subsidies는 수단의 주체처럼 읽혀 어색합니다."
+   "why": "‘그들의 기회 집합의 확장’이라는 뜻이므로 전치사 of 앞에 명사 expansion이 와야 합니다. expand는 동사라 of 앞에 올 수 없습니다."
   }
  ]
 },
@@ -1345,7 +1345,7 @@ QUIZ_DATA.items.push(
  "type": "어법·어휘 양자택일",
  "instruction": "다음 글의 빈칸 (1)~(6)에서 어법·어휘상 알맞은 것을 고르시오.",
  "paragraphs": [
-  "All sound begins with some kind of motion, something that disturbs molecules in air, water, steel, wood, or other medium. Isaac {{1}} light waves are colorless; the perception of color only occurs in the brain of {{2}}. The same is true of sound. Thus perception of sound begins at our eardrums — before it hits our eardrums, it is nothing more than {{3}}. We can measure that disturbance {{4}}, but until it hits a brain, it is not sound. {{5}} the old philosophical riddle, “If a tree falls in the forest and {{6}} to hear it, does it make a sound?” No, because sound is a psychological concept, a product of brains. That tree will disturb molecules and make a mess, but if no creature hears it, no bird, fox, or human, it has not made sound."
+  "All sound begins with some kind of motion, something that disturbs molecules in air, water, steel, wood, or other medium. Isaac {{1}} light waves are colorless; the perception of color only occurs in the brain of {{2}}. The same is true of sound. Thus perception of sound begins at our eardrums — before it hits our eardrums, it is nothing more than {{3}}. We {{4}} with gauges and instruments, but until it hits a brain, it is not sound. {{5}} the old philosophical riddle, “If a tree falls in the forest and {{6}} to hear it, does it make a sound?” No, because sound is a psychological concept, a product of brains. That tree will disturb molecules and make a mess, but if no creature hears it, no bird, fox, or human, it has not made sound."
  ],
  "blanks": [
   {
@@ -1381,12 +1381,12 @@ QUIZ_DATA.items.push(
   {
    "n": 4,
    "opts": [
-    "by gauges and instruments",
-    "with gauges and instruments"
+    "can measuring that disturbance",
+    "can measure that disturbance"
    ],
    "answer": 1,
    "pos": 1,
-   "why": "도구를 ‘가지고’ 측정한다는 뜻으로 with가 맞습니다. by는 방법·수단을 나타내지만 도구 앞에는 with를 씁니다."
+   "why": "조동사 can 뒤에는 동사원형이 오므로 measure가 맞습니다. can measuring은 조동사 뒤에 분사가 온 형태라 틀립니다."
   },
   {
    "n": 5,
