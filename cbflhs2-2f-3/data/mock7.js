@@ -43,7 +43,7 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "말과 비언어 신호가 어긋날 때 사람들은 비언어 신호를 더 신뢰하므로, 언어로 상대를 움직이려는 시도는 몸짓이 말과 맞지 않으면 실패하기 쉽다."
 ],
 "answer": 4,
-"why": "글은 비언어 신호가 언어보다 우세하고, 두 신호가 어긋나는 상황에서 그 우위가 두드러지며, 사람들이 비언어 메시지를 더 신뢰하기 때문에 말로 상대를 조종하려는 시도는 몸짓이 말과 맞지 않으면 실패한다고 말한다. ①은 광고 활용이라는 본문에 없는 내용이고, ②은 감정 상태를 우선한다는 언급이 없다. ③은 본문 예시(동료의 미소)를 잘못 해석한 것이고, ④은 언어를 다듬으면 영향력을 줄일 수 있다는 것으로 본문의 결론과 반대다.",
+"why": "글은 비언어 신호가 언어보다 우세하고, 두 신호가 어긋나는 상황에서 그 우위가 두드러지며, 사람들이 비언어 메시지를 더 신뢰하기 때문에 말로 상대를 조종하려는 시도는 몸짓이 말과 맞지 않으면 실패한다고 말한다. ①은 광고 활용이라는 본문에 없는 내용이고, ②는 감정 상태를 우선한다는 언급이 없다. ③은 본문 예시(동료의 미소)를 잘못 해석한 것이고, ④는 언어를 다듬으면 영향력을 줄일 수 있다는 것으로 본문의 결론과 반대다.",
 "fixed": true
 },
 {
@@ -66,7 +66,7 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "자동화된 기본 설정은 인간 설계의 결함이 아니라, 의식적 판단만으로는 감당할 수 없는 복잡한 삶을 가능하게 하는 핵심 장치다."
 ],
 "answer": 4,
-"why": "글은 80년을 사는 사람의 행동 대부분이 수십 년 전에 정해진 기본 설정에 따라 자동으로 돌아간다고 말한 뒤, 그것이 공학의 승리이며 의식적 판단은 한평생을 실시간으로 운영하기에 너무 느리고 비용이 크다고 설명한다. 마지막에 ‘기본값은 설계의 결함이 아니라 복잡한 삶을 가능하게 하는 중심 특징’이라고 정리하므로 요지는 ⑤이다. ②은 자동화를 부정하는 쪽이라 본문과 반대이고, ①와 ④은 본문에 없는 내용이다.",
+"why": "글은 80년을 사는 사람의 행동 대부분이 수십 년 전에 정해진 기본 설정에 따라 자동으로 돌아간다고 말한 뒤, 그것이 공학의 승리이며 의식적 판단은 한평생을 실시간으로 운영하기에 너무 느리고 비용이 크다고 설명한다. 마지막에 ‘기본값은 설계의 결함이 아니라 복잡한 삶을 가능하게 하는 중심 특징’이라고 정리하므로 요지는 ⑤이다. ②는 자동화를 부정하는 쪽이라 본문과 반대이고, ①과 ④는 본문에 없는 내용이다.",
 "fixed": true
 },
 {
@@ -127,7 +127,7 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "paragraphs": [
 "Social media has altered business, politics, and friendships, making going viral a household term. The global financial industry links every bank and countless households in every country, making us vulnerable to human error taking place on the other side of the world.",
 "As Columbia University strategy professor Rita McGrath explains, years ago most of our institutions were separate and thereby buffered from the effects of errors outside their walls. That is no longer the case. The digitization of massive amounts of information has continued to grow enormously as the cost of computing power has decreased. The development of smart systems that communicate autonomously gave rise to an infinite variety of potential breakdowns. This interdependence is a breeding ground for complex failure.",
-"As Rita puts it, when “things that used to be kept separate bump up against each other, it becomes far more difficult to predict what’s going to happen next.” Thus, information technology creates new vulnerabilities because interconnectedness instantly spreads the impact of small failures."
+"As Rita puts it, when “things that used to be kept separate bump up against each other, it becomes far more difficult to predict what’s going to happen next.” Information technology creates new vulnerabilities because interconnectedness instantly spreads the impact of small failures."
 ],
 "options": [
 "금융 산업은 다른 산업보다 위험에 취약하므로 제도적 분리를 되살려야 한다.",
@@ -137,7 +137,7 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "스마트 시스템이 자율적으로 소통하면 인간의 실수가 줄어들고 결과를 예측하기 쉬워진다."
 ],
 "answer": 2,
-"why": "글은 과거에는 제도들이 분리되어 외부의 오류로부터 완충되었으나, 정보의 디지털화와 자율적으로 소통하는 스마트 시스템의 발전으로 상호 의존이 커졌고, 이런 상호 연결이 ‘복합적 실패의 온상’이 되었다고 말한다. 마지막 문장도 정보 기술이 작은 실패의 여파를 즉시 퍼뜨려 새로운 취약성을 만든다고 정리한다. ④은 분리가 강화되었다고 했으니 반대이고, ⑤은 예측이 쉬워진다고 했으니 본문과 어긋난다.",
+"why": "글은 과거에는 제도들이 분리되어 외부의 오류로부터 완충되었으나, 정보의 디지털화와 자율적으로 소통하는 스마트 시스템의 발전으로 상호 의존이 커졌고, 이런 상호 연결이 ‘복합적 실패의 온상’이 되었다고 말한다. 마지막 문장도 정보 기술이 작은 실패의 여파를 즉시 퍼뜨려 새로운 취약성을 만든다고 정리한다. ④는 분리가 강화되었다고 했으니 반대이고, ⑤는 예측이 쉬워진다고 했으니 본문과 어긋난다.",
 "fixed": true
 },
 {
@@ -161,7 +161,7 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "페니실린은 1928년 플레밍이 발견했고, 그는 그 공로로 훗날 노벨상을 받았다."
 ],
 "answer": 4,
-"why": "1928년 플레밍의 페니실린 발견과 그에 따른 노벨상 수상이 본문에 그대로 나온다. ①은 우두 바이러스가 인간에게 무해하다고 했으므로 반대이고, ②은 백신이 세균성·바이러스성 질환 모두의 부담을 줄였다고 했으니 틀리다. ③의 콜레라·말라리아는 통제와 위생 관리로 부담이 줄어든 사례이지 박멸된 것이 아니며, ④은 치명적 바이러스 질환이 ‘만성적이고 관리 가능한 질환’으로 바뀌었다고 했으므로 완치·급성이라는 진술은 틀리다.",
+"why": "1928년 플레밍의 페니실린 발견과 그에 따른 노벨상 수상이 본문에 그대로 나온다. ①은 우두 바이러스가 인간에게 무해하다고 했으므로 반대이고, ②는 백신이 세균성·바이러스성 질환 모두의 부담을 줄였다고 했으니 틀리다. ③의 콜레라·말라리아는 통제와 위생 관리로 부담이 줄어든 사례이지 박멸된 것이 아니며, ④는 치명적 바이러스 질환이 ‘만성적이고 관리 가능한 질환’으로 바뀌었다고 했으므로 완치·급성이라는 진술은 틀리다.",
 "fixed": true
 },
 {
@@ -270,7 +270,7 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "instruction": "다음 글의 제목으로 가장 적절한 것은?",
 "paragraphs": [
 "Dolphins’ brains have evolved specialized areas dedicated to echolocation, allowing them to process acoustic information more quickly and with less energy. One key adaptation is the structure of the dolphin’s auditory pathway. The signals from the ears are rapidly transmitted to the auditory cortex, the brain region responsible for processing sound.",
-"However, unlike many other mammals, dolphins have a highly specialized auditory cortex with distinct areas dedicated to processing different aspects of echolocation signals. Some areas may be responsible for analyzing the timing of echoes, while others focus on the frequency content or the intensity of the sound. This specialization allows the dolphin’s brain to process echo information in parallel, rather than sequentially. Imagine a factory assembly line, where different workers are responsible for different tasks. By dividing the work among specialized areas, the brain can process information much faster and more efficiently. This parallel processing amplifies the cognitive load associated with echolocation, allowing dolphins to react quickly to changes in their environment."
+"However, unlike many other mammals, dolphins have a highly specialized auditory cortex with distinct areas dedicated to processing different aspects of echolocation signals. Some areas may be responsible for analyzing the timing of echoes, while others focus on the frequency content or the intensity of the sound. This specialization allows the dolphin’s brain to process echo information in parallel, rather than sequentially. Imagine a factory assembly line, where different workers are responsible for different tasks. By dividing the work among specialized areas, the brain can process information much faster and more efficiently. This parallel processing reduces the cognitive load associated with echolocation, allowing dolphins to react quickly to changes in their environment."
 ],
 "options": [
 "Dolphin Communication: More Than Just Clicks and Whistles",
@@ -280,7 +280,7 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "How Factory Assembly Lines Inspired Marine Biology"
 ],
 "answer": 1,
-"why": "글은 돌고래의 청각 피질이 음향 정보를 병렬로 처리하도록 특화되어 있어, 반향 위치 파악 정보를 더 빠르고 효율적으로 다룰 수 있다는 내용이다. 따라서 ‘돌고래가 소리를 병렬로 처리하는 방식’을 담은 ②이 제목으로 가장 적절하다. ③은 수면, ④은 탁한 물에서의 한계, ⑤은 공장 조립 라인 자체가 주제인 것처럼 오해하게 하고, ①은 의사소통 수단이라는 본문에 없는 내용이다. (참고로 본문 마지막 문장의 amplifies는 reduces의 뜻으로 읽어야 하는 오류가 원문에 있으나, 제목을 고르는 데는 영향이 없다.)",
+"why": "글은 돌고래의 청각 피질이 음향 정보를 병렬로 처리하도록 특화되어 있어, 반향 위치 파악 정보를 더 빠르고 효율적으로 다룰 수 있다는 내용이다. 따라서 ‘돌고래가 소리를 병렬로 처리하는 방식’을 담은 ②가 제목으로 가장 적절하다. ③은 수면, ④는 탁한 물에서의 한계, ⑤는 공장 조립 라인 자체가 주제인 것처럼 오해하게 하고, ①은 의사소통 수단이라는 본문에 없는 내용이다.",
 "fixed": true
 },
 {
@@ -293,17 +293,17 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "instruction": "다음 글의 빈칸에 들어갈 말로 가장 적절한 것은?",
 "paragraphs": [
 "It is crucial to recognize that boredom can give rise to harmful emotions such as depression, despair, and irritation if not adequately addressed. When we believe that the only way to be happy is by searching for fun activities, then we become dependent on those activities, and negative thoughts and emotions arise. It is suggested that ‘Idle time is the devil’s workshop’ implies that those with too much time on their hands may fill that time with troubling thoughts and behavior. The balance is to not see it as idle time, wasted time, or boredom but rather as {{B}}.",
-"Reflecting, just how lucky are we to be bored? Boredom doesn’t exist in the presence of danger, as it is only an indulgence pastime in a safe zone. Boredom can be perceived as a luxury that typically manifests in safe and inactive situations, providing an occasion to appreciate and comprehend the environment. In hazardous circumstances, the luxury of boredom is unavailable."
+"Reflecting, just how lucky are we to be bored? Boredom doesn’t exist in the presence of danger, as it is only an indulgence pastime in a safe zone. Boredom can be perceived as a luxury that typically manifests in safe and inactive situations, providing an occasion to appreciate and comprehend the environment. In hazardous circumstances, the luxury of boredom is unavailable. Thus, it is paramount to utilize idle moments for profound self-reflection. It represents an occasion to listen, observe, and appreciate before expressing. Rather than viewing boredom as unproductive, it should be regarded as an opportunity for personal development and constructive contemplation."
 ],
 "options": [
-"a perfect time for self-improvement, self-identification, and positive reflection",
+"a perfect time for self-improvement, self-identification, and positive reflection time",
 "a reward for the hard work that fills the rest of the day",
 "a temporary escape from the demands of a competitive society",
 "a symptom of an age that no longer knows how to work",
 "a luxury that only those with secure incomes can afford"
 ],
 "answer": 0,
-"why": "앞에서는 지루함을 방치하면 우울·절망·짜증 같은 해로운 감정이 생기고, 남는 시간을 걱정스러운 생각으로 채우기 쉽다고 경고한다. 그 균형점으로 제시되는 것이 유휴 시간을 낭비나 지루함이 아니라 ‘자기 계발과 자기 인식, 긍정적 성찰의 시간’으로 보는 태도이므로 ①이 적절하다. ③은 회피, ④은 부정적 진단, ⑤은 소득 기준이라는 본문에 없는 내용이다.",
+"why": "앞에서는 지루함을 방치하면 우울·절망·짜증 같은 해로운 감정이 생기고, 남는 시간을 걱정스러운 생각으로 채우기 쉽다고 경고한다. 그 균형점으로 제시되는 것이 유휴 시간을 낭비나 지루함이 아니라 ‘자기 계발과 자기 인식, 긍정적 성찰의 시간’으로 보는 태도이므로 ①이 적절하다. ③은 회피, ④는 부정적 진단, ⑤는 소득 기준이라는 본문에 없는 내용이다.",
 "fixed": true
 },
 {
@@ -316,17 +316,17 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "instruction": "다음 글의 주제로 가장 적절한 것은?",
 "paragraphs": [
 "It is crucial to recognize that boredom can give rise to harmful emotions such as depression, despair, and irritation if not adequately addressed. When we believe that the only way to be happy is by searching for fun activities, then we become dependent on those activities, and negative thoughts and emotions arise. It is suggested that ‘Idle time is the devil’s workshop’ implies that those with too much time on their hands may fill that time with troubling thoughts and behavior. The balance is to not see it as idle time, wasted time, or boredom but rather as a perfect time for self-improvement, self-identification, and positive reflection time.",
-"Reflecting, just how lucky are we to be bored? Boredom doesn’t exist in the presence of danger, as it is only an indulgence pastime in a safe zone. Boredom can be perceived as a luxury that typically manifests in safe and inactive situations, providing an occasion to appreciate and comprehend the environment. In hazardous circumstances, the luxury of boredom is unavailable. Thus, it is paramount to utilize idle moments for profound self-reflection. It represents an occasion to listen, observe, and appreciate before expressing. Interestingly, boredom is reported far more often by teenagers than by adults in their sixties. Rather than viewing boredom as fruitful, it should be regarded as an opportunity for personal development and constructive contemplation."
+"Reflecting, just how lucky are we to be bored? Boredom doesn’t exist in the presence of danger, as it is only an indulgence pastime in a safe zone. Boredom can be perceived as a luxury that typically manifests in safe and inactive situations, providing an occasion to appreciate and comprehend the environment. In hazardous circumstances, the luxury of boredom is unavailable. Thus, it is paramount to utilize idle moments for profound self-reflection. It represents an occasion to listen, observe, and appreciate before expressing. Rather than viewing boredom as unproductive, it should be regarded as an opportunity for personal development and constructive contemplation."
 ],
 "options": [
 "지루함을 부정적으로만 보지 말고 자기 성찰과 성장의 기회로 활용해야 한다는 점",
-"지루함이 청소년에게 더 자주 나타나는 생물학적 이유",
+"지루함이 위험한 상황에서 더 자주 발생한다는 점",
 "여가 활동에 의존할수록 우울감이 커진다는 점",
 "현대인이 안전을 과도하게 추구하는 경향",
-"지루함이 위험한 상황에서만 느껴지는 감정이라는 점"
+"지루함을 피하기 위해 새로운 여가 활동을 개발해야 한다는 점"
 ],
 "answer": 0,
-"why": "글은 지루함을 방치할 때의 위험을 인정하면서도, 지루함은 위험이 없는 안전한 상황에서만 느낄 수 있는 사치이며 듣고 관찰하고 감상할 기회를 준다고 말한다. 그래서 유휴 시간을 깊은 자기 성찰에 쓰고, 지루함을 개인적 발전과 건설적 사고의 기회로 보아야 한다고 주장한다. ②과 ④은 글의 주변적 언급일 뿐 중심 주제가 아니고, ③은 본문의 논지와 반대 방향이다.",
+"why": "글은 지루함을 방치할 때의 위험을 인정하면서도, 지루함은 위험이 없는 안전한 상황에서만 느낄 수 있는 사치이며 듣고 관찰하고 감상할 기회를 준다고 말한다. 그래서 유휴 시간을 깊은 자기 성찰에 쓰고, 지루함을 개인적 발전과 건설적 사고의 기회로 보아야 한다고 주장한다. ②는 본문과 반대(지루함은 위험이 없는 안전한 상황에서만 느낄 수 있음)이고, ③은 여가 활동 의존의 결과를 중심 주제로 삼은 것이며, ④·⑤은 본문에 없는 내용이다.",
 "fixed": true
 },
 {
@@ -350,7 +350,7 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "(A) 다른 종의 행동을 모방하려는 / (B) 수렵 채집 기술이 단순해진다"
 ],
 "answer": 1,
-"why": "글은 인간이 개인으로서는 현대 인류가 마주한 적응 문제를 풀 만큼 똑똑하지 않고, 어떤 집단의 도구·채집 기술·생태 지식·사회적 장치도 개인이 만들어 내기에는 너무 복잡하다고 말한다. 대신 우리는 다른 사람에게서 정보를 얻고 다른 종보다 훨씬 잘 배우려는 심리 덕분에, 개인의 창의력을 크게 넘어서는 적응 정보의 축적이 가능하다는 것이 결론이다. ③와 ①은 개인의 능력을 강조해 본문과 반대이고, ④과 ⑤은 본문에 없는 내용이다.",
+"why": "글은 인간이 개인으로서는 현대 인류가 마주한 적응 문제를 풀 만큼 똑똑하지 않고, 어떤 집단의 도구·채집 기술·생태 지식·사회적 장치도 개인이 만들어 내기에는 너무 복잡하다고 말한다. 대신 우리는 다른 사람에게서 정보를 얻고 다른 종보다 훨씬 잘 배우려는 심리 덕분에, 개인의 창의력을 크게 넘어서는 적응 정보의 축적이 가능하다는 것이 결론이다. ③과 ①은 개인의 능력을 강조해 본문과 반대이고, ④와 ⑤는 본문에 없는 내용이다.",
 "fixed": true
 },
 {
@@ -374,7 +374,7 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "상황 윤리는 경기 규칙을 지키는 일이 왜 중요한지 보여 주는 사례다."
 ],
 "answer": 0,
-"why": "상황 윤리는 행위의 윤리성을 판단할 때 상황의 맥락을 고려하며, 보편적 기준이 없을 때는 결과가 중요하므로 목적이 수단을 정당화한다고 본다. 친구와 하는 농구에서는 친구에 대한 배려 때문에 파울을 스스로 인정하지만, 심판이 있는 공식 경기에서는 승리라는 목적이 더 중요해 같은 행위를 인정하지 않는다는 대비가 이를 보여 준다. ⑤은 규칙 준수를 강조하는 쪽이라 글의 논지와 다르고, ②과 ④은 본문에 없는 단정이다.",
+"why": "상황 윤리는 행위의 윤리성을 판단할 때 상황의 맥락을 고려하며, 보편적 기준이 없을 때는 결과가 중요하므로 목적이 수단을 정당화한다고 본다. 친구와 하는 농구에서는 친구에 대한 배려 때문에 파울을 스스로 인정하지만, 심판이 있는 공식 경기에서는 승리라는 목적이 더 중요해 같은 행위를 인정하지 않는다는 대비가 이를 보여 준다. ⑤는 규칙 준수를 강조하는 쪽이라 글의 논지와 다르고, ②와 ④는 본문에 없는 단정이다.",
 "fixed": true
 },
 {
@@ -387,7 +387,7 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "instruction": "다음 글의 제목으로 가장 적절한 것은?",
 "paragraphs": [
 "The early grain trade firms were active in both surplus-producing and food deficit regions, and these firms made it their business to know the state of supply and demand in both. Because this information was the key to their profitability, these firms worked in relative secrecy, frequently built on family ties, trust, and loyalty. In addition, these firms were able to benefit from the rise of commodity exchanges and commodities futures markets that emerged in the mid-1800s.",
-"Agricultural markets are naturally unstable, due to changes in harvest size that result from variable weather patterns and other factors. Locking-in prices by buying and selling grain for future delivery helped these firms to minimize such risks. It made sense for the grain trading companies to manage their risks within a single firm that was operating in more than one country, rather than operating as independent national companies trading with each other. In short, their access to information in multiple markets enabled them to easily cover the risks associated with agricultural commodity trade."
+"Agricultural markets are naturally unstable, due to changes in harvest size that result from variable weather patterns and other factors. Locking-in prices by buying and selling grain for future delivery helped these firms to minimize such risks. It made sense for the grain trading companies to manage their risks within a single firm that was operating in more than one country, rather than operating as independent national companies trading with each other. Their access to information in multiple markets enabled them to easily cover the risks associated with agricultural commodity trade."
 ],
 "options": [
 "Weather, Harvests, and the End of the Grain Trade",
@@ -397,7 +397,7 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "From Family Firm to Global Bank"
 ],
 "answer": 1,
-"why": "글은 초기 곡물 무역 회사들이 잉여 지역과 부족 지역 양쪽의 수급 정보를 아는 것을 사업의 핵심으로 삼았고, 그 정보가 수익성의 열쇠였기에 가족·신뢰·충성에 기반해 비밀리에 움직였다고 설명한다. 이어 선물 시장을 이용해 가격을 고정하고, 여러 나라에서 활동하는 단일 회사 안에서 위험을 관리한 이유도 결국 여러 시장의 정보에 접근할 수 있었기 때문이라고 정리한다. 따라서 정보와 위험 관리가 중심인 ②이 적절하다.",
+"why": "글은 초기 곡물 무역 회사들이 잉여 지역과 부족 지역 양쪽의 수급 정보를 아는 것을 사업의 핵심으로 삼았고, 그 정보가 수익성의 열쇠였기에 가족·신뢰·충성에 기반해 비밀리에 움직였다고 설명한다. 이어 선물 시장을 이용해 가격을 고정하고, 여러 나라에서 활동하는 단일 회사 안에서 위험을 관리한 이유도 결국 여러 시장의 정보에 접근할 수 있었기 때문이라고 정리한다. 따라서 정보와 위험 관리가 중심인 ②가 적절하다.",
 "fixed": true
 },
 {
@@ -444,7 +444,7 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "⑤"
 ],
 "answer": 3,
-"why": "주어진 문장은 ‘각 유형의 사용자가 현재의 의료 환경을 어떻게 경험하고 새 설계에 어떻게 반응하는지 이해하면 더 나은 건물이 만들어진다’는 총평이다. 앞부분에서 병원 행정 직원, 의사·간호사 등 정기적 사용자, 환자·방문객 등 비정기적 사용자의 경험이 서로 다르다는 설명이 모두 끝난 뒤에 와야 하므로 ④이 적절하다. ⑤ 뒤에 오는 ‘이것이 생산성 향상, 결근 감소로 이어진다’는 문장은 사용자 참여의 결과에 대한 것이므로 그 앞에 총평이 놓이는 흐름이 자연스럽다.",
+"why": "주어진 문장은 ‘각 유형의 사용자가 현재의 의료 환경을 어떻게 경험하고 새 설계에 어떻게 반응하는지 이해하면 더 나은 건물이 만들어진다’는 총평이다. 앞부분에서 병원 행정 직원, 의사·간호사 등 정기적 사용자, 환자·방문객 등 비정기적 사용자의 경험이 서로 다르다는 설명이 모두 끝난 뒤에 와야 하므로 ④가 적절하다. ⑤ 뒤에 오는 ‘이것이 생산성 향상, 결근 감소로 이어진다’는 문장은 사용자 참여의 결과에 대한 것이므로 그 앞에 총평이 놓이는 흐름이 자연스럽다.",
 "fixed": true
 },
 {
@@ -468,7 +468,7 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "인간은 본래 선하기 때문에 법이 없어도 조화롭게 살아갈 수 있다"
 ],
 "answer": 0,
-"why": "칸트는 법의 지배를 자유의 궁극적 보장으로 보았지만, 그 확신은 인간 본성에 대한 낙관에서 나온 것이 아니라 홉스에 가까운 시각, 즉 인간의 폭력적이고 갈등을 일으키기 쉬운 본성 때문에 법이 필요하다는 생각에서 나왔다. 그러므로 ‘악마의 국가’라는 표현은 인간의 선의에 기댈 수 없더라도 모든 시민을 똑같이 구속하는 법 체계가 있으면 평화가 가능하다는 뜻이다. ⑤과 ④은 인간의 선함을 전제하므로 반대이고, ②과 ③은 법의 효력을 부정한다.",
+"why": "칸트는 법의 지배를 자유의 궁극적 보장으로 보았지만, 그 확신은 인간 본성에 대한 낙관에서 나온 것이 아니라 홉스에 가까운 시각, 즉 인간의 폭력적이고 갈등을 일으키기 쉬운 본성 때문에 법이 필요하다는 생각에서 나왔다. 그러므로 ‘악마의 국가’라는 표현은 인간의 선의에 기댈 수 없더라도 모든 시민을 똑같이 구속하는 법 체계가 있으면 평화가 가능하다는 뜻이다. ⑤와 ④는 인간의 선함을 전제하므로 반대이고, ②와 ③은 법의 효력을 부정한다.",
 "fixed": true
 },
 {
@@ -491,7 +491,7 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "자기 돌봄을 미루는 일은 어차피 누적되는 것이므로 습관이 되어도 무방하다."
 ],
 "answer": 1,
-"why": "본문은 마감 전에 일을 끝내려고 우선순위를 다시 조정하다 보면 자기 돌봄 활동이 가장 먼저 포기된다고 말한다. ③은 계획을 어기는 일이 ‘가끔’ 있다고 했으므로 틀리고, ④은 연구비 마감을 놓치는 쪽의 단기 타격이 더 크다고 했으니 반대다. ⑤은 장기적으로 누적되는 영향을 인식해 이것이 예외가 되도록 해야 한다는 결론과 어긋나며, ①은 자기 돌봄의 대상을 직장인으로 한정하지 않았다.",
+"why": "본문은 마감 전에 일을 끝내려고 우선순위를 다시 조정하다 보면 자기 돌봄 활동이 가장 먼저 포기된다고 말한다. ③은 계획을 어기는 일이 ‘가끔’ 있다고 했으므로 틀리고, ④는 연구비 마감을 놓치는 쪽의 단기 타격이 더 크다고 했으니 반대다. ⑤는 장기적으로 누적되는 영향을 인식해 이것이 예외가 되도록 해야 한다는 결론과 어긋나며, ①은 자기 돌봄의 대상을 직장인으로 한정하지 않았다.",
 "fixed": true
 },
 {
@@ -529,7 +529,7 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "instruction": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
 "paragraphs": [
 "Leaders come in all shapes and sizes, but successful leaders tend to have one thing in common: the ability to share someone else’s feelings, known as empathy. While empathy forms in everyone to some degree, effective leaders know how to develop this emotional guidance system to connect with others’ feelings and perspectives.",
-"(A) Listening to the needs of employees enables leaders to clearly identify what makes them feel heard. Utilized in this way, empathy can be considered a crucial part of maintaining employee satisfaction.",
+"(A) Empathetic people seem more approachable, focusing on the words of others. Listening to the needs of employees enables leaders to clearly identify what makes them feel heard. Utilized in this way, empathy can be considered a crucial part of maintaining employee satisfaction.",
 "(B) However, empathy in leaders is more than simply being kind to employees, clients, and customers.",
 "(C) Leaders who are unable to surround themselves with competent employees will not be successful. Indeed, a leader’s failure to empathize with talented workers is one of the main situations that could lead them to leave an organization. In this case, the organization must spend precious time and money to find suitable replacements for them."
 ],
@@ -553,7 +553,7 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "type": "어법 · 9모 30번",
 "instruction": "다음 글의 밑줄 친 (a)~(e) 중에서 어법상 틀린 것은?",
 "paragraphs": [
-"There is good news about pests and medicinal herbs: Most herbs (a) [[a]]either repel pests or attract[[/a]] beneficial insects that help keep pest populations in check. So (b) [[b]]the more herbs you grow[[/b]], the more you will attract pollinators and “good” bugs that like to eat the more destructive pests, which will lead to a more successful garden! Some medicinal herbs, such as lavender and mint, are also widely used in cooking and aromatherapy.",
+"There is good news about pests and medicinal herbs: Most herbs (a) [[a]]either repel pests or attract[[/a]] beneficial insects that help keep pest populations in check. So (b) [[b]]the more herbs you grow[[/b]], the more you will attract pollinators and “good” bugs that like to eat the more destructive pests, which will lead to a more successful garden!",
 "When it comes to managing pests in the garden, it’s important to remember that you are altering the ecosystem of an area (c) [[c]]that existed on its own[[/c]] before you planted anything into it. So the first couple years in a new garden (d) [[d]]can feel like[[/d]] wave after wave of pests are overtaking your plants. This is normal.",
 "The goal of a long-term healthy garden is to work with the environment you are trying to cultivate to allow the plants, pollinators, and even the annoying pests to balance out. Immediately attempting to remove a new pest entirely from your garden will only (e) [[e]]further these initial imbalances and lengthening the process[[/e]] of helping your garden grow better on its own."
 ],
@@ -589,7 +589,7 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "사람들 앞에서 말하는 것에 대한 두려움에는 글로소포비아라는 이름이 붙어 있다."
 ],
 "answer": 2,
-"why": "본문은 평가받는 것에 대한 민감성이 ‘우리 뇌가 현대 세계에 적응하지 못한 또 하나의 사례’라고 말한다. 따라서 잘 적응한 결과라는 ③은 일치하지 않는다. ⑤은 글로소포비아, ①은 발표 실패가 곧 굶어 죽음으로 이어지지는 않는다는 서술, ②은 진화 과정에서 집단 배제가 중요했다는 서술, ④은 소속이 안전과 생존 모두의 문제였다는 서술로 모두 본문과 일치한다.",
+"why": "본문은 평가받는 것에 대한 민감성이 ‘우리 뇌가 현대 세계에 적응하지 못한 또 하나의 사례’라고 말한다. 따라서 잘 적응한 결과라는 ③은 일치하지 않는다. ⑤는 글로소포비아, ①은 발표 실패가 곧 굶어 죽음으로 이어지지는 않는다는 서술, ②는 진화 과정에서 집단 배제가 중요했다는 서술, ④는 소속이 안전과 생존 모두의 문제였다는 서술로 모두 본문과 일치한다.",
 "fixed": true
 },
 {
@@ -626,7 +626,7 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "instruction": "다음 글의 빈칸에 들어갈 말로 가장 적절한 것은?",
 "paragraphs": [
 "While a picture transports the spectator almost instantly into a landscape, language can only describe it detail by detail, bringing it slowly into the reader’s mind. How can a literary work capture the feel of a place in both its atmosphere and its topography without losing the reader in a descriptive forest? One solution, proposed by Balzac, is to tie description to a moving body.",
-"Balzac’s novels open with detailed portrayals of the setting, but the descriptions never threaten the reader’s sense of orientation because they {{B}}. When the novel describes a house, the narrator inspects the building in a haphazard manner, approaching it from the street, examining the garden and the front, entering through the main door, and walking from room to room, as would a real estate agent or a prospective resident. The reader ends up with a precise notion of the layout of the building, all the way down to the floor plan."
+"Balzac’s novels open with detailed portrayals of the setting, but the descriptions never threaten the reader’s sense of orientation because they {{B}}. When the novel describes a house, the narrator inspects the building in a systematic manner, approaching it from the street, examining the garden and the front, entering through the main door, and walking from room to room, as would a real estate agent or a prospective resident. The reader ends up with a precise notion of the layout of the building, all the way down to the floor plan."
 ],
 "options": [
 "describe only the interiors of private houses",
@@ -650,7 +650,7 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "paragraphs": [
 "<b>주어진 문장</b> If they’re too far apart, the listeners don’t make it to the other side.",
 "Surprise is the fundamental joke mechanism. Most punch lines rely on an element of surprise for their effect ― that’s why they’re not funny the third time you hear them. (①) The joke-teller’s skill lies in judging exactly how much of a surprise the audience is prepared to take. He must make a series of assumptions about what they will understand, what their reference points are, and how relaxed they appear to be. (②)",
-"In this respect, Jerry Seinfeld once compared telling a joke to attempting to leap a metaphorical canyon, taking the audience with you. (③) The setup to the joke is the near-side cliff, and the punch line is the far side. (④) And if they are too close together, the audience just steps across the gap and doesn’t experience a thrilling leap of any kind. (⑤) The joke-hearers get far more pleasure from the joke if they have to do a little work."
+"Jerry Seinfeld once compared telling a joke to attempting to leap a metaphorical canyon, taking the audience with you. (③) The setup to the joke is the near-side cliff, and the punch line is the far side. (④) And if they are too close together, the audience just steps across the gap and doesn’t experience a thrilling leap of any kind. (⑤) The joke-hearers get far more pleasure from the joke if they have to do a little work."
 ],
 "options": [
 "①",
@@ -660,7 +660,7 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "⑤"
 ],
 "answer": 3,
-"why": "주어진 문장은 두 지점이 ‘너무 멀면’ 청중이 건너가지 못한다는 조건을 제시한다. 앞 문장에서 농담의 설정은 출발 쪽 절벽, 펀치는 반대편 절벽이라고 비유를 완성한 뒤에 와야 하고, 바로 다음 문장이 ‘그리고 너무 가까우면’이라는 반대 조건을 이어 받으므로 ④이 적절하다. ③은 비유 자체가 시작되는 자리이고, ⑤은 두 조건이 끝난 뒤의 마무리 자리다.",
+"why": "주어진 문장은 두 지점이 ‘너무 멀면’ 청중이 건너가지 못한다는 조건을 제시한다. 앞 문장에서 농담의 설정은 출발 쪽 절벽, 펀치는 반대편 절벽이라고 비유를 완성한 뒤에 와야 하고, 바로 다음 문장이 ‘그리고 너무 가까우면’이라는 반대 조건을 이어 받으므로 ④가 적절하다. ③은 비유 자체가 시작되는 자리이고, ⑤는 두 조건이 끝난 뒤의 마무리 자리다.",
 "fixed": true
 },
 {
@@ -708,7 +708,7 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "고객 돌봄이 가장 중요하다는 관리자의 말"
 ],
 "answer": 0,
-"why": "밑줄 앞 문장에서 관리자는 직원이 ‘응답한 통화 수’에 따라 임금을 지급하도록 인센티브를 설정했다. This incentive는 바로 이 보상 방식, 즉 응답 통화 수에 따라 임금을 주는 제도를 가리킨다. ⑤은 앞 문단의 말이고, ②·③·④은 본문에 언급되지 않았다.",
+"why": "밑줄 앞 문장에서 관리자는 직원이 ‘응답한 통화 수’에 따라 임금을 지급하도록 인센티브를 설정했다. This incentive는 바로 이 보상 방식, 즉 응답 통화 수에 따라 임금을 주는 제도를 가리킨다. ⑤는 앞 문단의 말이고, ②·③·④는 본문에 언급되지 않았다.",
 "fixed": true
 }
 ]);
