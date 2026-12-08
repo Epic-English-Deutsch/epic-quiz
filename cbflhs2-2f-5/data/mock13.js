@@ -10,17 +10,17 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "instruction": "다음 글의 빈칸에 들어갈 말로 가장 적절한 것은?",
 "paragraphs": [
 "You might think of survival as a race in which a hurdle has to be jumped every year. The early hurdles were once very high, and many people fell before clearing the first few. Demographically, humankind was living close to a state of nature, and nature is extremely wasteful of life. From only a very small number of figs will even one of many seeds become a fig tree.",
-"Almost a quarter of baboons born in the wild die before they are a year old, which is fairly typical for primates. Infant mortality rates for humans in pre-modern agricultural societies were {{B}}. Things were little better for our hunter-gatherer ancestors, a quarter of whom failed to reach their first birthday, while another quarter didn’t live long enough to reproduce just about everywhere until the nineteenth century. Had it been otherwise, the huge recent growth in human population would have occurred much earlier."
+"Almost a quarter of baboons born in the wild die before they are a year old, which is fairly typical for primates. Infant mortality rates for humans in pre-modern agricultural societies {{B}}, than those of apes. Things were little better for our hunter-gatherer ancestors, a quarter of whom failed to reach their first birthday, while another quarter didn’t live long enough to reproduce just about everywhere until the nineteenth century. Had it been otherwise, the huge recent growth in human population would have occurred much earlier."
 ],
 "options": [
-"far lower than those of other primates",
-"impossible to compare with those of apes",
-"similar to, and sometimes higher, than those of apes",
-"much better documented than those of apes",
-"roughly the same as those of modern humans"
+"were far lower than those of other primates",
+"were impossible to compare with those of apes",
+"were similar to, and sometimes higher",
+"were much better documented than those of apes",
+"were roughly the same as those of modern humans"
 ],
 "answer": 2,
-"why": "앞에서는 자연이 생명을 극도로 낭비한다는 인구학적 설명이 이어지고, 뒤에서는 수렵 채집 조상들의 사망률 이야기로 넘어간다. 사전 시대 농경 사회의 유아 사망률은 영장류와 비슷하거나 때로 더 높았다고 해야 ‘사실은 더 나빴다’는 뒤 문장과 자연스럽게 이어진다. ‘훨씬 낮았다’, ‘비교할 수 없다’, ‘훨씬 잘 기록되었다’, ‘현대인과 비슷하다’는 모두 앞뒤 흐름과 어긋난다.",
+"why": "앞에서는 자연이 생명을 극도로 낭비한다는 인구학적 설명이 이어지고, 뒤에서는 수렵 채집 조상들의 사망률 이야기로 넘어간다. 사전 시대 농경 사회의 유아 사망률은 영장류와 ‘비슷하거나 때로 더 높았다’고 해야 뒤 문장과 자연스럽게 이어진다. ‘훨씬 낮았다’, ‘비교할 수 없다’, ‘훨씬 잘 기록되었다’, ‘현대인과 비슷하다’는 모두 ‘than those of apes’와 이어지지 않거나 흐름과 어긋난다.",
 "fixed": true
 },
 {
@@ -460,18 +460,18 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "instruction": "다음 글의 빈칸에 들어갈 말로 가장 적절한 것은?",
 "paragraphs": [
 "Kant was a strong defender of the rule of law as the ultimate guarantee, not only of security and peace, but also of freedom. He believed that human societies were moving towards more rational forms regulated by effective and binding legal frameworks because only such frameworks enabled people to live in harmony, to prosper and to co-operate.",
-"However, his belief in inevitable progress was not based on {{B}}. On the contrary, it comes close to Hobbes’s outlook: man’s violent and conflict-prone nature makes it necessary to establish and maintain an effective legal framework in order to secure peace. We cannot count on people’s benevolence or goodwill, but even ‘a nation of devils’ can live in harmony in a legal system that binds every citizen equally.",
+"However, {{B}} was not based on an optimistic or high-minded view of human nature. On the contrary, it comes close to Hobbes’s outlook: man’s violent and conflict-prone nature makes it necessary to establish and maintain an effective legal framework in order to secure peace. We cannot count on people’s benevolence or goodwill, but even ‘a nation of devils’ can live in harmony in a legal system that binds every citizen equally.",
 "Ideally, the law is the embodiment of those political principles that all rational beings would freely choose. If such laws forbid them to do something that they would not rationally choose to do anyway, then the law cannot be understood as a restraint on their freedom."
 ],
 "options": [
-"a careful reading of Hobbes’s political writings",
-"the gradual improvement of legal institutions over time",
-"an optimistic or high-minded view of human nature",
-"the rational choices of individual citizens in a market",
-"a religious faith in divine providence and salvation"
+"his faith in human benevolence and goodwill",
+"the rule of law as the guarantee of freedom",
+"his belief in inevitable progress",
+"Hobbes’s account of human nature",
+"the idea of a nation of devils"
 ],
 "answer": 2,
-"why": "칸트는 법의 지배를 자유의 궁극적 보장으로 보았지만, 그 확신은 인간 본성에 대한 낙관적이거나 고매한 견해에 바탕을 둔 것이 아니었다고 했다. 바로 뒤에서 ‘오히려 그것은 홉스의 관점에 가깝다’며 인간의 폭력적이고 갈등을 일으키기 쉬운 본성을 근거로 제시하므로, 빈칸에는 ‘인간 본성에 대한 낙관적·고매한 견해’가 들어가야 한다. 홉스 저작의 정독이나 제도의 점진적 개선, 시민의 합리적 선택, 신앙은 이 대조와 맞지 않는다.",
+"why": "앞에서 칸트가 인간 사회가 더 합리적인 형태로 나아간다고 믿었다고 했고, 이어서 ‘그러나’라는 전환으로 그 믿음이 인간 본성에 대한 낙관에 근거한 것이 아니라고 부정한다. 따라서 빈칸에는 ‘진보에 대한 그의 믿음’이 들어가야 하고, 바로 뒤의 ‘홉스의 관점에 가깝다’는 설명으로 이어진다. 인간의 선의에 대한 신뢰, 법의 지배 자체, 홉스의 인간관, 악마의 민족이라는 관념은 이 문장의 주어가 될 수 없다.",
 "fixed": true
 },
 {

@@ -32,19 +32,19 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "type": "빈칸 추론 · 10모 30번",
 "instruction": "다음 글의 빈칸에 들어갈 말로 가장 적절한 것은?",
 "paragraphs": [
-"A study by Eva McMahan, professor of speech communication, confirmed the dominance of nonverbal signals. The phenomenon, however, was especially pronounced when adults found themselves in situations with conflicting messages (i.e., situations in which the contents of the verbal and nonverbal messages differ).",
-"Attempts to manipulate another person verbally are therefore likely to fail if the accompanying nonverbal communication does not match the spoken message. This is because {{B}}.",
+"A study by Eva McMahan, professor of speech communication, confirmed {{B}}. The phenomenon, however, was especially pronounced when adults found themselves in situations with conflicting messages (i.e., situations in which the contents of the verbal and nonverbal messages differ).",
+"Attempts to manipulate another person verbally are therefore likely to fail if the accompanying nonverbal communication does not match the spoken message. This is because people trust nonverbal messages more than verbal ones.",
 "When somebody tells you that they enjoy spending time with you, but you notice how they are looking away and are forcing a smile, you are probably less inclined to believe their words. The same is probably true when you are back at the office after a sickness and your colleague tells you with a smiling expression that they were happy to take over your workload. You might not believe that they enjoyed replacing you while you were gone."
 ],
 "options": [
-"verbal messages carry far more weight than gestures do",
-"listeners rarely notice how speakers move their bodies",
-"people trust nonverbal messages more than verbal ones",
-"speakers usually succeed in hiding their true feelings",
-"the content of a message matters most in the long run"
+"the growing distrust of spoken language",
+"the importance of choosing the right words",
+"the dominance of nonverbal signals",
+"the tendency of listeners to ignore gestures",
+"the difficulty of reading other people’s minds"
 ],
 "answer": 2,
-"why": "앞 문장에서 말로 상대를 조종하려는 시도는 곁들여진 비언어적 소통이 말과 맞지 않을 때 실패하기 쉽다고 했다. 그 이유를 대는 문장이므로 ‘사람들이 언어 메시지보다 비언어 메시지를 더 신뢰하기 때문’이라는 진술이 와야 한다. 뒤에 이어지는 미소·시선의 예도 이 원리를 보여 준다. 언어가 더 중요하다거나 사람들이 몸짓을 못 알아챈다는 진술은 앞뒤 흐름과 반대다.",
+"why": "첫 문장은 맥마한 교수의 연구가 무엇을 확인했는지를 말한다. 바로 뒤에서 “그러나 이 현상은 말과 비언어 메시지가 어긋나는 상황에서 특히 두드러졌다”고 이어지므로, 연구가 확인한 것은 ‘비언어 신호의 우위’다. 언어에 대한 불신이나 단어 선택, 몸짓 무시, 타인 마음 읽기의 어려움은 뒤따르는 논지와 맞지 않는다.",
 "fixed": true
 },
 {
@@ -129,18 +129,18 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "instruction": "다음 글의 빈칸에 들어갈 말로 가장 적절한 것은?",
 "paragraphs": [
 "Social media has altered business, politics, and friendships, making going viral a household term. The global financial industry links every bank and countless households in every country, making us vulnerable to human error taking place on the other side of the world.",
-"As Columbia University strategy professor Rita McGrath explains, years ago most of our institutions were separate and thereby {{B}}. That is no longer the case. The digitization of massive amounts of information has continued to grow enormously as the cost of computing power has decreased. The development of smart systems that communicate autonomously gave rise to an infinite variety of potential breakdowns. This interdependence is a breeding ground for complex failure.",
+"As Columbia University strategy professor Rita McGrath explains, years ago most of our institutions were separate and thereby buffered from the effects of errors outside their walls. That is no longer the case. The digitization of massive amounts of information has continued to grow enormously as the cost of computing power has decreased. The development of smart systems that communicate autonomously {{B}}. This interdependence is a breeding ground for complex failure.",
 "As Rita puts it, when “things that used to be kept separate bump up against each other, it becomes far more difficult to predict what’s going to happen next.” Information technology creates new vulnerabilities because interconnectedness instantly spreads the impact of small failures."
 ],
 "options": [
-"buffered from the effects of errors outside their walls",
-"exposed to every failure occurring in the wider system",
-"dependent on computing power in order to survive",
-"designed to spread risk across many different countries",
-"unable to communicate with one another at all"
+"gave rise to an infinite variety of potential breakdowns",
+"eliminated almost every kind of technical failure",
+"reduced the need for human oversight in daily work",
+"made computing power far cheaper than before",
+"kept institutions safely separated from one another"
 ],
 "answer": 0,
-"why": "예전에는 대부분의 제도가 서로 분리되어 있었기 때문에 외부에서 생긴 오류의 영향으로부터 ‘완충’될 수 있었다는 진술이 와야, 뒤의 ‘더 이상 그렇지 않다’는 전환과 상호 의존성의 부상이 자연스럽게 이어진다. 노출되었다거나 컴퓨팅 파워에 의존했다, 위험을 분산했다는 진술은 앞뒤 흐름과 맞지 않는다.",
+"why": "앞에서는 정보의 디지털화가 계속 커졌다고 했고, 빈칸 뒤에서는 “이러한 상호 의존성이 복합적 실패의 온상”이라고 정리한다. 따라서 스스로 통신하는 스마트 시스템의 발달이 ‘무한히 다양한 잠재적 고장’을 낳았다는 진술이 와야 한다. 고장을 없앴다거나 감독 필요를 줄였다, 비용을 낮췄다, 제도를 분리했다는 진술은 흐름과 어긋난다.",
 "fixed": true
 },
 {
