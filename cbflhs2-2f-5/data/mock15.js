@@ -29,22 +29,23 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "no": "2",
 "num": 2,
 "title": "비언어적 신호의 우위",
-"type": "내용 불일치 · 10모 30번",
-"instruction": "다음 글의 내용과 일치하지 않는 것은?",
+"type": "문장 삽입 · 10모 30번",
+"instruction": "다음 글의 (①)~(⑤) 중 주어진 문장이 들어가기에 가장 적절한 곳은?",
 "paragraphs": [
-"A study by Eva McMahan, professor of speech communication, confirmed the dominance of nonverbal signals. The phenomenon, however, was especially pronounced when adults found themselves in situations with conflicting messages (i.e., situations in which the contents of the verbal and nonverbal messages differ).",
-"Attempts to manipulate another person verbally are therefore likely to fail if the accompanying nonverbal communication does not match the spoken message. This is because people trust nonverbal messages more than verbal ones.",
-"When somebody tells you that they enjoy spending time with you, but you notice how they are looking away and are forcing a smile, you are probably less inclined to believe their words. The same is probably true when you are back at the office after a sickness and your colleague tells you with a smiling expression that they were happy to take over your workload. You might not believe that they enjoyed replacing you while you were gone."
+"<b>주어진 문장</b> This is because people trust nonverbal messages more than verbal ones.",
+"A study by Eva McMahan, professor of speech communication, confirmed the dominance of nonverbal signals. ① The phenomenon, however, was especially pronounced when adults found themselves in situations with conflicting messages (i.e., situations in which the contents of the verbal and nonverbal messages differ).",
+"② Attempts to manipulate another person verbally are therefore likely to fail if the accompanying nonverbal communication does not match the spoken message.",
+"③ When somebody tells you that they enjoy spending time with you, but you notice how they are looking away and are forcing a smile, you are probably less inclined to believe their words. ④ The same is probably true when you are back at the office after a sickness and your colleague tells you with a smiling expression that they were happy to take over your workload. You might not believe that they enjoyed replacing you while you were gone. ⑤"
 ],
 "options": [
-"맥마한 교수의 연구는 비언어 신호의 우위를 확인해 주었다.",
-"말과 비언어 메시지가 어긋나는 상황에서 비언어 신호의 우위는 특히 두드러진다.",
-"말로 상대를 조종하려는 시도는 곁들여진 비언어 소통이 말과 맞지 않을 때 실패하기 쉽다.",
-"사람들은 언어 메시지보다 비언어 메시지를 더 신뢰한다.",
-"상대가 시선을 피하고 억지 미소를 지어도 사람들은 그 말을 그대로 믿는다."
+"①",
+"②",
+"③",
+"④",
+"⑤"
 ],
-"answer": 4,
-"why": "본문은 상대가 시선을 피하고 억지로 미소를 짓는다면 그 말을 믿기 어렵다고 했다. 오히려 비언어 메시지가 말과 어긋날 때 사람들은 비언어 신호를 더 신뢰하므로, 말을 그대로 믿는다는 진술은 일치하지 않는다. 나머지는 모두 본문에 그대로 나오는 내용이다.",
+"answer": 2,
+"why": "주어진 문장은 ‘사람들이 언어 메시지보다 비언어 메시지를 더 신뢰하기 때문’이라며 앞 문장의 이유를 대는 문장이다. 앞 문장은 말로 상대를 조종하려는 시도가 비언어 소통이 말과 맞지 않을 때 실패하기 쉽다고 했으므로, 그 바로 뒤인 ③에 와야 한다. ②에 넣으면 이유가 결론보다 먼저 나오고, ④·⑤는 이미 구체적 예가 이어진 뒤라 흐름이 끊긴다.",
 "fixed": true
 },
 {
@@ -84,13 +85,13 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "Justice must not be done in the public square, which today is converted into a virtual dimension, the social networks. In a democratic state of law, the appropriate place to judge and make justice is the court and in a way that is immune to popular pressure."
 ],
 "options": [
-"정의는 오늘날 소셜 네트워크라는 가상 공간에서 실현되는 것이 바람직하다.",
 "대중문화는 사람들을 전통에 묶어 주는 문화적 유대를 약화시키는 요인으로 이해될 수 있다.",
 "대중문화는 가족이나 학교 같은 중간 제도의 역할을 줄인다.",
 "법원은 집단 생활이 정상적으로 기능하는 데 중요한 전통적 사회 제도다.",
-"소셜 네트워크로 사법 결정에 압력을 넣는 관행이 일상적인 문화로 굳어지는 것은 해롭다."
+"소셜 네트워크로 사법 결정에 압력을 넣는 관행이 일상적인 문화로 굳어지는 것은 해롭다.",
+"정의는 오늘날 소셜 네트워크라는 가상 공간에서 실현되는 것이 바람직하다."
 ],
-"answer": 0,
+"answer": 4,
 "why": "본문은 정의가 광장에서 이루어져서는 안 되며, 민주 법치국가에서 판단하고 정의를 실현할 적절한 장소는 여론의 압력에서 자유로운 법정이라고 했다. 소셜 네트워크에서 정의가 실현되는 것이 바람직하다는 진술은 정반대다. 나머지는 모두 본문의 내용과 일치한다.",
 "fixed": true
 },
@@ -155,13 +156,13 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "Vaccines developed in laboratories have contributed enormously to the reduction of the burden of bacterial and viral diseases and have even led to the elimination of poxvirus. For other infectious diseases (for example cholera and malaria), control and hygiene management measures have reduced their burden, while for others treatment therapies turned viral diseases that were deadly into chronic manageable diseases."
 ],
 "options": [
+"의학의 발전이 전염병 퇴치에 기여해 온 방식",
 "백신과 위생 관리, 치료법이 전염병의 부담을 줄여 온 과정과 그 한계",
 "페니실린 발견이 노벨상으로 이어진 배경",
 "콜레라와 말라리아가 아직 정복되지 않은 까닭",
-"의학의 발전이 전염병 퇴치에 기여해 온 방식",
 "실험실 백신 개발에 따르는 윤리적 문제"
 ],
-"answer": 3,
+"answer": 0,
 "why": "글은 페니실린과 제너의 발견, 실험실에서 개발된 백신, 위생 관리, 치료법이 전염병의 치료와 예방에 큰 진전을 가져왔다고 설명한다. 두창바이러스의 박멸과 치명적 바이러스 질환의 만성 질환화 같은 구체적 사례가 이를 뒷받침한다. 따라서 의학의 발전이 전염병 퇴치에 기여해 온 방식이 주제다. 발견의 배경이나 윤리 문제, 한계만을 다룬 글이 아니다.",
 "fixed": true
 },
@@ -179,12 +180,12 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 ],
 "options": [
 "drawn only from the opinions of the design team",
-"based on the findings from representative users",
 "after the product has already been released to the public",
 "regardless of how the test was actually conducted",
+"based on the findings from representative users",
 "in order to cut the cost of production"
 ],
-"answer": 1,
+"answer": 3,
 "why": "앞에서 사용성 테스트가 실제 사용자의 손에 들어갔을 때 설계가 얼마나 잘 작동하는지 이해하는 데 효과적이라고 했다. 따라서 디자이너는 ‘대표성 있는 사용자에게서 얻은 발견을 바탕으로’ 후속 수정을 통해 작업을 개선한다고 해야 한다. 디자인 팀의 의견, 출시 이후, 무관한 진행, 비용 절감은 사용성 테스트의 취지와 맞지 않는다.",
 "fixed": true
 },
@@ -203,12 +204,12 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 ],
 "options": [
 "an experience that strengthens family bonds in the long run",
+"an overpowering loss that will mark one’s family for life",
 "a minor event that is quickly forgotten",
 "a chance to improve one’s relationships right away",
-"a problem that affects only the individual concerned",
-"an overpowering loss that will mark one’s family for life"
+"a problem that affects only the individual concerned"
 ],
-"answer": 4,
+"answer": 1,
 "why": "이혼을 해석하는 두 가지 방식을 대비하는 대목이다. 뒤에서 ‘Alternatively’로 긍정적 결과를 기대하는 해석을 제시하므로, 빈칸에는 ‘가족의 삶에 평생 흔적을 남길 압도적인 상실’이라는 부정적 해석이 와야 한다. 가족 유대를 강화한다거나 가벼운 사건, 관계 개선의 기회라는 진술은 뒤의 대안적 해석과 겹친다.",
 "fixed": true
 },
@@ -226,12 +227,12 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 ],
 "options": [
 "nothing more than its color and smell",
-"a certain set of criteria, or “benchmarks”",
 "the total amount of water a household uses",
 "the price set by the local government",
-"whatever each consumer decides is safe"
+"whatever each consumer decides is safe",
+"a certain set of criteria, or “benchmarks”"
 ],
-"answer": 1,
+"answer": 4,
 "why": "첫 문장에서 물이 ‘깨끗하다’는 것은 물 한 잔처럼 보인다는 뜻이 아니라고 했다. 이어서 수질은 일정한 기준, 즉 ‘벤치마크’를 따르는 문제이며 그 기준이 물속에 물리·화학·생물학적 성분이 얼마나 있어도 되는지 알려 준다고 설명한다. 색과 냄새, 사용량, 가격, 소비자 개인의 판단은 뒤에 나오는 기준의 개념과 맞지 않는다.",
 "fixed": true
 },
@@ -249,12 +250,12 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 ],
 "options": [
 "훼손된 사료의 물리적 상태를 복원해 원래 모습으로 되돌린다",
+"사료를 액면 그대로 받아들이지 않고 그 이면의 침묵과 균열을 읽어 낸다",
 "엘리트의 기록을 그대로 인용해 일반인의 삶을 설명한다",
 "문서에 적힌 사실만을 엄격하게 검증하여 기록한다",
-"사료를 액면 그대로 받아들이지 않고 그 이면의 침묵과 균열을 읽어 낸다",
 "기록이 거의 남지 않은 시대는 연구 대상에서 제외한다"
 ],
-"answer": 3,
+"answer": 1,
 "why": "밑줄 앞에서 사회사가들이 정부 관리나 고용주 같은 엘리트가 만든 문서를 분석한다고 했고, 이어서 그 문서를 ‘거꾸로 읽는다’고 했다. 바로 뒤의 예에서 노예 소유자가 제공한 ‘사실’뿐 아니라 침묵과 중단, 소문 같은 세부까지 살펴 노예들의 태도와 행동을 짐작한다고 설명하므로, 액면 그대로 받아들이지 않고 이면을 읽어 낸다는 뜻이다.",
 "fixed": true
 },
@@ -297,13 +298,13 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "Reflecting, just how lucky are we to be bored? Boredom doesn’t exist in the presence of danger, as it is only an indulgence pastime in a safe zone. Boredom can be perceived as a luxury that typically manifests in safe and inactive situations, providing an occasion to appreciate and comprehend the environment. In hazardous circumstances, the luxury of boredom is unavailable. Thus, it is paramount to utilize idle moments for profound self-reflection. It represents an occasion to listen, observe, and appreciate before expressing. Rather than viewing boredom as unproductive, it should be regarded as an opportunity for personal development and constructive contemplation."
 ],
 "options": [
-"(A) 해로운 감정 / (B) 자기 계발과 성찰의 시간으로 보는",
 "(A) 해로운 감정 / (B) 최대한 빨리 없애는",
 "(A) 즐거운 감정 / (B) 새로운 재미를 찾는",
 "(A) 신체적 피로 / (B) 휴식으로 채우는",
+"(A) 해로운 감정 / (B) 자기 계발과 성찰의 시간으로 보는",
 "(A) 사회적 고립 / (B) 다른 사람과 나누는"
 ],
-"answer": 0,
+"answer": 3,
 "why": "글은 지루함을 제대로 다루지 않으면 우울·절망·짜증 같은 해로운 감정이 생기고, 재미만 좇으면 그 활동에 의존하게 된다고 경고한다. 그러면서 균형은 지루함을 빈둥거리는 시간이나 낭비로 보지 않고 자기 계발과 성찰의 시간으로 보는 것이라고 말한다. 따라서 (A) 해로운 감정, (B) 자기 계발과 성찰의 시간으로 보는이 적절하다.",
 "fixed": true
 },
@@ -320,13 +321,13 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "Reflecting, just how lucky are we to be bored? Boredom doesn’t exist in the presence of danger, as it is only an indulgence pastime in a safe zone. Boredom can be perceived as a luxury that typically manifests in safe and inactive situations, providing an occasion to appreciate and comprehend the environment. In hazardous circumstances, the luxury of boredom is unavailable. {{B}} it is paramount to utilize idle moments for profound self-reflection. It represents an occasion to listen, observe, and appreciate before expressing. Rather than viewing boredom as unproductive, it should be regarded as an opportunity for personal development and constructive contemplation."
 ],
 "options": [
+"Thus",
 "However",
 "For instance",
-"Thus",
 "In contrast",
 "Above all"
 ],
-"answer": 2,
+"answer": 0,
 "why": "앞에서는 지루함이 위험이 없는 안전한 상황에서만 누릴 수 있는 사치이며 위험한 상황에서는 누릴 수 없다고 했다. 빈칸 뒤에서는 “빈둥거리는 시간을 깊은 성찰에 활용하는 것이 매우 중요하다”는 결론이 이어진다. 앞의 내용에서 결론을 끌어내는 Thus가 가장 적절하다. However·In contrast는 대조, For instance는 예시, Above all은 우선순위를 나타내 흐름과 다르다.",
 "fixed": true
 },
@@ -345,11 +346,11 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "options": [
 "The Limits of Foraging: Why Hunter-Gatherers Failed",
 "Individual Genius and the Rise of Modern Technology",
-"Why Other Species Learn Better Than Humans",
 "Smart Alone, Wise Together: How Humans Pool Information",
+"Why Other Species Learn Better Than Humans",
 "The Ecology of Fear: Predators and Human Adaptation"
 ],
-"answer": 3,
+"answer": 2,
 "why": "글은 인간이 개인적으로는 적응 문제를 해결할 만큼 똑똑하지 않지만, 다른 사람에게서 정보를 얻고 다른 종보다 잘 배우려는 심리 덕분에 집단 차원에서 개인의 발명 능력을 넘어서는 적응 지식을 축적해 왔다고 말한다. ‘혼자서는 똑똑하지 않지만 함께 지혜를 모은다’는 내용이 핵심이므로 첫 번째 제목이 가장 적절하다.",
 "fixed": true
 },
@@ -367,13 +368,13 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "But, once an organized game is played with officials, most athletes will not admit to the same fouls or violations as the end goal of winning is more important than expressing concern for competitors. Situational ethics has been extended by many athletes and coaches to mean trying to get away with as many actions on the field or court as possible to gain competitive advantages."
 ],
 "options": [
-"what matters is the outcome or consequences",
 "rules must be followed regardless of the results",
 "the intention behind an act is what counts most",
 "every act must be judged by a universal law",
+"what matters is the outcome or consequences",
 "no one has the right to judge another’s actions"
 ],
-"answer": 0,
+"answer": 3,
 "why": "상황 윤리는 보편적 기준이나 법이 없을 때 무엇이 중요한지를 말하는 이론이다. 바로 뒤에 “그래서 목적이 수단을 정당화한다”는 말이 이어지므로, 빈칸에는 ‘중요한 것은 결과나 결말’이라는 진술이 와야 한다. 규칙 준수, 의도 중시, 보편법에 의한 판단은 모두 상황 윤리와 반대되거나 무관하다.",
 "fixed": true
 },
@@ -390,13 +391,13 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "Agricultural markets are naturally unstable, due to changes in harvest size that result from variable weather patterns and other factors. Locking-in prices by buying and selling grain for future delivery helped these firms to minimize [[a]]such[[/a]] risks. It made sense for the grain trading companies to manage their risks within a single firm that was operating in more than one country, rather than operating as independent national companies trading with each other. Their access to information in multiple markets enabled them to easily cover the risks associated with agricultural commodity trade."
 ],
 "options": [
+"수확량 변화와 날씨 등으로 농산물 시장이 불안정해지는 위험",
 "선물 시장에서 가격을 고정하는 거래 방식",
 "여러 나라에서 활동하는 단일 회사의 운영 비용",
 "가족 관계와 신뢰를 바탕으로 한 비밀 유지",
-"곡물 무역 회사가 얻게 되는 초과 이익",
-"수확량 변화와 날씨 등으로 농산물 시장이 불안정해지는 위험"
+"곡물 무역 회사가 얻게 되는 초과 이익"
 ],
-"answer": 4,
+"answer": 0,
 "why": "(a) 앞 문장에서 농산물 시장은 수확량의 변화 때문에 본질적으로 불안정하다고 했다. 따라서 (a)는 그 불안정에서 비롯되는 위험을 가리키며, 곡물을 미래 인도 조건으로 사고팔아 가격을 고정하는 것이 그 위험을 줄이는 데 도움이 되었다는 문장으로 이어진다.",
 "fixed": true
 },
@@ -438,11 +439,11 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "options": [
 "건물 사용자를 설계 과정에서 배제할수록 더 나은 건물이 만들어진다.",
 "병원 행정직의 관점은 의료진의 관점과 언제나 일치한다.",
-"진행 중인 설계에 고객이 반응할 기회를 충분히 주는 것은 전문적 성공의 열쇠다.",
 "환자와 방문객의 경험은 정기적으로 건물을 쓰는 직원의 경험과 같다.",
-"새 건물에 대한 만족도는 설계 과정에서 의견을 반영했는지와 무관하다."
+"새 건물에 대한 만족도는 설계 과정에서 의견을 반영했는지와 무관하다.",
+"진행 중인 설계에 고객이 반응할 기회를 충분히 주는 것은 전문적 성공의 열쇠다."
 ],
-"answer": 2,
+"answer": 4,
 "why": "첫 문장에서 진행 중인 설계에 고객이 반응할 기회를 충분히 주는 것이 전문적 성공의 열쇠라고 했다. 나머지는 모두 반대다. 행정직의 관점은 의료진과 크게 다르고, 환자·방문객의 경험도 전혀 다르며, 설계 과정에서 의견을 들은 사람은 새 건물에 더 만족하는 경향이 있다.",
 "fixed": true
 },
@@ -485,11 +486,11 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "options": [
 "the benefit of attending an extra meeting",
 "the cost of hiring a new employee",
-"the value of a good night’s sleep",
 "the impact of missing a woodworking class",
+"the value of a good night’s sleep",
 "the pleasure of finishing work early"
 ],
-"answer": 3,
+"answer": 2,
 "why": "앞에서 밀린 일을 처리하려 우선순위를 조정하다 보면 자기 돌봄 활동이 가장 먼저 포기된다고 했다. 이어서 ‘단기적으로는 연구비 마감을 놓치는 영향이 무엇을 놓치는 영향보다 클 수 있다’고 비교하므로, 자기 돌봄 활동의 예인 목공 수업을 놓치는 영향이 와야 한다. 나머지는 자기 돌봄 활동과 무관한 대상이다.",
 "fixed": true
 },
@@ -557,11 +558,11 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "options": [
 "정원에 새로 심은 약초와 채소의 묶음",
 "해충을 잡아먹는 익충의 개체 수",
-"새 정원을 만들기 전부터 스스로 존재하던 그 지역의 생태계",
 "정원 관리자가 세운 장기 계획",
+"새 정원을 만들기 전부터 스스로 존재하던 그 지역의 생태계",
 "새 정원에서 처음 몇 해 동안 나타나는 해충"
 ],
-"answer": 2,
+"answer": 3,
 "why": "(a)는 “무엇이든 심기 전부터 스스로 존재하던 한 지역의 생태계”를 가리킨다. 정원을 가꾸는 일은 그 생태계를 바꾸는 일이며, 그래서 처음 몇 해 동안 해충이 몰려오는 것처럼 느껴진다는 문장으로 이어진다. 약초나 해충의 개체 수, 장기 계획은 앞 구문의 대상이 아니다.",
 "fixed": true
 },
@@ -581,11 +582,11 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "options": [
 "How to Overcome Glossophobia in Ten Easy Steps",
 "The Evolution of Human Communication Skills",
+"Stage Fright: An Ancient Alarm Ringing in a Modern Office",
 "Why Public Speaking Skills Matter at Work",
-"Belonging and Betrayal: The Psychology of Groups",
-"Stage Fright: An Ancient Alarm Ringing in a Modern Office"
+"Belonging and Betrayal: The Psychology of Groups"
 ],
-"answer": 4,
+"answer": 2,
 "why": "글은 사람들 앞에서 말할 때의 두려움(글로소포비아)이 왜 생기는지 설명한다. 거의 모든 진화 과정에서 집단에서 배제되지 않는 것이 중요했기 때문에, 평가받고 사회적으로 망신당할 상황에 대비해 뇌가 스트레스 체계를 켠다는 것이다. 그러나 현대의 직장에서는 발표를 망쳐도 목숨이 걸린 문제가 아니므로, 이는 뇌가 현대 세계에 적응하지 못한 예라는 것이 글의 흐름이다. ‘현대의 사무실에서 울리는 고대의 경보’라는 첫 제목이 가장 적절하다.",
 "fixed": true
 },
@@ -650,13 +651,13 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "Jerry Seinfeld once compared telling a joke to attempting to leap a metaphorical canyon, taking the audience with you. The setup to the joke is the near-side cliff, and the punch line is the far side. If they’re too far apart, the listeners don’t make it to the other side. And if they are too close together, the audience just steps across the gap and doesn’t experience a thrilling leap of any kind. The joke-hearers get far more pleasure from the joke if they have to do a little work."
 ],
 "options": [
-"놀라움은 농담이 효과를 내는 근본적인 기제다.",
 "펀치라인은 여러 번 들어도 처음과 같은 즐거움을 준다.",
 "설정과 펀치라인의 거리가 멀수록 청중은 더 쉽게 건너온다.",
 "청중이 아무런 수고도 하지 않을 때 더 큰 즐거움을 느낀다.",
-"농담을 하는 솜씨는 청중의 나이를 정확히 판단하는 데 있다."
+"농담을 하는 솜씨는 청중의 나이를 정확히 판단하는 데 있다.",
+"놀라움은 농담이 효과를 내는 근본적인 기제다."
 ],
-"answer": 0,
+"answer": 4,
 "why": "첫 문장에서 놀라움이 농담의 근본적인 기제라고 했다. 나머지는 모두 반대이거나 본문에 없다. 펀치라인은 세 번째 들을 때는 재미없고, 두 절벽이 너무 멀면 청중이 건너오지 못하며, 청중이 약간의 수고를 해야 더 큰 즐거움을 얻는다. 농담의 솜씨는 청중이 감당할 수 있는 놀라움의 정도를 판단하는 데 있다.",
 "fixed": true
 },
@@ -672,13 +673,13 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "Tourists make intense and short-term use of a very limited number of historical assets and cultural attractions, including material and non-material ones. The reason is to be found in the fact that [[a]]tourist experience in cities is measured in days and hours, even in minutes in the case of cultural attractions or seconds in particular sites[[/a]]. Museums often rely on government funding to maintain their collections. In addition, cultural tourists do not often repeat their visit to the same place, and therefore they are continuously looking for new attractions. As a result of this, a process of selection of cultural assets takes place since only a few buildings and only a small number of social representations are able to be adapted to the tourist visit. The main difference between the selection of cultural assets made for locals and the one made for tourists is that in the second case, only a small choice is made among the largest, most impressive and unique resources."
 ],
 "options": [
+"도시에서 관광객의 경험이 일과 시간, 경우에 따라 분과 초 단위로 측정될 만큼 짧다는 뜻",
 "문화 자산의 가치가 관광객이 머문 시간에 비례해 높아진다는 뜻",
 "관광객이 한 도시에서 보내는 시간이 점점 길어지고 있다는 뜻",
 "문화 명소를 분 단위로 나누어 관람하는 방식이 권장된다는 뜻",
-"관광객의 경험이 지역 주민의 일상과 점점 비슷해진다는 뜻",
-"도시에서 관광객의 경험이 일과 시간, 경우에 따라 분과 초 단위로 측정될 만큼 짧다는 뜻"
+"관광객의 경험이 지역 주민의 일상과 점점 비슷해진다는 뜻"
 ],
-"answer": 4,
+"answer": 0,
 "why": "밑줄은 도시에서 관광객의 경험이 얼마나 짧은 단위로 측정되는지를 말한다. 일과 시간 단위이고, 문화 명소에서는 분 단위, 특정 장소에서는 초 단위까지 측정될 만큼 관광 경험이 극도로 짧다는 뜻이며, 바로 이 점이 뒤에서 문화 자산의 가혹한 선별로 이어진다. 가치가 시간에 비례한다거나 체류 시간이 길어진다는 진술은 본문과 다르다.",
 "fixed": true
 },
@@ -700,11 +701,11 @@ QUIZ_DATA.items.push.apply(QUIZ_DATA.items, [
 "options": [
 "(A) 회의 방식 / (B) 고객 응대의 질을 최우선으로 여기게 된다",
 "(A) 보상 체계 / (B) 여러 측면의 성과를 모두 관리하게 된다",
-"(A) 보상 체계 / (B) 보상받는 일에만 집중하게 된다",
 "(A) 교육 프로그램 / (B) 승진을 포기하게 된다",
-"(A) 채용 기준 / (B) 임금 인상을 요구하게 된다"
+"(A) 채용 기준 / (B) 임금 인상을 요구하게 된다",
+"(A) 보상 체계 / (B) 보상받는 일에만 집중하게 된다"
 ],
-"answer": 2,
+"answer": 4,
 "why": "글은 관리자가 ‘고객 돌봄이 가장 중요하다’고 말해도 통화 건수에 따라 임금을 주면 전혀 다른 신호가 전달된다고 한다. 즉 보상 체계가 무엇을 가치 있게 여기는지 알려 주는 더 분명한 신호이며, 측정하기 쉬운 한 측면에만 보상하면 직원들은 보상받는 일에만 집중하고 나머지는 무시하게 된다. 따라서 (A) 보상 체계, (B) 보상받는 일에만 집중하게 된다가 적절하다.",
 "fixed": true
 }
