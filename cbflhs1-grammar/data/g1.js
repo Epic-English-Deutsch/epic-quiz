@@ -215,17 +215,17 @@ QUIZ_DATA.items.push(
  "type": "어법",
  "instruction": "다음 글의 밑줄 친 ①~⑤ 중, 어법상 틀린 것의 개수는?",
  "paragraphs": [
-  "Sociologists argue that our perception and usage of time are not just basic properties of nature, <u>① like a clock ticking away</u> in the background, <u>② nor are they simply</u> psychological phenomena of individual experience. Instead, how we perceive and understand time <u>③ is to a large degree shaped</u> by tradition and cultural norms. Eviatar Zerubavel’s work, The Seven Day Circle: The History and Meaning of the Week, <u>④ demonstrate how the week</u>, a fundamental unit of time, is a social invention that varies across cultures, influencing how people structure their activities and rhythms of life. Why do we consider a nine-to-five job routine? Why don’t many of us work on the weekends? Why do we usually pay our bills at the end of the month? Why is the retirement age sixty-five? These numbers and patterns aren’t really dictated by nature or any essential human characteristic, but are rather social creations <u>⑤ that we internalize</u> and come to accept as “normal.”"
+  "Sociologists argue that our perception and usage of time are not just basic properties of nature, <u>① like a clock ticking away in the background</u>, <u>② nor are they simply</u> psychological phenomena of individual experience. Instead, how we perceive and understand time is to a large degree shaped by tradition and cultural norms. Eviatar Zerubavel’s work, The Seven Day Circle: The History and Meaning of the Week, <u>③ demonstrate how the week</u>, a fundamental unit of time, is a social invention that varies across cultures, influencing how people structure their activities and rhythms of life. Why do we consider a nine-to-five job routine? Why don’t many of us work on the weekends? Why do we usually pay our bills at the end of the month? Why is the retirement age sixty-five? <u>④ These numbers and patterns aren’t really dictated by nature</u> or any essential human characteristic, but are rather social creations <u>⑤ that we internalize</u> and come to accept as “normal.”"
  ],
  "options": [
-  "1개",
+  "like a clock ticking away in the background",
   "2개",
-  "3개",
+  "These numbers and patterns aren’t really dictated by nature",
   "4개",
   "5개"
  ],
  "answer": 0,
- "why": "틀린 것은 ④ 하나입니다. 주어 Eviatar Zerubavel’s work가 단수이므로 demonstrates가 되어야 하는데 demonstrate를 썼습니다. ① 명사 clock을 수식하는 현재분사, ② 부정어 nor가 이끄는 도치 구문 nor are they, ③ 주어 how we perceive and understand time(단수 취급)에 맞춘 is, ⑤ 선행사 social creations를 받는 목적격 관계대명사 that은 모두 옳습니다.",
+ "why": "틀린 것은 ④ 하나입니다. 주어 Eviatar Zerubavel’s work가 단수이므로 demonstrates가 되어야 하는데 demonstrate를 썼습니다. ① 명사 a clock을 수식하는 현재분사 ticking, ② 부정어 nor가 이끄는 도치 구문 nor are they, ③ 복수 주어 These numbers and patterns에 맞춘 aren’t, ⑤ 선행사 social creations를 받는 목적격 관계대명사 that은 모두 옳습니다.",
  "fixed": true
 },
 {
@@ -369,17 +369,17 @@ QUIZ_DATA.items.push(
  "type": "어법",
  "instruction": "다음 글의 밑줄 친 ①~⑤ 중, 어법상 틀린 것의 개수는?",
  "paragraphs": [
-  "Few people may view the Star Trek universe through an economic lens, but doing so <u>① provides a window into</u> a world that might soon be upon us. All of classical economics is based on the notion that <u>② there isn’t usually enough</u> of anything to give everyone everything they want or need. Because of that, we use markets and pricing <u>③ allocate those goods</u>, services, and resources to where they might result in the highest benefit. In Star Trek, however, there isn’t much scarcity. Technology has allowed that society to reproduce any food they want, transport themselves thousands of miles in the blink of an eye, communicate over light-years, and travel among the stars. All of humanity in that world <u>④ has been fully educated</u> so that they can participate in this prosperity. <u>⑤ Everyone are an explorer</u>, researcher, engineer, artist, doctor, or counselor. Generative AI has the potential to allow many dimensions of our own society to be similarly highly abundant."
+  "Few people may view the Star Trek universe through an economic lens, but doing so provides a window into a world <u>① that might soon be upon us</u>. All of classical economics is based on the notion that there isn’t usually <u>② enough of anything to give everyone everything they want or need</u>. Because of that, we use markets and pricing <u>③ allocate those goods</u>, services, and resources to where they might result in the highest benefit. In Star Trek, however, there isn’t much scarcity. Technology has allowed that society to reproduce any food they want, transport themselves thousands of miles in the blink of an eye, communicate over light-years, and travel among the stars. All of humanity in that world <u>④ has been fully educated</u> so that they can participate in this prosperity. <u>⑤ Everyone are an explorer</u>, researcher, engineer, artist, doctor, or counselor. Generative AI has the potential to allow many dimensions of our own society to be similarly highly abundant."
  ],
  "options": [
-  "1개",
-  "2개",
+  "that might soon be upon us",
+  "enough of anything to give everyone everything they want or need",
   "3개",
   "4개",
   "5개"
  ],
  "answer": 1,
- "why": "틀린 것은 ③과 ⑤ 두 개입니다. ③ use A to B(…을 …하는 데 사용하다) 구문이므로 to allocate가 되어야 합니다. ⑤ Everyone은 단수 취급하므로 Everyone is가 맞습니다. ① 동명사 주어 doing so에 맞춘 provides, ② enough of anything에서 불가산명사에 맞춘 isn’t, ④ All of humanity(단수)에 맞춘 has been educated는 모두 옳습니다.",
+ "why": "틀린 것은 ③과 ⑤ 두 개입니다. ③ use A to B(…을 …하는 데 사용하다) 구문이므로 to allocate가 되어야 합니다. ⑤ Everyone은 단수 취급하므로 Everyone is가 맞습니다. ① a world를 수식하는 관계절, ② enough of anything에서 불가산명사에 맞춘 isn’t, ④ All of humanity(단수)에 맞춘 has been educated는 모두 옳습니다.",
  "fixed": true
 },
 {
@@ -527,17 +527,17 @@ QUIZ_DATA.items.push(
  "type": "어법",
  "instruction": "다음 글의 밑줄 친 ①~⑤ 중, 어법상 옳은 것은?",
  "paragraphs": [
-  "All sound begins with some kind of motion, <u>① something that disturb molecules</u> in air, water, steel, wood, or other medium. Isaac Newton noted that light waves are colorless; the perception of color <u>② only occur in the brain</u> of a living organism. The same is true of sound. Thus perception of sound begins at our eardrums — before it hits our eardrums, it is <u>③ nothing more than disturb the disturbance</u> of molecules. We can measure that disturbance with gauges and instruments, but <u>④ until it hits a brain</u>, it is not sound. Many musical instruments are made of wood or metal. You may have heard the old philosophical riddle, “If a tree falls in the forest and no one is there to hear it, does it make a sound?” No, because <u>⑤ sound are a psychological concept</u>, a product of brains. That tree will disturb molecules and make a mess, but if no creature hears it, no bird, fox, or human, it has not made sound."
+  "All sound begins with some kind of motion, something that disturbs molecules in air, water, steel, wood, or other medium. Isaac Newton noted that light waves are colorless; the perception of color <u>① only occur in the brain</u> of a living organism. The same is true of sound. Thus perception of sound begins at our eardrums — before it hits our eardrums, it is <u>② nothing more than disturb the disturbance</u> of molecules. We can measure that disturbance with gauges and instruments, but until it hits a brain, it is not sound. <u>③ Many musical instruments is made of wood or metal</u>. You may have heard the old philosophical riddle, “If a tree falls in the forest and no one is there to hear it, does it make a sound?” No, because <u>④ sound are a psychological concept</u>, a product of brains. <u>⑤ That tree will disturb molecules and make a mess</u>, but if no creature hears it, no bird, fox, or human, it has not made sound."
  ],
  "options": [
-  "something that disturb molecules",
   "only occur in the brain",
   "nothing more than disturb the disturbance",
-  "until it hits a brain",
-  "sound are a psychological concept"
+  "Many musical instruments is made of wood or metal",
+  "sound are a psychological concept",
+  "That tree will disturb molecules and make a mess"
  ],
- "answer": 3,
- "why": "④ until이 이끄는 시간 부사절에서 주어 it(소리의 진동)에 맞춰 hits를 쓴 형태로 옳습니다. ① 선행사 something이 단수이므로 관계절 동사는 disturbs가 되어야 합니다. ② 주어 the perception of color가 단수이므로 occurs가 되어야 합니다. ③ than 뒤에는 명사구 the disturbance가 와야 합니다. ⑤ 주어 sound가 불가산 취급되므로 is가 되어야 합니다.",
+ "answer": 4,
+ "why": "④ 주어 That tree에 맞춘 will disturb와 병렬 동사 make가 옳습니다. ① 주어 Many musical instruments가 복수이므로 are made가 되어야 합니다. ② 주어 the perception of color가 단수이므로 occurs가 되어야 합니다. ③ than 뒤에는 명사구 the disturbance가 와야 합니다. ⑤ 주어 sound가 불가산 취급되므로 is가 되어야 합니다.",
  "fixed": true
 },
 {
@@ -571,17 +571,17 @@ QUIZ_DATA.items.push(
  "type": "어법",
  "instruction": "다음 글의 밑줄 친 ①~⑤ 중, 어법상 옳은 것은?",
  "paragraphs": [
-  "In 1977, psychologists Lynn Hasher and David Goldstein asked a group of college students <u>① how certain were they</u> that sixty general-knowledge trivia-like statements were either true or false. The students <u>② were asked evaluating</u> the sixty statements three times, at two-week intervals. Crucially, only twenty of the statements were repeated each time; the other forty were new. <u>③ The researchers then compare</u> the ‘truth-ratings’ of the repeated versus non-repeated statements. <u>④ What they found were astonishing</u>. Regardless of whether the statement was true or false, belief in the truth of the claim went up as a function of repetition. In other words, <u>⑤ the more often you hear a statement, the more ‘true’ it sounds</u>. This became known as the illusory truth effect."
+  "In 1977, psychologists Lynn Hasher and David Goldstein asked a group of college students how certain they were that sixty general-knowledge trivia-like statements were either true or false. The students were asked to evaluate the sixty statements three times, at two-week intervals. Crucially, <u>① only twenty of the statements was repeated</u> each time; the other forty were new. <u>② The researchers then compare</u> the ‘truth-ratings’ of the repeated versus non-repeated statements. <u>③ What they found were astonishing</u>. Regardless of whether the statement was true or false, <u>④ belief in the truth of the claim go up</u> as a function of repetition. In other words, <u>⑤ the more often you hear a statement, the more ‘true’ it sounds</u>. This became known as the illusory truth effect."
  ],
  "options": [
-  "how certain were they",
-  "were asked evaluating",
+  "only twenty of the statements was repeated",
   "The researchers then compare",
   "What they found were astonishing",
+  "belief in the truth of the claim go up",
   "the more often you hear a statement, the more ‘true’ it sounds"
  ],
  "answer": 4,
- "why": "④ ‘the + 비교급 ~, the + 비교급 …’ 구문으로 ‘~할수록 더 …하다’를 나타내며, 주어 it에 맞춘 sounds도 옳습니다. ① 간접의문문이므로 how certain they were의 어순이어야 합니다. ② be asked to부정사(…하도록 요청받다)이므로 to evaluate가 되어야 합니다. ③ 과거의 연구 과정을 서술하므로 과거형 compared가 되어야 합니다. ⑤ What절은 단수 취급하므로 was가 되어야 합니다.",
+ "why": "④ ‘the + 비교급 ~, the + 비교급 …’ 구문으로 ‘~할수록 더 …하다’를 나타내며, 주어 it에 맞춘 sounds도 옳습니다. ① 주어 belief(단수)에 맞춰 went up이 되어야 합니다. ② twenty of the statements가 복수이므로 were repeated가 되어야 합니다. ③ 과거의 연구 과정을 서술하므로 과거형 compared가 되어야 합니다. ⑤ What절은 단수 취급하므로 was가 되어야 합니다.",
  "fixed": true
 },
 {
@@ -647,10 +647,10 @@ QUIZ_DATA.items.push(
   "acknowledging / whether nudging exists / removing",
   "acknowledging / that nudging exists / removing",
   "to acknowledge / that nudging exists / removing",
-  "to acknowledge / whether nudging exists / remove",
-  "to acknowledge / whether nudging exists / removing"
+  "to acknowledge / whether nudging exists / removing",
+  "to acknowledge / whether nudging exists / remove"
  ],
- "answer": 4,
+ "answer": 3,
  "why": "(A) 가주어 It + 형용사 + to부정사 구조이므로 to acknowledge가 맞습니다. (B) 뒤의 but whether it is transparent와 짝을 이루는 whether절이 필요합니다. (C) 전치사 without 뒤에는 동명사 removing이 와야 합니다.",
  "fixed": true
 },

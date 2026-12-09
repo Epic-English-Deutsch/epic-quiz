@@ -79,17 +79,17 @@ QUIZ_DATA.items.push(
  "type": "어법",
  "instruction": "다음 글의 밑줄 친 ①~⑤ 중, 어법상 옳은 것은?",
  "paragraphs": [
-  "Dear Ms. Palmer, My name is Karen Whitfield, a marketing assistant in the marketing department. As part of my efforts to contribute more to the department, <u>① I would like to receiving</u> additional training to further develop my skills. Over the last quarter, I noticed our department <u>② need to better attract</u> potential customers for our products online. For this reason, I’m requesting that the company cover part of my training cost. <u>③ I have recently searched for training courses</u> and found Smart Growth Training’s two-week <u>④ course that focus on</u> digital marketing strategies. It costs $1,600, and I strongly believe <u>⑤ it would be helpfully</u> for my current work. I hope you will consider my request positively. Sincerely, Karen Whitfield"
+  "Dear Ms. Palmer, My name is Karen Whitfield, a marketing assistant in the marketing department. As part of my efforts to contribute more to the department, I would like to receive <u>① additional training to further developing my skills</u>. Over the last quarter, I noticed our department <u>② need to better attract</u> potential customers for our products online. For this reason, I’m requesting that the company cover part of my training cost. <u>③ I have recently searched for training courses</u> and found Smart Growth Training’s two-week <u>④ course that focus on</u> digital marketing strategies. It costs $1,600, and I strongly believe <u>⑤ it would be helpfully</u> for my current work. I hope you will consider my request positively. Sincerely, Karen Whitfield"
  ],
  "options": [
-  "I would like to receiving",
+  "additional training to further developing my skills",
   "need to better attract",
   "I have recently searched for training courses",
   "course that focus on",
   "it would be helpfully"
  ],
  "answer": 2,
- "why": "③ ‘최근에 연수 과정을 찾아보았다’는 현재완료 have recently searched가 옳습니다. ① 주어 our department가 단수이므로 needs가 되어야 합니다. ② would like to부정사이므로 to receive가 되어야 합니다. ④ 선행사 two-week course(단수)에 맞춰 focuses가 되어야 합니다. ⑤ be동사 뒤에는 형용사 보어 helpful이 와야 합니다.",
+ "why": "③ ‘최근에 연수 과정을 찾아보았다’는 현재완료 have recently searched가 옳습니다. ① 주어 our department가 단수이므로 needs가 되어야 합니다. ② to부정사 to further develop이 되어야 합니다. ④ 선행사 two-week course(단수)에 맞춰 focuses가 되어야 합니다. ⑤ be동사 뒤에는 형용사 보어 helpful이 와야 합니다.",
  "fixed": true
 },
 {
@@ -101,17 +101,17 @@ QUIZ_DATA.items.push(
  "type": "어법",
  "instruction": "다음 글의 밑줄 친 ①~⑤ 중, 어법상 틀린 것의 개수는?",
  "paragraphs": [
-  "It was the last day of school before summer vacation. <u>① After months of quizzes and assignments</u>, I couldn’t wait to leave everything behind. Could anything be sweeter? I practically danced while cleaning out my locker, and <u>② nothing could ruins my mood</u>. As I zipped up my backpack, <u>③ ready to leave</u>, my science teacher, Mr. Manta, called me aside. “Rafe,” he said, “you haven’t turned in your final lab report, <u>④ despite all my warnings</u> this past month.” The words hit me like cold water. He was right, but I totally forgot about it. “To make up for it, you must attend summer school,” he added. Instead of lazy mornings and endless free time, I’d be spending my vacation at a lab table — <u>⑤ the last thing I wanted to do</u> with my precious summer."
+  "<u>① It was the last day of school before summer vacation</u>. <u>② After months of quizzes and assignments</u>, I couldn’t wait to leave everything behind. Could anything be sweeter? I practically danced while cleaning out my locker, and <u>③ nothing could ruins my mood</u>. As I zipped up my backpack, ready to leave, <u>④ my science teacher, Mr. Manta, called me aside</u>. “Rafe,” he said, “you haven’t turned in your final lab report, despite all my warnings this past month.” The words hit me like cold water. <u>⑤ He was right, but I totally forgot about it</u>. “To make up for it, you must attend summer school,” he added. Instead of lazy mornings and endless free time, I’d be spending my vacation at a lab table — the last thing I wanted to do with my precious summer."
  ],
  "options": [
-  "1개",
-  "2개",
-  "3개",
-  "4개",
-  "5개"
+  "It was the last day of school before summer vacation",
+  "nothing could ruins my mood",
+  "my science teacher, Mr. Manta, called me aside",
+  "He was right, but I totally forgot about it",
+  "After months of quizzes and assignments"
  ],
  "answer": 0,
- "why": "틀린 것은 ② 하나입니다. 조동사 could 뒤에는 동사원형이 와야 하므로 could ruin이 맞습니다. ① 전치사 After + 명사구, ③ 형용사구 ready to부정사(~할 준비가 된), ④ 전치사 despite + 명사구, ⑤ the last thing을 수식하는 목적격 관계대명사 that의 생략과 to do는 모두 옳습니다.",
+ "why": "틀린 것은 ② 하나입니다. 조동사 could 뒤에는 동사원형이 와야 하므로 could ruin이 맞습니다. ① 과거시제 was, ③ 주어 my science teacher(단수)에 맞춘 called, ④ 과거시제 forgot, ⑤ 전치사 After + 명사구는 모두 옳습니다.",
  "fixed": true
 },
 {
@@ -145,18 +145,18 @@ QUIZ_DATA.items.push(
  "type": "어법",
  "instruction": "다음 글의 밑줄 친 ①~⑤ 중, 어법상 틀린 것은?",
  "paragraphs": [
-  "Among unsatisfied professionals, <u>① there’s a repeating theme</u> — the belief that someday (a mysterious day in the future) things will miraculously change and they’ll stumble into the perfect job or career.",
+  "Among unsatisfied professionals, there’s a repeating theme — <u>① the belief that someday (a mysterious day in the future) things will miraculously change</u> and they’ll stumble into the perfect job or career.",
   "<b>(A)</b> They don’t like their job, so what do they do? They head to job boards and <u>② search for roles with a similar job title</u>, <u>③ hope that the universe will sprinkle</u> a bit of magic on their career <u>④ if they just hit the refresh button</u> <u>⑤ in a different department or company</u>."
  ],
  "options": [
-  "there’s a repeating theme",
+  "in a different department or company",
   "search for roles with a similar job title",
   "hope that the universe will sprinkle",
   "if they just hit the refresh button",
   "in a different department or company"
  ],
  "answer": 2,
- "why": "④ 주어 They가 ‘바라면서’라는 능동의 뜻을 살려야 하므로 분사구문 hoping이 맞습니다. hope로 쓰면 접속사 없이 두 동사가 이어져 틀립니다. ① 단수명사 a repeating theme에 맞춘 There’s, ② 복수 roles를 수식하는 with a similar job title, ③ if절의 현재형 hit, ⑤ 전치사구는 모두 옳습니다.",
+ "why": "④ 주어 They가 ‘바라면서’라는 능동의 뜻을 살려야 하므로 분사구문 hoping이 맞습니다. hope로 쓰면 접속사 없이 두 동사가 이어져 틀립니다. ① the belief와 동격을 이루는 that절, ② 복수 roles를 수식하는 with a similar job title, ③ if절의 현재형 hit, ⑤ 전치사구는 모두 옳습니다.",
  "fixed": true
 },
 {
@@ -286,12 +286,12 @@ QUIZ_DATA.items.push(
  "type": "어법",
  "instruction": "다음 글의 밑줄 친 ①~⑤ 중, 어법상 틀린 것은?",
  "paragraphs": [
-  "Since hydra and the immortal jellyfish don’t exhibit obvious signs of aging, they are often called biologically immortal. <u>① This doesn’t mean they don’t die</u>. Nor does it even mean that <u>② they cannot die of biological causes</u>. But, unlike most every animal, their likelihood of dying does not increase with age. Species such as hydra and the immortal jellyfish <u>③ excite gerontologists</u> because they may provide clues about how to defeat the aging process. But their property of being able to regenerate entire body parts, or even a whole organism, makes them more similar to trees than to us. Although we may learn some fascinating things about their lack of apparent aging, it is not at all clear how relevant those findings will be to human aging. <u>④ Sometimes biology are universal</u>, <u>⑤ especially if it relates to fundamental mechanisms</u>. But in other cases, even discoveries in rats or mice, which are mammals and biologically much closer to us, are difficult to translate into humans. It may be a very long time before any findings gained from hydra or jellyfish are useful to us."
+  "Since hydra and the immortal jellyfish don’t exhibit obvious signs of aging, they are often called biologically immortal. <u>① This doesn’t mean they don’t die</u>. Nor does it even mean that <u>② they cannot die of biological causes</u>. But, unlike most every animal, their likelihood of dying does not increase with age. Species such as hydra and the immortal jellyfish excite gerontologists because they may <u>③ provide clues about how to defeat the aging process</u>. But their property of being able to regenerate entire body parts, or even a whole organism, makes them more similar to trees than to us. Although we may learn some fascinating things about their lack of apparent aging, it is not at all clear how relevant those findings will be to human aging. <u>④ Sometimes biology are universal</u>, <u>⑤ especially if it relates to fundamental mechanisms</u>. But in other cases, even discoveries in rats or mice, which are mammals and biologically much closer to us, are difficult to translate into humans. It may be a very long time before any findings gained from hydra or jellyfish are useful to us."
  ],
  "options": [
   "This doesn’t mean they don’t die",
   "they cannot die of biological causes",
-  "excite gerontologists",
+  "provide clues about how to defeat the aging process",
   "Sometimes biology are universal",
   "especially if it relates to fundamental mechanisms"
  ],
@@ -400,17 +400,17 @@ QUIZ_DATA.items.push(
  "type": "어법",
  "instruction": "다음 글의 밑줄 친 ①~⑤ 중, 어법상 틀린 것은?",
  "paragraphs": [
-  "The very fact that <u>① all of our experiences “ take place”</u> in a physical space <u>② makes the space</u> inseparable from what defines it, from <u>③ the event that took place in it</u>. The tree and the ground beneath are inseparable from what took place there. This intertwining of space, place, and experience <u>④ challenges the idea of place</u> as passive backdrop. If place and space are central to the very heart of experience, <u>⑤ we must accepts the possibility</u> that the spatial framework is the medium of all experiences — actions, thoughts, memories, and feelings of every place — not merely a background or context exterior to experience (as commonly supposed). Belgian literary critic Georges Poulet made the point elegantly, writing of the space created in Marcel Proust’s great novel In Search of Lost Time: “Beings surround themselves with the places where they find themselves, the way one wraps oneself up in a garment that is at one and the same time a disguise and a characterization. Without places, beings would be only abstractions.” [3]"
+  "The very fact that <u>① all of our experiences “ take place”</u> in a physical space <u>② makes the space</u> inseparable from what defines it, from <u>③ the event that took place in it</u>. <u>④ The tree and the ground beneath are inseparable</u> from what took place there. This intertwining of space, place, and experience challenges the idea of place as passive backdrop. If place and space are central to the very heart of experience, <u>⑤ we must accepts the possibility</u> that the spatial framework is the medium of all experiences — actions, thoughts, memories, and feelings of every place — not merely a background or context exterior to experience (as commonly supposed). Belgian literary critic Georges Poulet made the point elegantly, writing of the space created in Marcel Proust’s great novel In Search of Lost Time: “Beings surround themselves with the places where they find themselves, the way one wraps oneself up in a garment that is at one and the same time a disguise and a characterization. Without places, beings would be only abstractions.” [3]"
  ],
  "options": [
   "all of our experiences “ take place”",
   "makes the space",
   "the event that took place in it",
-  "challenges the idea of place",
+  "The tree and the ground beneath are inseparable",
   "we must accepts the possibility"
  ],
  "answer": 4,
- "why": "⑤ 조동사 must 뒤에는 동사원형 accept가 와야 합니다. ① 주어 all of our experiences(복수)에 맞춘 take place, ② 주어 The very fact that절(단수)에 맞춘 makes, ③ 선행사 the event를 받는 주격 관계대명사 that과 과거동사 took, ④ 주어 This intertwining(단수)에 맞춘 challenges는 모두 옳습니다.",
+ "why": "⑤ 조동사 must 뒤에는 동사원형 accept가 와야 합니다. ① 주어 all of our experiences(복수)에 맞춘 take place, ② 주어 The very fact that절(단수)에 맞춘 makes, ③ 선행사 the event를 받는 주격 관계대명사 that과 과거동사 took, ④ 복수 주어 The tree and the ground beneath에 맞춘 are는 모두 옳습니다.",
  "fixed": true
 },
 {
@@ -623,11 +623,11 @@ QUIZ_DATA.items.push(
  "type": "어법",
  "instruction": "다음 글의 밑줄 친 ①~⑤ 중, 어법상 틀린 것은?",
  "paragraphs": [
-  "The human body on the Earth’s surface experiences constant air pressure <u>① equal to 16-18 tons per square meter</u> of its body surface. However, this pressure is not felt because external pressure is balanced by internal pressure in the lungs and air cavities of the body. During dives, in addition to atmospheric pressure, <u>② the pressure of the water also acts on the human body</u>. When submerged underwater, <u>③ to avoid feeling the pressure</u> of the surrounding environment, it is necessary to maintain the condition of equal external and internal pressure. To achieve this, air or a breathing mixture <u>④ is supplied to the diver</u> under pressure equal to the pressure applied by the surrounding water. Water pressure increases proportionally with depth. <u>⑤ It increase by 1 bar</u> for every 10 meters. It follows that a diver at a depth of 10 meters experiences a pressure of 2 bar, and to stabilize pressure, the supply of a breathing mixture under a pressure of 2 atmospheres is required."
+  "The human body on the Earth’s surface experiences constant air pressure <u>① equal to 16-18 tons per square meter</u> of its body surface. However, this pressure is not felt because external pressure is balanced by internal pressure in the lungs and air cavities of the body. During dives, <u>② in addition to atmospheric pressure</u>, the pressure of the water also acts on the human body. When submerged underwater, <u>③ to avoid feeling the pressure</u> of the surrounding environment, it is necessary to maintain the condition of equal external and internal pressure. To achieve this, air or a breathing mixture <u>④ is supplied to the diver</u> under pressure equal to the pressure applied by the surrounding water. Water pressure increases proportionally with depth. <u>⑤ It increase by 1 bar</u> for every 10 meters. It follows that a diver at a depth of 10 meters experiences a pressure of 2 bar, and to stabilize pressure, the supply of a breathing mixture under a pressure of 2 atmospheres is required."
  ],
  "options": [
   "equal to 16-18 tons per square meter",
-  "the pressure of the water also acts on the human body",
+  "in addition to atmospheric pressure",
   "to avoid feeling the pressure",
   "is supplied to the diver",
   "It increase by 1 bar"
@@ -667,11 +667,11 @@ QUIZ_DATA.items.push(
  "type": "어법",
  "instruction": "다음 글의 밑줄 친 ①~⑤ 중, 어법상 틀린 것은?",
  "paragraphs": [
-  "Patterns such as infinite scroll, autoplaying videos, or <u>① requiring an account just to make a purchase</u> all interfere with the user’s control over their own experience. From a sustainability perspective, many of these patterns encourage overconsumption of data and attention. Infinite scroll <u>② keeps loading new content</u> whether the user wants it or not, increasing data usage and device processing. <u>③ Autoplay forces media to load and play</u> even for people who may never watch it. These choices consume more energy on both the user’s device and the servers delivering the content. Take the decision by a popular music streaming platform to replace static album artwork with short video loops by default. This change significantly increases data usage and battery consumption, while the option to disable it <u>④ is buried deep in the settings</u>. As a result, most users consume more resources unless they actively search for a way to opt out. It is important to acknowledge that web design always nudges behavior in some way. Showing consequences and highlighting options are all forms of influence. The ethical line is not whether nudging exists, but whether it is <u>⑤ transparent, reversible, and aligning with</u> the user’s interests. In many cases, the most responsible approach is to make the lower‐impact option the default, while keeping alternatives clearly available. Defaults are powerful, and when chosen carefully, they can reduce environmental impact without removing user agency."
+  "Patterns such as infinite scroll, autoplaying videos, or <u>① requiring an account just to make a purchase</u> all interfere with the user’s control over their own experience. From a sustainability perspective, many of these patterns encourage overconsumption of data and attention. Infinite scroll keeps loading new content <u>② whether the user wants it or not</u>, increasing data usage and device processing. <u>③ Autoplay forces media to load and play</u> even for people who may never watch it. These choices consume more energy on both the user’s device and the servers delivering the content. Take the decision by a popular music streaming platform to replace static album artwork with short video loops by default. This change significantly increases data usage and battery consumption, while the option to disable it <u>④ is buried deep in the settings</u>. As a result, most users consume more resources unless they actively search for a way to opt out. It is important to acknowledge that web design always nudges behavior in some way. Showing consequences and highlighting options are all forms of influence. The ethical line is not whether nudging exists, but whether it is <u>⑤ transparent, reversible, and aligning with</u> the user’s interests. In many cases, the most responsible approach is to make the lower‐impact option the default, while keeping alternatives clearly available. Defaults are powerful, and when chosen carefully, they can reduce environmental impact without removing user agency."
  ],
  "options": [
   "requiring an account just to make a purchase",
-  "keeps loading new content",
+  "whether the user wants it or not",
   "Autoplay forces media to load and play",
   "is buried deep in the settings",
   "transparent, reversible, and aligning with"

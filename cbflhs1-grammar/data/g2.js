@@ -237,17 +237,17 @@ QUIZ_DATA.items.push(
  "type": "어법",
  "instruction": "다음 글의 밑줄 친 ①~⑤ 중, 어법상 옳은 것은?",
  "paragraphs": [
-  "In recent years, the number of illegal actions in particular at the corporate level <u>① have grown</u>, or at least the number of cases that came to light, increased. Such misconduct has often only been exposed because brave informants <u>② has risked a great deal</u> in order to put an end to it. Hence, it is no surprise that <u>③ whistleblower protection has come into focus</u>. If violations of law and order go undetected and unpunished for years because employees of a company fear to report illegal activities for fear of reprisals or consequences, it can have several negative effects. <u>④ It can harms the company itself</u>, but also third-parties, the economy in general, the general public, and even the rule of law could be affected. Protecting those who would assist in reducing unlawful or even criminal <u>⑤ behaviour have two main functions</u>: Protecting the individual’s actions as well as protecting the public good. A well-balanced whistleblower protection may have positive effects on both of these."
+  "In recent years, the number of illegal actions in particular at the corporate level has grown, or at least the number of cases that came to light, increased. <u>① Such misconduct have often only been exposed</u> because brave informants <u>② has risked a great deal</u> in order to put an end to it. Hence, it is no surprise that <u>③ whistleblower protection has come into focus</u>. If violations of law and order go undetected and unpunished for years because employees of a company fear to report illegal activities for fear of reprisals or consequences, it can have several negative effects. <u>④ It can harms the company itself</u>, but also third-parties, the economy in general, the general public, and even the rule of law could be affected. Protecting those who would assist in reducing unlawful or even criminal <u>⑤ behaviour have two main functions</u>: Protecting the individual’s actions as well as protecting the public good. A well-balanced whistleblower protection may have positive effects on both of these."
  ],
  "options": [
-  "have grown",
+  "Such misconduct have often only been exposed",
   "has risked a great deal",
   "whistleblower protection has come into focus",
   "It can harms the company itself",
   "behaviour have two main functions"
  ],
  "answer": 2,
- "why": "③ 주어 whistleblower protection이 단수이고 현재완료 has come이 맞으므로 옳습니다. ① 주어 brave informants가 복수이므로 have risked가 되어야 합니다. ② 주어 the number(~의 수)는 단수 취급하므로 has grown이 되어야 합니다. ④ 조동사 can 뒤에는 동사원형 harm이 와야 합니다. ⑤ 동명사구 Protecting ~ 전체가 주어이므로 단수 동사 has가 되어야 합니다.",
+ "why": "③ 주어 whistleblower protection이 단수이고 현재완료 has come이 맞으므로 옳습니다. ① 주어 brave informants가 복수이므로 have risked가 되어야 합니다. ② 주어 Such misconduct가 단수이므로 has been exposed가 되어야 합니다. ④ 조동사 can 뒤에는 동사원형 harm이 와야 합니다. ⑤ 동명사구 Protecting ~ 전체가 주어이므로 단수 동사 has가 되어야 합니다.",
  "fixed": true
 },
 {
@@ -377,12 +377,12 @@ QUIZ_DATA.items.push(
  "type": "어법",
  "instruction": "다음 글의 밑줄 친 ①~⑤ 중, 어법상 틀린 것은?",
  "paragraphs": [
-  "Subsidies, taxes, and regulations <u>① can all lead to power plants</u> that pollute less by switching away from coal. In all cases, profits can be higher from making the transition, even taking the related costs into account. The power plants <u>② prefer subsidies over regulations</u> or taxes. The reason is obvious. They prefer to receive money from the government <u>③ rather than pay the costs themselves</u>. But the “expansion” of their opportunity set through subsidies has to be matched by the contraction of the opportunity set of others. The electricity companies’ “freedom” is decreased at the expense of the ordinary individual, <u>④ who must suffer from increased taxation</u> to pay for the subsidy. Moreover, from the perspective of pure efficiency, <u>⑤ the subsidy distort the economy</u> because the electricity company is not facing the full costs of what it does, even if it is successful in limiting emissions. Indeed, electricity prices may end up lower than they should be and electricity consumption higher, which will worsen global warming, even though the emissions per unit of electricity have been reduced."
+  "Subsidies, taxes, and regulations <u>① can all lead to power plants</u> that pollute less by switching away from coal. In all cases, profits can be higher from making the transition, even taking the related costs into account. The power plants <u>② prefer subsidies over regulations</u> or taxes. The reason is obvious. <u>③ They prefer to receive money from the government</u> rather than pay the costs themselves. But the “expansion” of their opportunity set through subsidies has to be matched by the contraction of the opportunity set of others. The electricity companies’ “freedom” is decreased at the expense of the ordinary individual, <u>④ who must suffer from increased taxation</u> to pay for the subsidy. Moreover, from the perspective of pure efficiency, <u>⑤ the subsidy distort the economy</u> because the electricity company is not facing the full costs of what it does, even if it is successful in limiting emissions. Indeed, electricity prices may end up lower than they should be and electricity consumption higher, which will worsen global warming, even though the emissions per unit of electricity have been reduced."
  ],
  "options": [
   "can all lead to power plants",
   "prefer subsidies over regulations",
-  "rather than pay the costs themselves",
+  "They prefer to receive money from the government",
   "who must suffer from increased taxation",
   "the subsidy distort the economy"
  ],
@@ -421,10 +421,10 @@ QUIZ_DATA.items.push(
  "type": "어법",
  "instruction": "다음 글의 밑줄 친 ①~⑤ 중, 어법상 틀린 것은?",
  "paragraphs": [
-  "People, whether customers or otherwise, want to feel heard. When someone calls customer service, asks to speak to a manager, or comes into your office with something on their mind, they want to feel like someone is listening to their concerns and going to address them. But for someone to feel heard, three things have to happen. First, they have to feel like the other person <u>① paid attention to what they said</u>. Second, they have to feel like the other person understood what they said. And third, the other person <u>② has to demonstrate that they listened</u>. <u>③ This last part are key</u>. Imagine talking to someone who provided no response. <u>④ They might have attended to everything we said</u>. They <u>⑤ might even have understood it completely</u>. But without some sort of outward signal that indicates they listened, it’s impossible to know whether or not they actually did."
+  "People, whether customers or otherwise, want to feel heard. When someone calls customer service, asks to speak to a manager, or comes into your office with something on their mind, they want to feel like someone is listening to their concerns and going to address them. But for someone to feel heard, three things have to happen. First, they have to feel like the other person paid attention to what they said. Second, <u>① they have to feel like the other person understood what they said</u>. And third, the other person <u>② has to demonstrate that they listened</u>. <u>③ This last part are key</u>. Imagine talking to someone who provided no response. <u>④ They might have attended to everything we said</u>. They <u>⑤ might even have understood it completely</u>. But without some sort of outward signal that indicates they listened, it’s impossible to know whether or not they actually did."
  ],
  "options": [
-  "paid attention to what they said",
+  "they have to feel like the other person understood what they said",
   "has to demonstrate that they listened",
   "This last part are key",
   "They might have attended to everything we said",
@@ -559,13 +559,13 @@ QUIZ_DATA.items.push(
  "type": "어법",
  "instruction": "다음 글의 밑줄 친 ①~⑤ 중, 어법상 틀린 것은?",
  "paragraphs": [
-  "When people are collaborating face to face they can easily see each other and the range of different <u>① communication cues being used</u>, so the task space is a subset of the communication space. Ishii, a professor at the MIT Media Lab, describes this as seamless communication because there is no functional separation between the task and communication space. However, when people are working remotely, the task space is often separated from the communication space. For example, <u>② when video conferencing</u>, people may have the face of their collaborator on one screen, <u>③ while looked at a shared document</u> on another. In this case, it is <u>④ impossible to see many of</u> the remote collaborator’s communication cues at the same time as looking at the task space. So, there is an artificial seam between the communication space and task space. This is the type of impact of remote communication technology <u>⑤ that needs to be predicted</u> through communication models."
+  "When people are collaborating face to face they can easily see each other and the range of different <u>① communication cues being used</u>, so the task space is a subset of the communication space. Ishii, a professor at the MIT Media Lab, describes this as seamless communication because there is no functional separation between the task and communication space. However, when people are working remotely, the task space is often separated from the communication space. For example, <u>② when video conferencing</u>, people may have the face of their collaborator on one screen, <u>③ while looked at a shared document</u> on another. In this case, it is impossible to see many of the remote collaborator’s communication cues <u>④ at the same time as looking at the task space</u>. So, there is an artificial seam between the communication space and task space. This is the type of impact of remote communication technology <u>⑤ that needs to be predicted</u> through communication models."
  ],
  "options": [
   "communication cues being used",
   "when video conferencing",
   "while looked at a shared document",
-  "impossible to see many of",
+  "at the same time as looking at the task space",
   "that needs to be predicted"
  ],
  "answer": 2,
