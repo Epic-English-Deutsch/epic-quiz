@@ -23,7 +23,7 @@ QUIZ_DATA.items.push(
   "which makes science accessible to everyone"
  ],
  "answer": 4,
- "why": "④ 선행사 Tools like the Foldscope가 복수이므로 which make가 되어야 합니다. ① ‘바로 그 Foldscope였다’는 It ~ that 강조구문, ② might have + 과거분사, ③ be easy to부정사, ⑤ 조동사 must 뒤의 동사원형 meet은 모두 옳습니다.",
+ "why": "⑤ 선행사 Tools like the Foldscope가 복수이므로 which make가 되어야 합니다. ① ‘바로 그 Foldscope였다’는 It ~ that 강조구문, ③ might have + 과거분사, ④ be easy to부정사, ② 조동사 must 뒤의 동사원형 meet은 모두 옳습니다.",
  "fixed": true
 },
 {
@@ -89,7 +89,7 @@ QUIZ_DATA.items.push(
   "it would be helpfully"
  ],
  "answer": 2,
- "why": "③ ‘최근에 연수 과정을 찾아보았다’는 현재완료 have recently searched가 옳습니다. ① 주어 our department가 단수이므로 needs가 되어야 합니다. ② to부정사 to further develop이 되어야 합니다. ④ 선행사 two-week course(단수)에 맞춰 focuses가 되어야 합니다. ⑤ be동사 뒤에는 형용사 보어 helpful이 와야 합니다.",
+ "why": "③ ‘최근에 연수 과정을 찾아보았다’는 현재완료 have recently searched가 옳습니다. ② 주어 our department가 단수이므로 needs가 되어야 합니다. ① to부정사 to further develop이 되어야 합니다. ④ 선행사 two-week course(단수)에 맞춰 focuses가 되어야 합니다. ⑤ be동사 뒤에는 형용사 보어 helpful이 와야 합니다.",
  "fixed": true
 },
 {
@@ -111,7 +111,7 @@ QUIZ_DATA.items.push(
   "After months of quizzes and assignments"
  ],
  "answer": 0,
- "why": "틀린 것은 ② 하나입니다. 조동사 could 뒤에는 동사원형이 와야 하므로 could ruin이 맞습니다. ① 과거시제 was, ③ 주어 my science teacher(단수)에 맞춘 called, ④ 과거시제 forgot, ⑤ 전치사 After + 명사구는 모두 옳습니다.",
+ "why": "틀린 것은 ③ 하나입니다. 조동사 could 뒤에는 동사원형이 와야 하므로 could ruin이 맞습니다. ① 과거시제 was, ④ 주어 my science teacher(단수)에 맞춘 called, ⑤ 과거시제 forgot, ② 전치사 After + 명사구는 모두 옳습니다.",
  "fixed": true
 },
 {
@@ -156,7 +156,7 @@ QUIZ_DATA.items.push(
   "in a different department or company"
  ],
  "answer": 2,
- "why": "④ 주어 They가 ‘바라면서’라는 능동의 뜻을 살려야 하므로 분사구문 hoping이 맞습니다. hope로 쓰면 접속사 없이 두 동사가 이어져 틀립니다. ① the belief와 동격을 이루는 that절, ② 복수 roles를 수식하는 with a similar job title, ③ if절의 현재형 hit, ⑤ 전치사구는 모두 옳습니다.",
+ "why": "③ 주어 They가 ‘바라면서’라는 능동의 뜻을 살려야 하므로 분사구문 hoping이 맞습니다. hope로 쓰면 접속사 없이 두 동사가 이어져 틀립니다. ① the belief와 동격을 이루는 that절, ② 복수 roles를 수식하는 with a similar job title, ④ if절의 현재형 hit, ⑤ 전치사구는 모두 옳습니다.",
  "fixed": true
 },
 {
@@ -296,7 +296,7 @@ QUIZ_DATA.items.push(
   "especially if it relates to fundamental mechanisms"
  ],
  "answer": 3,
- "why": "⑤ 주어 biology가 불가산명사로 단수 취급되므로 is가 되어야 합니다. ① 목적어로 쓰인 의문사 없는 that절의 부정문, ② 조동사 cannot 뒤의 원형 die, ③ 복수 주어 Species such as hydra and the immortal jellyfish에 맞춘 excite, ④ 주어 it(=biology)에 맞춘 relates는 모두 옳습니다.",
+ "why": "④ 주어 biology가 불가산명사로 단수 취급되므로 is가 되어야 합니다. ① 목적어로 쓰인 의문사 없는 that절의 부정문, ② 조동사 cannot 뒤의 원형 die, ③ 복수 주어 Species such as hydra and the immortal jellyfish에 맞춘 excite, ⑤ 주어 it(=biology)에 맞춘 relates는 모두 옳습니다.",
  "fixed": true
 },
 {

@@ -43,7 +43,7 @@ QUIZ_DATA.items.push(
   "5개"
  ],
  "answer": 2,
- "why": "틀린 것은 ②, ③, ⑤ 세 개입니다. ② 전치사 of 뒤에는 동명사가 와야 하므로 capable of examining이 맞습니다. ③ 주어 It(=The Foldscope)이 단수이므로 weighs가 되어야 합니다. ⑤ 과거 사실의 반대를 가정하는 가정법 과거완료이므로 If절에 had given up이 와야 하고 주절의 could not have occurred와 짝을 이룹니다. ① 가주어 It + to부정사, ④ 분사구문 allowing(~하게 하여)은 모두 옳습니다.",
+ "why": "틀린 것은 ①, ②, ⑤ 세 개입니다. ① 전치사 of 뒤에는 동명사가 와야 하므로 capable of examining이 맞습니다. ② 주어 It(=The Foldscope)이 단수이므로 weighs가 되어야 합니다. ⑤ 과거 사실의 반대를 가정하는 가정법 과거완료이므로 If절에 had given up이 와야 하고 주절의 could not have occurred와 짝을 이룹니다. ④ 가주어 It + to부정사, ③ 분사구문 allowing(~하게 하여)은 모두 옳습니다.",
  "fixed": true
 },
 {
@@ -132,7 +132,7 @@ QUIZ_DATA.items.push(
   "be spending"
  ],
  "answer": 2,
- "why": "⑤ 조동사 must 뒤에는 동사원형이 와야 하므로 must attend가 맞습니다. must to attend는 조동사 뒤에 to부정사를 쓴 형태로 틀립니다. ① ‘그것을 만회하기 위해’라는 목적의 to부정사, ② would의 축약 I’d 뒤의 동사원형 be, ③ 전치사 of 뒤의 명사구, ④ 비교급 sweeter를 쓴 의문문은 모두 옳습니다.",
+ "why": "③ 조동사 must 뒤에는 동사원형이 와야 하므로 must attend가 맞습니다. must to attend는 조동사 뒤에 to부정사를 쓴 형태로 틀립니다. ② ‘그것을 만회하기 위해’라는 목적의 to부정사, ⑤ would의 축약 I’d 뒤의 동사원형 be, ④ 전치사 of 뒤의 명사구, ① 비교급 sweeter를 쓴 의문문은 모두 옳습니다.",
  "fixed": true
 },
 {
@@ -154,7 +154,7 @@ QUIZ_DATA.items.push(
   "replace these other identities"
  ],
  "answer": 3,
- "why": "② 문장의 주어인 we에 맞춘 need이므로 옳습니다. ① 주어 The rise(단수)에 맞춰 has led가 되어야 합니다. ③ 주어 global citizenship이 단수이므로 replaces가 되어야 합니다. ④ citizens와 수를 맞춰 복수 citizens of nation-states가 되어야 합니다. ⑤ 가주어 it + 형용사 + to부정사 구조이므로 to do so가 되어야 합니다.",
+ "why": "④ 문장의 주어인 we에 맞춘 need이므로 옳습니다. ③ 주어 The rise(단수)에 맞춰 has led가 되어야 합니다. ⑤ 주어 global citizenship이 단수이므로 replaces가 되어야 합니다. ② citizens와 수를 맞춰 복수 citizens of nation-states가 되어야 합니다. ① 가주어 it + 형용사 + to부정사 구조이므로 to do so가 되어야 합니다.",
  "fixed": true
 },
 {
@@ -225,7 +225,7 @@ QUIZ_DATA.items.push(
   "5개"
  ],
  "answer": 0,
- "why": "틀린 것은 ④ 하나입니다. 주어 Eviatar Zerubavel’s work가 단수이므로 demonstrates가 되어야 하는데 demonstrate를 썼습니다. ① 명사 a clock을 수식하는 현재분사 ticking, ② 부정어 nor가 이끄는 도치 구문 nor are they, ③ 복수 주어 These numbers and patterns에 맞춘 aren’t, ⑤ 선행사 social creations를 받는 목적격 관계대명사 that은 모두 옳습니다.",
+ "why": "틀린 것은 ③ 하나입니다. 주어 Eviatar Zerubavel’s work가 단수이므로 demonstrates가 되어야 하는데 demonstrate를 썼습니다. ① 명사 a clock을 수식하는 현재분사 ticking, ② 부정어 nor가 이끄는 도치 구문 nor are they, ④ 복수 주어 These numbers and patterns에 맞춘 aren’t, ⑤ 선행사 social creations를 받는 목적격 관계대명사 that은 모두 옳습니다.",
  "fixed": true
 },
 {
@@ -445,7 +445,7 @@ QUIZ_DATA.items.push(
   "where they find themselves"
  ],
  "answer": 3,
- "why": "⑤ 동사 made를 수식하는 부사가 필요하므로 elegantly가 맞습니다. 형용사 elegant는 목적어 the point의 상태를 설명하는 형태가 되어 ‘그 요점을 우아하게 만들었다’는 뜻이 되지 않습니다. ① The fact와 동격을 이루는 접속사 that, ② 복수 주어에 맞춘 are, ③ that절 주어 the spatial framework에 맞춘 is, ④ 장소를 나타내는 관계부사 where는 모두 옳습니다.",
+ "why": "④ 동사 made를 수식하는 부사가 필요하므로 elegantly가 맞습니다. 형용사 elegant는 목적어 the point의 상태를 설명하는 형태가 되어 ‘그 요점을 우아하게 만들었다’는 뜻이 되지 않습니다. ① The fact와 동격을 이루는 접속사 that, ② 복수 주어에 맞춘 are, ③ that절 주어 the spatial framework에 맞춘 is, ⑤ 장소를 나타내는 관계부사 where는 모두 옳습니다.",
  "fixed": true
 },
 {
@@ -537,7 +537,7 @@ QUIZ_DATA.items.push(
   "That tree will disturb molecules and make a mess"
  ],
  "answer": 4,
- "why": "④ 주어 That tree에 맞춘 will disturb와 병렬 동사 make가 옳습니다. ① 주어 Many musical instruments가 복수이므로 are made가 되어야 합니다. ② 주어 the perception of color가 단수이므로 occurs가 되어야 합니다. ③ than 뒤에는 명사구 the disturbance가 와야 합니다. ⑤ 주어 sound가 불가산 취급되므로 is가 되어야 합니다.",
+ "why": "⑤ 주어 That tree에 맞춘 will disturb와 병렬 동사 make가 옳습니다. ③ 주어 Many musical instruments가 복수이므로 are made가 되어야 합니다. ① 주어 the perception of color가 단수이므로 occurs가 되어야 합니다. ② than 뒤에는 명사구 the disturbance가 와야 합니다. ④ 주어 sound가 불가산 취급되므로 is가 되어야 합니다.",
  "fixed": true
 },
 {
@@ -581,7 +581,7 @@ QUIZ_DATA.items.push(
   "the more often you hear a statement, the more ‘true’ it sounds"
  ],
  "answer": 4,
- "why": "④ ‘the + 비교급 ~, the + 비교급 …’ 구문으로 ‘~할수록 더 …하다’를 나타내며, 주어 it에 맞춘 sounds도 옳습니다. ① 주어 belief(단수)에 맞춰 went up이 되어야 합니다. ② twenty of the statements가 복수이므로 were repeated가 되어야 합니다. ③ 과거의 연구 과정을 서술하므로 과거형 compared가 되어야 합니다. ⑤ What절은 단수 취급하므로 was가 되어야 합니다.",
+ "why": "⑤ ‘the + 비교급 ~, the + 비교급 …’ 구문으로 ‘~할수록 더 …하다’를 나타내며, 주어 it에 맞춘 sounds도 옳습니다. ④ 주어 belief(단수)에 맞춰 went up이 되어야 합니다. ① twenty of the statements가 복수이므로 were repeated가 되어야 합니다. ② 과거의 연구 과정을 서술하므로 과거형 compared가 되어야 합니다. ③ What절은 단수 취급하므로 was가 되어야 합니다.",
  "fixed": true
 },
 {
@@ -673,7 +673,7 @@ QUIZ_DATA.items.push(
   "5개"
  ],
  "answer": 3,
- "why": "틀린 것은 ①, ②, ③, ⑤ 네 개입니다. ① 주어 Patterns(복수)에 맞춰 interfere가 되어야 합니다. ② 주어 many of these patterns(복수)에 맞춰 encourage가 되어야 합니다. ③ the option to disable it이 ‘묻혀 있는’ 대상이므로 수동태 is buried가 되어야 합니다. ⑤ transparent, reversible, and aligned로 형용사 보어가 병렬을 이루어야 합니다. ④ 주어 they가 ‘선택되는’ 대상이므로 과거분사 chosen은 옳습니다.",
+ "why": "틀린 것은 ①, ②, ③, ④ 네 개입니다. ① 주어 Patterns(복수)에 맞춰 interfere가 되어야 합니다. ② 주어 many of these patterns(복수)에 맞춰 encourage가 되어야 합니다. ③ the option to disable it이 ‘묻혀 있는’ 대상이므로 수동태 is buried가 되어야 합니다. ④ transparent, reversible, and aligned로 형용사 보어가 병렬을 이루어야 합니다. ⑤ 주어 they가 ‘선택되는’ 대상이므로 과거분사 chosen은 옳습니다.",
  "fixed": true
 }
 );

@@ -69,7 +69,7 @@ QUIZ_DATA.items.push(
   "are now expanding to include animals"
  ],
  "answer": 1,
- "why": "③ ‘팔과 다리를 만들기 위해’라는 목적을 나타내는 to부정사이므로 to create가 맞습니다. to creating은 전치사 to 뒤에 동명사를 쓴 형태로 틀립니다. ① 전치사구 for the benefit of, ② ‘아주 낮은 비용으로’라는 전치사구, ④ 주어 They에 맞춘 provide와 병렬 목적어, ⑤ 주어 Scientists’ efforts(복수)에 맞춘 are now expanding은 모두 옳습니다.",
+ "why": "② ‘팔과 다리를 만들기 위해’라는 목적을 나타내는 to부정사이므로 to create가 맞습니다. to creating은 전치사 to 뒤에 동명사를 쓴 형태로 틀립니다. ① 전치사구 for the benefit of, ③ ‘아주 낮은 비용으로’라는 전치사구, ④ 주어 They에 맞춘 provide와 병렬 목적어, ⑤ 주어 Scientists’ efforts(복수)에 맞춘 are now expanding은 모두 옳습니다.",
  "fixed": true
 },
 {
@@ -247,7 +247,7 @@ QUIZ_DATA.items.push(
   "behaviour have two main functions"
  ],
  "answer": 2,
- "why": "③ 주어 whistleblower protection이 단수이고 현재완료 has come이 맞으므로 옳습니다. ① 주어 brave informants가 복수이므로 have risked가 되어야 합니다. ② 주어 Such misconduct가 단수이므로 has been exposed가 되어야 합니다. ④ 조동사 can 뒤에는 동사원형 harm이 와야 합니다. ⑤ 동명사구 Protecting ~ 전체가 주어이므로 단수 동사 has가 되어야 합니다.",
+ "why": "③ 주어 whistleblower protection이 단수이고 현재완료 has come이 맞으므로 옳습니다. ② 주어 brave informants가 복수이므로 have risked가 되어야 합니다. ① 주어 Such misconduct가 단수이므로 has been exposed가 되어야 합니다. ④ 조동사 can 뒤에는 동사원형 harm이 와야 합니다. ⑤ 동명사구 Protecting ~ 전체가 주어이므로 단수 동사 has가 되어야 합니다.",
  "fixed": true
 },
 {
@@ -269,7 +269,7 @@ QUIZ_DATA.items.push(
   "5개"
  ],
  "answer": 1,
- "why": "틀린 것은 ②와 ④ 두 개입니다. ② 주어 employees가 복수이므로 fear to report가 되어야 합니다. ④ 문장의 주어 자리이므로 동명사 Protecting이 되어야 합니다. ① 선행사 cases를 받는 주격 관계대명사 that과 과거동사 came, ③ 조동사 could 뒤의 수동태 be affected, ⑤ 전치사 for + 명사구는 모두 옳습니다.",
+ "why": "틀린 것은 ②와 ⑤ 두 개입니다. ② 주어 employees가 복수이므로 fear to report가 되어야 합니다. ⑤ 문장의 주어 자리이므로 동명사 Protecting이 되어야 합니다. ① 선행사 cases를 받는 주격 관계대명사 that과 과거동사 came, ④ 조동사 could 뒤의 수동태 be affected, ③ 전치사 for + 명사구는 모두 옳습니다.",
  "fixed": true
 },
 {
@@ -431,7 +431,7 @@ QUIZ_DATA.items.push(
   "might even have understood it completely"
  ],
  "answer": 2,
- "why": "⑤ 주어 This last part가 단수이므로 is가 되어야 합니다. ① 주어 the other person(단수)에 맞춘 has to, ②·③ 조동사 might 뒤의 현재완료 have + 과거분사, ④ 전치사 to의 목적어로 쓰인 what절은 모두 옳습니다.",
+ "why": "③ 주어 This last part가 단수이므로 is가 되어야 합니다. ② 주어 the other person(단수)에 맞춘 has to, ④·⑤ 조동사 might 뒤의 현재완료 have + 과거분사, ① 전치사 to의 목적어로 쓰인 what절은 모두 옳습니다.",
  "fixed": true
 },
 {
@@ -479,7 +479,7 @@ QUIZ_DATA.items.push(
   "Without places, beings will be only abstractions"
  ],
  "answer": 3,
- "why": "② 주어 Georges Poulet이 ‘글을 쓰면서’ 한 말을 인용하는 능동의 현재분사 writing과, the space를 수식하는 과거분사 created가 모두 옳습니다. ① 주어 This intertwining이 단수이므로 challenges가 되어야 합니다. ③ ‘~에 외부의’라는 뜻의 exterior to가 맞습니다. ④ Without으로 시작하는 현재 사실의 반대 가정이므로 would be가 되어야 합니다. ⑤ as (is) commonly supposed에서 수동의 과거분사 supposed가 맞습니다.",
+ "why": "④ 주어 Georges Poulet이 ‘글을 쓰면서’ 한 말을 인용하는 능동의 현재분사 writing과, the space를 수식하는 과거분사 created가 모두 옳습니다. ① 주어 This intertwining이 단수이므로 challenges가 되어야 합니다. ② ‘~에 외부의’라는 뜻의 exterior to가 맞습니다. ⑤ Without으로 시작하는 현재 사실의 반대 가정이므로 would be가 되어야 합니다. ③ as (is) commonly supposed에서 수동의 과거분사 supposed가 맞습니다.",
  "fixed": true
 },
 {
@@ -501,7 +501,7 @@ QUIZ_DATA.items.push(
   "physicists don’t attempt explaining"
  ],
  "answer": 4,
- "why": "④ attempt는 목적어로 to부정사를 취하므로 don’t attempt to explain이 맞습니다. attempt explaining은 어법에 맞지 않습니다. ① little knowledge에 맞춘 단수 was, ② take A as a given 구문의 과거형, ③ 복수 주어 we에 맞춘 need, ⑤ 주어 Wallace and Darwin이 ‘제시한’ 능동태 presented는 모두 옳습니다.",
+ "why": "⑤ attempt는 목적어로 to부정사를 취하므로 don’t attempt to explain이 맞습니다. attempt explaining은 어법에 맞지 않습니다. ② little knowledge에 맞춘 단수 was, ③ take A as a given 구문의 과거형, ④ 복수 주어 we에 맞춘 need, ① 주어 Wallace and Darwin이 ‘제시한’ 능동태 presented는 모두 옳습니다.",
  "fixed": true
 },
 {
@@ -683,7 +683,7 @@ QUIZ_DATA.items.push(
   "when chosen carefully"
  ],
  "answer": 4,
- "why": "④ when (they are) chosen carefully에서 주어 they(=defaults)가 ‘선택되는’ 대상이므로 과거분사 chosen이 맞습니다. ① 주어 This change가 단수이므로 increases가 되어야 합니다. ② 주어 they에 맞춰 search가 되어야 합니다. ③ 동명사구 주어가 and로 연결되어 복수 취급되므로 are가 되어야 합니다. ⑤ 명사 the decision을 수식하는 to부정사이므로 to replace가 되어야 합니다.",
+ "why": "⑤ when (they are) chosen carefully에서 주어 they(=defaults)가 ‘선택되는’ 대상이므로 과거분사 chosen이 맞습니다. ② 주어 This change가 단수이므로 increases가 되어야 합니다. ③ 주어 they에 맞춰 search가 되어야 합니다. ④ 동명사구 주어가 and로 연결되어 복수 취급되므로 are가 되어야 합니다. ① 명사 the decision을 수식하는 to부정사이므로 to replace가 되어야 합니다.",
  "fixed": true
 }
 );
