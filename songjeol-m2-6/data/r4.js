@@ -5,7 +5,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "1",
  "num": 1,
- "title": "어휘 · Unbelievable",
+ "title": "",
  "type": "어휘",
  "instruction": "밑줄 친 부분의 의미로 가장 알맞은 것은?",
  "paragraphs": [
@@ -27,7 +27,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "2",
  "num": 2,
- "title": "어휘 · government",
+ "title": "",
  "type": "어휘",
  "instruction": "빈칸에 들어갈 말로 알맞은 것은?",
  "paragraphs": [
@@ -49,7 +49,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "3",
  "num": 3,
- "title": "숙어 · take a picture of",
+ "title": "",
  "type": "숙어",
  "instruction": "빈칸에 들어갈 말로 알맞은 것은?",
  "paragraphs": [
@@ -71,7 +71,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "4",
  "num": 4,
- "title": "대화 · 추천 요청",
+ "title": "",
  "type": "대화",
  "instruction": "대화의 빈칸에 들어갈 말로 가장 알맞은 것은?",
  "paragraphs": [
@@ -94,7 +94,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "5",
  "num": 5,
- "title": "대화 · 목적",
+ "title": "",
  "type": "대화",
  "instruction": "다음 대화의 목적으로 가장 알맞은 것은?",
  "paragraphs": [
@@ -119,7 +119,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "6",
  "num": 6,
- "title": "대화 · 사실 확인",
+ "title": "",
  "type": "대화",
  "instruction": "다음 대화에서 알 수 있는 사실로 알맞은 것은?",
  "paragraphs": [
@@ -144,7 +144,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "7",
  "num": 7,
- "title": "문법 · 지각동사 의미",
+ "title": "",
  "type": "어법",
  "instruction": "빈칸에 들어갈 말로 알맞은 것은?",
  "paragraphs": [
@@ -166,7 +166,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "8",
  "num": 8,
- "title": "문법 · 지각동사 과거분사",
+ "title": "",
  "type": "어법",
  "instruction": "빈칸에 들어갈 말로 알맞은 것은?",
  "paragraphs": [
@@ -188,7 +188,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "9",
  "num": 9,
- "title": "문법 · 지각동사 오류",
+ "title": "",
  "type": "어법",
  "instruction": "다음 문장 중 어법상 틀린 것은?",
  "paragraphs": [],
@@ -208,7 +208,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "10",
  "num": 10,
- "title": "문법 · 동사 구분",
+ "title": "",
  "type": "어법",
  "instruction": "다음 중 목적격보어로 to부정사를 취하는 동사끼리 묶인 것은?",
  "paragraphs": [],
@@ -228,7 +228,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "11",
  "num": 11,
- "title": "문법 · so~that 결합",
+ "title": "",
  "type": "어법",
  "instruction": "두 문장을 so ~ that을 이용해 한 문장으로 바르게 바꾼 것은?",
  "paragraphs": [
@@ -250,7 +250,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "12",
  "num": 12,
- "title": "문법 · so~that → too~to",
+ "title": "",
  "type": "어법",
  "instruction": "다음 문장을 의미가 같도록 바꿔 쓴 것으로 알맞은 것은?",
  "paragraphs": [
@@ -272,7 +272,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "13",
  "num": 13,
- "title": "문법 · too~to → so~that",
+ "title": "",
  "type": "어법",
  "instruction": "다음 문장을 의미가 같도록 바꿔 쓴 것으로 알맞은 것은?",
  "paragraphs": [
@@ -294,7 +294,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "14",
  "num": 14,
- "title": "문법 · enough to",
+ "title": "",
  "type": "어법",
  "instruction": "빈칸에 들어갈 말로 알맞은 것은?",
  "paragraphs": [
@@ -316,7 +316,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "15",
  "num": 15,
- "title": "문법 · (A)(B)(C)",
+ "title": "",
  "type": "어법",
  "instruction": "빈칸 (A), (B), (C)에 들어갈 말로 바르게 짝지어진 것은?",
  "paragraphs": [
@@ -338,7 +338,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "16",
  "num": 16,
- "title": "문법 · 옳은 문장 개수",
+ "title": "",
  "type": "어법",
  "instruction": "다음 중 어법상 옳은 문장의 개수는?",
  "paragraphs": [
@@ -364,7 +364,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "17",
  "num": 17,
- "title": "문법 · so that",
+ "title": "",
  "type": "어법",
  "instruction": "빈칸에 들어갈 말로 알맞은 것은?",
  "paragraphs": [
@@ -386,7 +386,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "18",
  "num": 18,
- "title": "문법 · 밑줄 오류",
+ "title": "",
  "type": "어법",
  "instruction": "밑줄 친 ①~⑤ 중 어법상 틀린 것은?",
  "paragraphs": [
@@ -408,7 +408,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "19",
  "num": 19,
- "title": "문법 · 같은 의미",
+ "title": "",
  "type": "어법",
  "instruction": "다음 문장과 의미가 같은 것은?",
  "paragraphs": [
@@ -430,7 +430,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "20",
  "num": 20,
- "title": "문법 · 사역동사",
+ "title": "",
  "type": "어법",
  "instruction": "빈칸에 들어갈 말로 알맞은 것은?",
  "paragraphs": [
@@ -452,7 +452,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "21",
  "num": 21,
- "title": "문법 · 지각동사 동사원형",
+ "title": "",
  "type": "어법",
  "instruction": "다음 우리말과 같은 뜻이 되도록 (A), (B)에 들어갈 말로 바르게 짝지어진 것은?",
  "paragraphs": [
@@ -475,7 +475,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "22",
  "num": 22,
- "title": "문법 · enough + 명사",
+ "title": "",
  "type": "어법",
  "instruction": "빈칸에 들어갈 말로 알맞은 것은?",
  "paragraphs": [
@@ -497,7 +497,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "23",
  "num": 23,
- "title": "문법 · 목적격보어 not to부정사",
+ "title": "",
  "type": "어법",
  "instruction": "빈칸에 들어갈 말로 알맞은 것은?",
  "paragraphs": [
@@ -519,7 +519,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "24",
  "num": 24,
- "title": "문법 · 대화 (A)(B)",
+ "title": "",
  "type": "어법",
  "instruction": "대화의 빈칸 (A), (B)에 들어갈 말로 바르게 짝지어진 것은?",
  "paragraphs": [
@@ -543,7 +543,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "25",
  "num": 25,
- "title": "문법 · 영작",
+ "title": "",
  "type": "어법",
  "instruction": "다음 우리말을 영어로 바르게 옮긴 것은?",
  "paragraphs": [
@@ -565,7 +565,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "26",
  "num": 26,
- "title": "문법 · 밑줄 어법(본문)",
+ "title": "",
  "type": "어법",
  "instruction": "다음 글의 밑줄 친 부분 중 어법상 틀린 것은?",
  "paragraphs": [
@@ -587,7 +587,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "27",
  "num": 27,
- "title": "독해 · 내용 일치",
+ "title": "",
  "type": "독해",
  "instruction": "다음 글의 내용과 일치하는 것은?",
  "paragraphs": [
@@ -610,7 +610,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "28",
  "num": 28,
- "title": "독해 · 내용 불일치",
+ "title": "",
  "type": "독해",
  "instruction": "다음 글의 내용과 일치하지 않는 것은?",
  "paragraphs": [
@@ -633,7 +633,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "29",
  "num": 29,
- "title": "독해 · 사건 순서",
+ "title": "",
  "type": "독해",
  "instruction": "다음 일을 일어난 순서대로 바르게 배열한 것은?",
  "paragraphs": [
@@ -659,7 +659,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "30",
  "num": 30,
- "title": "독해 · 문장 삽입",
+ "title": "",
  "type": "독해",
  "instruction": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 알맞은 곳은?",
  "paragraphs": [
@@ -682,7 +682,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "31",
  "num": 31,
- "title": "독해 · 지칭",
+ "title": "",
  "type": "독해",
  "instruction": "밑줄 친 This event가 가리키는 것으로 가장 알맞은 것은?",
  "paragraphs": [
@@ -704,7 +704,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "32",
  "num": 32,
- "title": "독해 · 연결어",
+ "title": "",
  "type": "독해",
  "instruction": "빈칸에 들어갈 말로 알맞은 것은?",
  "paragraphs": [
@@ -726,7 +726,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "33",
  "num": 33,
- "title": "독해 · 지각동사 문장",
+ "title": "",
  "type": "독해",
  "instruction": "다음 글에서 지각동사가 쓰인 문장으로 알맞은 것은?",
  "paragraphs": [
@@ -749,7 +749,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "34",
  "num": 34,
- "title": "독해 · so~that 문장",
+ "title": "",
  "type": "독해",
  "instruction": "다음 글에서 so ~ that 구문이 쓰인 문장으로 알맞은 것은?",
  "paragraphs": [
@@ -772,7 +772,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "35",
  "num": 35,
- "title": "독해 · 요약",
+ "title": "",
  "type": "독해",
  "instruction": "다음 글을 요약한 문장의 빈칸에 들어갈 말로 가장 알맞은 것은?",
  "paragraphs": [
@@ -796,7 +796,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "36",
  "num": 36,
- "title": "독해 · 어법",
+ "title": "",
  "type": "독해",
  "instruction": "다음 글의 밑줄 친 부분 중 어법상 틀린 것은?",
  "paragraphs": [
@@ -818,7 +818,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "37",
  "num": 37,
- "title": "독해 · 추론",
+ "title": "",
  "type": "독해",
  "instruction": "다음 글의 내용으로 보아 알 수 있는 것으로 가장 알맞은 것은?",
  "paragraphs": [
@@ -841,7 +841,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "38",
  "num": 38,
- "title": "독해 · 문장 의미",
+ "title": "",
  "type": "독해",
  "instruction": "밑줄 친 문장의 의미로 가장 알맞은 것은?",
  "paragraphs": [
@@ -863,7 +863,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "39",
  "num": 39,
- "title": "독해 · 어휘",
+ "title": "",
  "type": "독해",
  "instruction": "빈칸에 들어갈 말로 알맞은 것은?",
  "paragraphs": [
@@ -885,7 +885,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "40",
  "num": 40,
- "title": "독해 · 종합",
+ "title": "",
  "type": "독해",
  "instruction": "다음 글의 내용과 일치하지 않는 것은?",
  "paragraphs": [
@@ -910,7 +910,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "41",
  "num": 41,
- "title": "독해 · 빈칸",
+ "title": "",
  "type": "독해",
  "instruction": "빈칸에 들어갈 말로 알맞은 것은?",
  "paragraphs": [
@@ -932,7 +932,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "42",
  "num": 42,
- "title": "독해 · 문장 순서",
+ "title": "",
  "type": "독해",
  "instruction": "다음 문장들을 자연스럽게 이어지도록 순서대로 바르게 배열한 것은?",
  "paragraphs": [
@@ -957,7 +957,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "43",
  "num": 43,
- "title": "독해 · 문장 삽입",
+ "title": "",
  "type": "독해",
  "instruction": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 알맞은 곳은?",
  "paragraphs": [
@@ -980,7 +980,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "44",
  "num": 44,
- "title": "독해 · 문장 삽입",
+ "title": "",
  "type": "독해",
  "instruction": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 알맞은 곳은?",
  "paragraphs": [
@@ -1003,7 +1003,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "45",
  "num": 45,
- "title": "독해 · 빈칸",
+ "title": "",
  "type": "독해",
  "instruction": "빈칸에 들어갈 말로 가장 알맞은 것은?",
  "paragraphs": [
@@ -1025,7 +1025,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "46",
  "num": 46,
- "title": "독해 · 문맥상 낱말",
+ "title": "",
  "type": "독해",
  "instruction": "다음 글에서 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
  "paragraphs": [
@@ -1047,7 +1047,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "47",
  "num": 47,
- "title": "독해 · 인물 카드",
+ "title": "",
  "type": "독해",
  "instruction": "윗글의 내용으로 보아 <보기>의 인물 카드를 완성할 때, (A), (B)에 들어갈 말로 바르게 짝지어진 것은?",
  "paragraphs": [
@@ -1073,7 +1073,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "48",
  "num": 48,
- "title": "독해 · 연도 확인",
+ "title": "",
  "type": "독해",
  "instruction": "다음 글에서 1958년에 있었던 일로 알맞은 것은?",
  "paragraphs": [
@@ -1095,7 +1095,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "49",
  "num": 49,
- "title": "독해 · 해석",
+ "title": "",
  "type": "독해",
  "instruction": "다음 문장의 우리말 해석으로 가장 알맞은 것은?",
  "paragraphs": [
@@ -1117,7 +1117,7 @@ QUIZ_DATA.items.push(
  "cat": "r4",
  "no": "50",
  "num": 50,
- "title": "독해 · 추론",
+ "title": "",
  "type": "독해",
  "instruction": "다음 글의 내용으로 보아, Schofield 박사가 위험을 무릅쓰고 3·1운동 현장을 찍은 까닭으로 가장 알맞은 것은?",
  "paragraphs": [

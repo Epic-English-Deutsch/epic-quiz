@@ -5,7 +5,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "1",
  "num": 1,
- "title": "내용 일치",
+ "title": "",
  "type": "독해",
  "instruction": "다음 글의 내용과 일치하는 것은?",
  "paragraphs": [
@@ -30,7 +30,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "2",
  "num": 2,
- "title": "내용 불일치",
+ "title": "",
  "type": "독해",
  "instruction": "다음 글의 내용과 일치하지 않는 것은?",
  "paragraphs": [
@@ -55,7 +55,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "3",
  "num": 3,
- "title": "내용 일치 (1~9)",
+ "title": "",
  "type": "독해",
  "instruction": "다음 글의 내용과 일치하는 것은?",
  "paragraphs": [
@@ -77,7 +77,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "4",
  "num": 4,
- "title": "내용 일치 (10~16)",
+ "title": "",
  "type": "독해",
  "instruction": "다음 글의 내용과 일치하는 것은?",
  "paragraphs": [
@@ -99,7 +99,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "5",
  "num": 5,
- "title": "사건 순서",
+ "title": "",
  "type": "독해",
  "instruction": "다음 글에 나타난 Schofield 박사의 일을 일어난 순서대로 바르게 배열한 것은?",
  "paragraphs": [
@@ -124,7 +124,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "6",
  "num": 6,
- "title": "인물 정보",
+ "title": "",
  "type": "독해",
  "instruction": "다음 중 Seok Hopil에 대한 설명으로 옳지 않은 것은?",
  "paragraphs": [
@@ -146,7 +146,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "7",
  "num": 7,
- "title": "언급되지 않은 내용",
+ "title": "",
  "type": "독해",
  "instruction": "다음 글에 언급되지 않은 것은?",
  "paragraphs": [
@@ -168,7 +168,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "8",
  "num": 8,
- "title": "세부 내용 (연도)",
+ "title": "",
  "type": "독해",
  "instruction": "다음 글에서 1920년에 있었던 일로 알맞은 것은?",
  "paragraphs": [
@@ -190,7 +190,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "9",
  "num": 9,
- "title": "함의 추론",
+ "title": "",
  "type": "독해",
  "instruction": "다음 글의 마지막 문장이 함의하는 바로 가장 알맞은 것은?",
  "paragraphs": [
@@ -212,7 +212,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "10",
  "num": 10,
- "title": "인물의 성격",
+ "title": "",
  "type": "독해",
  "instruction": "다음 글의 내용으로 보아 Schofield 박사의 성격으로 가장 알맞은 것은?",
  "paragraphs": [
@@ -237,7 +237,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "11",
  "num": 11,
- "title": "빈칸 추론 · so~that",
+ "title": "",
  "type": "독해",
  "instruction": "빈칸에 들어갈 말로 알맞은 것은?",
  "paragraphs": [
@@ -259,7 +259,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "12",
  "num": 12,
- "title": "빈칸 추론 · even",
+ "title": "",
  "type": "독해",
  "instruction": "빈칸에 들어갈 말로 알맞은 것은?",
  "paragraphs": [
@@ -281,7 +281,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "13",
  "num": 13,
- "title": "빈칸 추론 · learn about",
+ "title": "",
  "type": "독해",
  "instruction": "빈칸에 들어갈 말로 알맞은 것은?",
  "paragraphs": [
@@ -303,7 +303,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "14",
  "num": 14,
- "title": "빈칸 추론 · especially",
+ "title": "",
  "type": "독해",
  "instruction": "빈칸에 들어갈 말로 알맞은 것은?",
  "paragraphs": [
@@ -325,7 +325,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "15",
  "num": 15,
- "title": "빈칸 추론 · right",
+ "title": "",
  "type": "독해",
  "instruction": "빈칸에 들어갈 말로 알맞은 것은?",
  "paragraphs": [
@@ -347,7 +347,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "16",
  "num": 16,
- "title": "빈칸 추론 · invitation",
+ "title": "",
  "type": "독해",
  "instruction": "빈칸에 들어갈 말로 알맞은 것은?",
  "paragraphs": [
@@ -369,7 +369,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "17",
  "num": 17,
- "title": "지칭 추론 · It",
+ "title": "",
  "type": "독해",
  "instruction": "밑줄 친 It이 가리키는 것으로 가장 알맞은 것은?",
  "paragraphs": [
@@ -391,7 +391,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "18",
  "num": 18,
- "title": "지칭 추론 · them",
+ "title": "",
  "type": "독해",
  "instruction": "밑줄 친 them이 가리키는 것으로 가장 알맞은 것은?",
  "paragraphs": [
@@ -413,7 +413,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "19",
  "num": 19,
- "title": "지칭 추론 · the event",
+ "title": "",
  "type": "독해",
  "instruction": "밑줄 친 the event가 가리키는 것으로 가장 알맞은 것은?",
  "paragraphs": [
@@ -435,7 +435,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "20",
  "num": 20,
- "title": "연결어 · but",
+ "title": "",
  "type": "독해",
  "instruction": "빈칸에 들어갈 말로 알맞은 것은?",
  "paragraphs": [
@@ -457,7 +457,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "21",
  "num": 21,
- "title": "문장 삽입 1",
+ "title": "",
  "type": "독해",
  "instruction": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 알맞은 곳은?",
  "paragraphs": [
@@ -480,7 +480,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "22",
  "num": 22,
- "title": "문장 삽입 2",
+ "title": "",
  "type": "독해",
  "instruction": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 알맞은 곳은?",
  "paragraphs": [
@@ -503,7 +503,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "23",
  "num": 23,
- "title": "문장 삽입 3",
+ "title": "",
  "type": "독해",
  "instruction": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 알맞은 곳은?",
  "paragraphs": [
@@ -526,7 +526,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "24",
  "num": 24,
- "title": "무관한 문장",
+ "title": "",
  "type": "독해",
  "instruction": "다음 글에서 전체 흐름과 관계없는 문장은?",
  "paragraphs": [
@@ -548,7 +548,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "25",
  "num": 25,
- "title": "문장 순서 (4문장)",
+ "title": "",
  "type": "독해",
  "instruction": "다음 문장들을 자연스럽게 이어지도록 순서대로 바르게 배열한 것은?",
  "paragraphs": [
@@ -573,7 +573,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "26",
  "num": 26,
- "title": "문장 순서 (5문장)",
+ "title": "",
  "type": "독해",
  "instruction": "다음 문장들을 자연스럽게 이어지도록 순서대로 바르게 배열한 것은?",
  "paragraphs": [
@@ -598,7 +598,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "27",
  "num": 27,
- "title": "요약문 완성",
+ "title": "",
  "type": "독해",
  "instruction": "다음 글을 요약한 문장의 빈칸 (A), (B)에 들어갈 말로 바르게 짝지어진 것은?",
  "paragraphs": [
@@ -620,7 +620,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "28",
  "num": 28,
- "title": "글의 제목",
+ "title": "",
  "type": "독해",
  "instruction": "다음 글의 제목으로 가장 알맞은 것은?",
  "paragraphs": [
@@ -644,7 +644,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "29",
  "num": 29,
- "title": "글의 주제",
+ "title": "",
  "type": "독해",
  "instruction": "다음 글의 주제로 가장 알맞은 것은?",
  "paragraphs": [
@@ -668,7 +668,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "30",
  "num": 30,
- "title": "필자의 태도",
+ "title": "",
  "type": "독해",
  "instruction": "다음 글에 나타난 필자의 태도로 가장 알맞은 것은?",
  "paragraphs": [
@@ -692,7 +692,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "31",
  "num": 31,
- "title": "어법 · 관계대명사 who",
+ "title": "",
  "type": "어법",
  "instruction": "빈칸에 들어갈 말로 알맞은 것은?",
  "paragraphs": [
@@ -714,7 +714,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "32",
  "num": 32,
- "title": "어법 · to부정사 용법",
+ "title": "",
  "type": "어법",
  "instruction": "다음 중 to부정사의 쓰임이 나머지 넷과 다른 것은?",
  "paragraphs": [],
@@ -734,7 +734,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "33",
  "num": 33,
- "title": "어법 · 병렬 구조",
+ "title": "",
  "type": "어법",
  "instruction": "다음 중 and로 연결된 부분이 병렬 구조로 바르게 쓰인 문장은?",
  "paragraphs": [],
@@ -754,7 +754,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "34",
  "num": 34,
- "title": "어법 · 시제",
+ "title": "",
  "type": "어법",
  "instruction": "다음 중 어법상 틀린 것은?",
  "paragraphs": [],
@@ -774,7 +774,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "35",
  "num": 35,
- "title": "어법 · 형용사/부사",
+ "title": "",
  "type": "어법",
  "instruction": "빈칸에 들어갈 말로 알맞은 것은?",
  "paragraphs": [
@@ -796,7 +796,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "36",
  "num": 36,
- "title": "어법 · 대명사",
+ "title": "",
  "type": "어법",
  "instruction": "빈칸에 들어갈 말로 알맞은 것은?",
  "paragraphs": [
@@ -818,7 +818,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "37",
  "num": 37,
- "title": "어법 · 수동태 전환",
+ "title": "",
  "type": "어법",
  "instruction": "다음 문장을 수동태로 바르게 바꾼 것은?",
  "paragraphs": [
@@ -840,7 +840,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "38",
  "num": 38,
- "title": "어법 · 접속사",
+ "title": "",
  "type": "어법",
  "instruction": "빈칸에 들어갈 말로 알맞은 것은?",
  "paragraphs": [
@@ -862,7 +862,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "39",
  "num": 39,
- "title": "어법 · 밑줄 오류",
+ "title": "",
  "type": "어법",
  "instruction": "밑줄 친 ①~⑤ 중 어법상 틀린 것은?",
  "paragraphs": [
@@ -884,7 +884,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "40",
  "num": 40,
- "title": "어법 · 옳은 문장 개수",
+ "title": "",
  "type": "어법",
  "instruction": "다음 중 어법상 옳은 문장의 개수는?",
  "paragraphs": [
@@ -910,7 +910,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "41",
  "num": 41,
- "title": "어휘 · 문맥",
+ "title": "",
  "type": "어휘",
  "instruction": "다음 글에서 밑줄 친 낱말 중 문맥상 쓰임이 적절하지 않은 것은?",
  "paragraphs": [
@@ -932,7 +932,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "42",
  "num": 42,
- "title": "어법 · (A)(B)",
+ "title": "",
  "type": "어법",
  "instruction": "빈칸 (A), (B)에 들어갈 말로 바르게 짝지어진 것은?",
  "paragraphs": [
@@ -954,7 +954,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "43",
  "num": 43,
- "title": "어휘 · continued",
+ "title": "",
  "type": "어휘",
  "instruction": "빈칸에 들어갈 말로 알맞은 것은?",
  "paragraphs": [
@@ -976,7 +976,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "44",
  "num": 44,
- "title": "문장 의미",
+ "title": "",
  "type": "독해",
  "instruction": "밑줄 친 문장의 의미로 가장 알맞은 것은?",
  "paragraphs": [
@@ -998,7 +998,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "45",
  "num": 45,
- "title": "글의 목적",
+ "title": "",
  "type": "독해",
  "instruction": "다음 글의 목적으로 가장 알맞은 것은?",
  "paragraphs": [
@@ -1023,7 +1023,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "46",
  "num": 46,
- "title": "추론 · 할 수 없는 것",
+ "title": "",
  "type": "독해",
  "instruction": "다음 글의 내용으로 보아 추론할 수 없는 것은?",
  "paragraphs": [
@@ -1048,7 +1048,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "47",
  "num": 47,
- "title": "문단별 주제",
+ "title": "",
  "type": "독해",
  "instruction": "다음 글의 문단 (A)~(C)의 주제로 가장 알맞게 짝지어진 것은?",
  "paragraphs": [
@@ -1072,7 +1072,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "48",
  "num": 48,
- "title": "도입 방식",
+ "title": "",
  "type": "독해",
  "instruction": "다음 글에서 'Do you know Seok Hopil?'이라는 질문을 사용한 의도로 가장 알맞은 것은?",
  "paragraphs": [
@@ -1094,7 +1094,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "49",
  "num": 49,
- "title": "내용 · 하지 않은 일",
+ "title": "",
  "type": "독해",
  "instruction": "다음 글에서 Schofield 박사가 한 일이 아닌 것은?",
  "paragraphs": [
@@ -1119,7 +1119,7 @@ QUIZ_DATA.items.push(
  "cat": "r3",
  "no": "50",
  "num": 50,
- "title": "문단 요지",
+ "title": "",
  "type": "독해",
  "instruction": "다음 글의 요지로 가장 알맞은 것은?",
  "paragraphs": [

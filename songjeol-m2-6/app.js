@@ -702,9 +702,11 @@
   }
 
   function itemHTML(item, mode) {
+    var isNoHint = (item.cat === "r2" || item.cat === "r3" || item.cat === "r4");
     var head = '<div class="item-head"><div class="no-badge">' + esc(item.no) + "</div>" +
-      '<div class="h"><div class="t">' + esc(item.title || "") + "</div>" +
-      '<div class="s">' + esc(item.type || "") + (item.cat === "grammar" ? " · " + item.blanks.length + "문항" : "") + "</div></div></div>";
+      (isNoHint ? "" : ('<div class="h"><div class="t">' + esc(item.title || "") + "</div>" +
+      '<div class="s">' + esc(item.type || "") + (item.cat === "grammar" ? " · " + item.blanks.length + "문항" : "") + "</div></div>")) +
+      "</div>";
     var q = '<div class="q-text">' + esc(item.instruction || "") + "</div>";
     var pass = '<div class="passage">' + passageHTML(item, mode) + "</div>";
     var body = "";
@@ -1027,8 +1029,9 @@
       state.ids.map(function (id, i) {
         var it = ITEMS[id];
         var done = unitsOf(it).every(function (u) { return isSolved(it, u); });
+        var isNoHint = (it.cat === "r2" || it.cat === "r3" || it.cat === "r4");
         return '<button class="' + (done ? "done " : "") + (i === state.idx ? "cur" : "") + '" data-act="jump" data-i="' + i + '">' +
-          esc(it.no) + "<small>" + esc(it.type || "") + "</small></button>";
+          esc(it.no) + (isNoHint ? "" : ("<small>" + esc(it.type || "") + "</small>")) + "</button>";
       }).join("") +
       "</div></div></div>";
     var host = $("#modalRoot");
