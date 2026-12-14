@@ -13,7 +13,7 @@ window.QUIZ_DATA = {
   "range": "동아(윤정미) 중2 Lesson 06 The Greatest Love for All (본문 p.90~91, 문법 p.82~83)",
   "source": "중학교 영어 2 동아(윤정미) Lesson 06 The Greatest Love for All — 지각동사 5형식, so~that/too~to/enough to, 본문 Dr. Schofield, a Foreigner Who Loved Korea",
   "sourceShort": "송절중2 동아윤정미 6과",
-  "updated": "2026-12-09"
+  "updated": "2026-12-14"
 },
   categories: [
   {
@@ -24,21 +24,21 @@ window.QUIZ_DATA = {
   },
   {
     "id": "r2",
-    "name": "2회 문법 집중",
+    "name": "2회 실전 ① 본문·문법",
     "color": "#0ea5e9",
-    "desc": "지각동사 5형식(-ing/동사원형/p.p./to부정사), so~that · too~to · enough to 전환과 오류"
+    "desc": "본문 독해 22(표·문단 배열·삽입·지칭·빈칸·요약·추론) + 어법 22(지각동사 5형식, so~that·too~to·enough to) + 어휘·대화 6"
   },
   {
     "id": "r3",
-    "name": "3회 본문 독해·어법",
+    "name": "3회 실전 ② 본문 독해",
     "color": "#10b981",
-    "desc": "본문 1~25번 내용 일치·빈칸·지칭·순서·삽입·제목·요지 + 본문 속 어법"
+    "desc": "본문 독해 37(내용 일치·빈칸·지칭·순서·삽입·제목·요지·태도) + 어법 11 + 어휘 2"
   },
   {
     "id": "r4",
-    "name": "4회 실전 모의고사",
+    "name": "4회 실전 ③ 본문·문법",
     "color": "#f59e0b",
-    "desc": "어휘·대화·문법·독해를 실제 기말고사 배합으로 섞은 실전 50문항"
+    "desc": "본문 독해 24(순서·삽입·지칭·빈칸·요약·추론·해석) + 어법 20(지각동사·사역동사·so~that·too~to·enough) + 어휘·대화 6"
   }
 ],
   items: []
