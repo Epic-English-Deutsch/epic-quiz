@@ -921,50 +921,99 @@
     if (!r) { state.view = "login"; return viewLogin(); }
     var cat = catMeta(state.cat);
     var wrong = r.units.filter(function (u) { return !u.ok; });
-    var byItem = {};
-    r.units.forEach(function (u) { (byItem[u.i] = byItem[u.i] || []).push(u); });
+    var filter = state.resultFilter || "all";
 
-    var review = Object.keys(byItem).map(function (id) {
-      var it = ITEMS[id];
-      var us = byItem[id];
-      var badCount = us.filter(function (u) { return !u.ok; }).length;
-      var rows = us.map(function (u) {
-        return '<div class="ans-line"><span class="k">' + esc(u.label ? u.no + " " + u.label : u.no + "번") + "</span>" +
-          '<span class="' + (u.ok ? "right" : "mine") + '">내 답: ' + esc(u.chosen == null ? "미응답" : u.chosen) + "</span>" +
-          (u.ok ? "" : '<span class="right">정답: ' + esc(u.answer) + "</span>") + "</div>" +
-          '<div class="why">' + esc(u.why) + "</div>";
+    var gradedItems = r.units.map(function (u) {
+      var it = ITEMS[u.i];
+      if (!it) return "";
+      var isOk = !!u.ok;
+      if (filter === "wrong" && isOk) return "";
+
+      var stampHTML = isOk
+        ? '<span class="stamp-badge ok"><i class="stamp-icon">⭕</i> 정답</span>'
+        : '<span class="stamp-badge bad"><i class="stamp-icon">❌</i> 오답</span>';
+
+      var passHTML = (it.paragraphs && it.paragraphs.length)
+        ? '<div class="passage exam-pass">' + passageHTML(it, "review") + '</div>'
+        : '';
+
+      var optsHTML = (it.options || []).map(function (o, i) {
+        var lab = optionLabel(i, o);
+        var isAns = (i === it.answer);
+        var isMine = (u.chosenIdx === i);
+        var cls = "exam-choice";
+        var badge = "";
+        if (isAns && isMine) {
+          cls += " mine-ok";
+          badge = '<span class="c-tag ok">내 답안 · 정답 ⭕</span>';
+        } else if (isAns) {
+          cls += " ans-target";
+          badge = '<span class="c-tag ans">정답</span>';
+        } else if (isMine) {
+          cls += " mine-bad";
+          badge = '<span class="c-tag bad">내가 고른 오답 ❌</span>';
+        }
+        return '<li class="' + cls + '">' +
+          '<span class="num">' + lab.num + '</span>' +
+          '<span class="txt">' + esc(lab.text) + '</span>' +
+          badge +
+          '</li>';
       }).join("");
-      return '<details class="rev"' + (badCount ? " open" : "") + ">" +
-        '<summary><span class="no">' + esc(it.no) + "</span>" + esc(it.title || "") +
-        (badCount ? '<span class="chip no">' + badCount + "개 오답</span>" : '<span class="chip ok">모두 정답</span>') +
-        '<span class="arw">⌄</span></summary>' +
-        '<div class="body">' + rows +
-        (it.summary ? '<div class="mini-passage">' + esc(it.summary) + "</div>" : "") + "</div></details>";
+
+      var whyHTML = u.why ? (
+        '<div class="exam-why">' +
+          '<div class="why-hdr">💡 정답 및 풀이 해설</div>' +
+          '<div class="why-txt">' + esc(u.why) + '</div>' +
+        '</div>'
+      ) : '';
+
+      return '<article class="exam-card card pad' + (isOk ? ' is-ok' : ' is-bad') + '" id="rev-q-' + it.no + '">' +
+        '<div class="exam-card-head">' +
+          '<span class="no-badge">' + esc(it.no) + '</span>' +
+          stampHTML +
+          '<div class="q-inst">' + esc(it.instruction || "") + '</div>' +
+        '</div>' +
+        passHTML +
+        '<ul class="choices-graded">' + optsHTML + '</ul>' +
+        whyHTML +
+      '</article>';
     }).join("");
 
     return '<div class="wrap">' +
       '<section class="card score-card">' +
-        '<div class="ring" style="--p:' + r.pct + '"><span>' + r.pct + "<i>%</i></span></div>" +
+        '<div class="ring" style="--p:' + r.pct + '"><span>' + r.pct + '<i>%</i></span></div>' +
         '<div class="score-meta">' +
-          "<h2>" + esc(state.name || "학생") + " · " + esc(cat.name) + "</h2>" +
-          '<div class="sub">' + (state.retry ? "오답 재풀이 결과" : "채점 완료") + " · " + fmtDate((r.rec || {}).ts || new Date().toISOString()) + "</div>" +
+          '<h2>' + esc(state.name || "학생") + ' · ' + esc(cat.name) + '</h2>' +
+          '<div class="sub">' + (state.retry ? "오답 재풀이 결과" : "채점 완료") + ' · ' + fmtDate((r.rec || {}).ts || new Date().toISOString()) + '</div>' +
           '<div class="stat-row">' +
-            '<div class="stat">정답<b>' + r.correct + " / " + r.total + "</b></div>" +
-            '<div class="stat">정답률<b>' + r.pct + "%</b></div>" +
-            '<div class="stat">오답<b>' + wrong.length + "개</b></div>" +
-            '<div class="stat">풀이 시간<b>' + fmtTime(state.elapsed) + "</b></div>" +
-          "</div>" +
-        "</div>" +
-      "</section>" +
+            '<div class="stat">정답<b>' + r.correct + ' / ' + r.total + '</b></div>' +
+            '<div class="stat">정답률<b>' + r.pct + '%</b></div>' +
+            '<div class="stat">오답<b>' + wrong.length + '개</b></div>' +
+            '<div class="stat">풀이 시간<b>' + fmtTime(state.elapsed) + '</b></div>' +
+          '</div>' +
+        '</div>' +
+      '</section>' +
       '<div class="actions">' +
         (wrong.length ? '<button class="btn primary" data-act="retry-wrong">틀린 문제만 다시 풀기</button>' : "") +
         '<button class="btn" data-act="retry-all">전체 다시 풀기</button>' +
-        '<button class="btn" data-act="print-result">성적표 인쇄</button>' +
+        '<button class="btn" data-act="print-result">시험지 · 성적표 인쇄</button>' +
         '<button class="btn ghost" data-act="home">처음으로</button>' +
-      "</div>" +
-      '<section class="review"><h3>문항별 해설 <span class="chip">' + r.total + "문항</span></h3>" + review + "</section>" +
+      '</div>' +
+      '<section class="review-section">' +
+        '<div class="review-header-row">' +
+          '<div class="r-title">' +
+            '<h3>📝 시험지 채점 원본 <span class="chip">' + r.total + '문항</span></h3>' +
+            '<p class="hint-inline" style="margin-top:2px">시험지 원본 위에 O/X 채점과 내 답안·정답·풀이 해설이 표기되어 있습니다.</p>' +
+          '</div>' +
+          '<div class="filter-group">' +
+            '<button class="btn btn-sm ' + (filter === "all" ? "primary" : "") + '" data-act="set-res-filter" data-filter="all">전체 (' + r.total + ')</button>' +
+            (wrong.length ? '<button class="btn btn-sm ' + (filter === "wrong" ? "primary danger" : "") + '" data-act="set-res-filter" data-filter="wrong">오답만 (' + wrong.length + ')</button>' : '') +
+          '</div>' +
+        '</div>' +
+        gradedItems +
+      '</section>' +
       '<p class="footer">기록은 이 기기의 관리자 화면에 저장되었습니다.</p>' +
-    "</div>";
+    '</div>';
   }
 
   /* ---------- quiz flow ---------- */
@@ -1051,6 +1100,7 @@
         '<div class="hint-inline">브라우저 인쇄 창에서 ‘PDF로 저장’을 선택하면 PDF 파일이 만들어집니다.</div>' +
         '<button class="btn block primary" data-act="print" data-mode="exam" style="margin-bottom:8px">학생용 문제지 (정답 숨김)</button>' +
         '<button class="btn block" data-act="print" data-mode="key" style="margin-bottom:8px">해설지 포함 (정답·해설)</button>' +
+        (state.result ? '<button class="btn block primary" data-act="print" data-mode="graded" style="margin-bottom:8px">채점된 시험지 인쇄 / PDF 저장 (내 답안 + O/X 채점표)</button>' : "") +
         (state.result ? '<button class="btn block" data-act="print" data-mode="report">내 성적표 인쇄</button>' : "") +
       "</div></div></div>";
   }
@@ -1075,6 +1125,35 @@
     if (mode === "report") {
       root.innerHTML = '<div class="p-doc">' + head + reportBody() +
         '<div class="p-foot">EPIC QUIZ · ' + esc(meta.sourceShort || meta.title || '') + '</div></div>';
+      return;
+    }
+    if (mode === "graded" && state.result) {
+      var r = state.result;
+      var ghead = '<div class="p-head"><h1>' + esc(meta.title || (meta.school + " " + meta.subject)) + '</h1>' +
+        '<div class="sub">' + esc(meta.range) + ' · 채점된 시험지 (점수: ' + r.correct + '/' + r.total + ' · ' + r.pct + '%)</div>' +
+        '<div class="p-info"><span>이름: ' + esc(state.name || "학생") + '</span>' +
+        '<span>날짜: ' + now.getFullYear() + '.' + pad(now.getMonth() + 1) + '.' + pad(now.getDate()) + '</span>' +
+        '<span>정답률: ' + r.pct + '% (' + r.correct + '/' + r.total + ')</span></div></div>';
+      var gparts = r.units.map(function (u) {
+        var it = ITEMS[u.i];
+        if (!it) return "";
+        var stamp = u.ok ? ' [정답 ⭕]' : ' [오답 ❌]';
+        var h = '<div class="p-item"><h2>[' + esc(it.no) + ']' + stamp + ' ' + esc(it.instruction) + '</h2>';
+        var pass = (it.paragraphs || []).map(function (p) {
+          return '<p class="p-p">' + esc(p).replace(/&lt;span class=&quot;blk&quot;&gt;[\s\u00a0]*&lt;\/span&gt;/g, " ______ ") + '</p>';
+        }).join("");
+        var opts = '<ol class="p-opts">' + (it.options || []).map(function (o, i) {
+          var tag = "";
+          if (i === it.answer && u.chosenIdx === i) tag = ' <b>(내 답안 · 정답 ⭕)</b>';
+          else if (i === it.answer) tag = ' <b>(정답 ⭕)</b>';
+          else if (u.chosenIdx === i) tag = ' <span style="color:#e11d48">(내가 고른 오답 ❌)</span>';
+          return '<li>' + esc(o) + tag + '</li>';
+        }).join("") + '</ol>';
+        var why = u.why ? '<div class="p-why" style="margin-top:6px;padding:6px;background:#f3f4f6;font-size:12px"><b>[해설]</b> ' + esc(u.why) + '</div>' : '';
+        return h + pass + opts + why + '</div>';
+      }).join("");
+      root.innerHTML = '<div class="p-doc">' + ghead + gparts +
+        '<div class="p-foot">EPIC QUIZ · ' + esc(meta.sourceShort || meta.source || "") + '</div></div>';
       return;
     }
 
@@ -1631,6 +1710,10 @@
         state.view = "login";
         state.result = null;
         state.retry = false;
+        render();
+        break;
+      case "set-res-filter":
+        state.resultFilter = t.getAttribute("data-filter") || "all";
         render();
         break;
       case "print-result":

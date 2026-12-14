@@ -545,3 +545,38 @@ td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
   .cards-top .count{order:3;flex:1 1 100%;font-size:12.5px;line-height:1.4}
   .cards-top .count b{font-size:13.5px}
 }
+
+
+/* ---------- graded exam paper view ---------- */
+.review-section{margin-top:20px}
+.review-header-row{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.review-header-row h3{font-size:16.5px;display:flex;align-items:center;gap:8px}
+.filter-group{display:flex;gap:6px;flex-wrap:wrap}
+.btn.btn-sm{padding:7px 13px;font-size:13px;border-radius:10px}
+.exam-card{margin-bottom:16px;padding:18px 20px;border:1px solid var(--line);border-radius:16px;background:#fff;box-shadow:0 2px 6px rgba(16,24,40,.03)}
+.exam-card.is-ok{border-left:5px solid var(--ok)}
+.exam-card.is-bad{border-left:5px solid var(--bad)}
+.exam-card-head{display:flex;align-items:flex-start;gap:10px;margin-bottom:12px;flex-wrap:wrap}
+.exam-card-head .no-badge{flex:0 0 auto;min-width:28px;height:28px;border-radius:8px;background:#f3f4f8;display:grid;place-items:center;font-weight:800;font-size:14px;color:var(--ink)}
+.stamp-badge{flex:0 0 auto;display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:800;padding:3px 9px;border-radius:8px;margin-top:1px}
+.stamp-badge.ok{background:var(--ok-soft);color:#0b6b3a;border:1px solid #a3e2c1}
+.stamp-badge.bad{background:var(--bad-soft);color:#9f1239;border:1px solid #f8b4c2}
+.q-inst{flex:1 1 200px;font-weight:700;font-size:15.5px;line-height:1.45;color:var(--ink)}
+.exam-pass{margin:12px 0;padding:14px 16px;background:#f8f9fc;border:1px solid var(--line-2);border-radius:12px;font-size:14.5px;line-height:1.7}
+.choices-graded{list-style:none;padding:0;margin:12px 0 0;display:flex;flex-direction:column;gap:7px}
+.exam-choice{display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:11px;border:1.5px solid var(--line);background:#fff;font-size:14.5px;line-height:1.5;flex-wrap:wrap}
+.exam-choice .num{flex:0 0 auto;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:#f0f1f7;color:var(--muted);font-size:12px;font-weight:800}
+.exam-choice .txt{flex:1 1 180px}
+.exam-choice.mine-ok{border-color:#0f9d58;background:#f0fdf4;font-weight:700;color:#065f46}
+.exam-choice.mine-ok .num{background:#0f9d58;color:#fff}
+.exam-choice.ans-target{border-color:#0f9d58;background:#f0fdf4;font-weight:700;color:#065f46}
+.exam-choice.ans-target .num{background:#0f9d58;color:#fff}
+.exam-choice.mine-bad{border-color:#e11d48;background:#fff1f2;color:#9f1239}
+.exam-choice.mine-bad .txt{text-decoration:line-through;opacity:.88}
+.exam-choice.mine-bad .num{background:#e11d48;color:#fff}
+.c-tag{margin-left:auto;font-size:11.5px;font-weight:800;padding:2px 8px;border-radius:6px;white-space:nowrap}
+.c-tag.ok,.c-tag.ans{background:#0f9d58;color:#fff}
+.c-tag.bad{background:#e11d48;color:#fff}
+.exam-why{margin-top:14px;padding:12px 14px;border-radius:12px;background:#fbfbff;border:1px solid #e7e9fb}
+.why-hdr{font-size:12.5px;font-weight:800;color:var(--brand-ink);margin-bottom:4px}
+.why-txt{font-size:13.5px;color:var(--ink-2);line-height:1.65}
