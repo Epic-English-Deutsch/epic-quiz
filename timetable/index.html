@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>에픽영어독일어 · 무학년제 수업 시간표</title>
+<meta name="theme-color" content="#0d9488">
+<meta name="description" content="요일·시간대별로 학생 이름을 넣어 무학년제 1:1·소수정예 수업 시간표를 짜고, 인쇄·PDF로 저장하는 에픽영어독일어 주간 수업 시간표">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="수업 시간표">
+<link rel="stylesheet" href="styles.css?v=20261228a">
+</head>
+<body>
+
+<!-- ================= 로딩 화면 ================= -->
+<div id="bootView" class="boot-wrap">
+  <img src="icon-192.png" alt="">
+  <span id="bootMsg">불러오는 중…</span>
+</div>
+
+<!-- ================= 로그인 / 잠금 화면 ================= -->
+<div id="loginView" class="login-wrap" hidden>
+  <form id="loginForm" class="login-card" autocomplete="on" novalidate>
+    <div class="login-brand">
+      <img src="icon-192.png" alt="" class="login-logo">
+      <div>
+        <span class="lb-name">에픽영어독일어</span>
+        <span class="lb-sub">무학년제 수업 시간표</span>
+      </div>
+    </div>
+    <h1>수업 시간표</h1>
+    <p class="login-desc">요일·시간대별로 학생 이름을 넣어 무학년제 1:1·소수정예 수업 시간표를 짜고, 인쇄·PDF로 저장하세요.</p>
+
+    <div id="setupNotice" class="notice warn" hidden>
+      <b>Supabase 동기화 SQL 실행 전입니다</b>
+      <p>PC·휴대폰 동기화를 켜려면 Supabase SQL Editor에서 준비된 SQL을 한 번 실행해 주세요. 지금은 미리보기 모드로 바로 써 볼 수 있어요.</p>
+      <div class="notice-actions">
+        <button type="button" class="btn primary" data-act="copy-sql">SQL 복사</button>
+        <button type="button" class="btn" data-act="open-setup">SQL 안내 보기</button>
+      </div>
+    </div>
+
+    <div id="loginMsg" class="login-msg" role="alert" hidden></div>
+
+    <label class="lbl" for="loginPass">비밀번호</label>
+    <input id="loginPass" class="input pw" type="password" inputmode="numeric" autocomplete="current-password" placeholder="비밀번호를 입력하세요">
+    <label class="check"><input type="checkbox" id="loginRemember" checked> <span>이 기기에서 로그인 유지</span></label>
+    <button type="submit" class="btn primary big" id="loginBtn">로그인</button>
+
+    <div class="or"><span>또는</span></div>
+    <button type="button" class="btn ghost big" id="previewBtn" data-act="enter-preview">미리보기 모드로 체험하기</button>
+    <p class="login-foot">미리보기 모드는 <b>이 기기에만 임시 저장</b>되고 PC·휴대폰 동기화는 되지 않아요.<br>로그인 후 [설정]에서 비밀번호를 바꿀 수 있어요.</p>
+  </form>
+</div>
+
+<!-- ================= 앱 화면 ================= -->
+<div id="appView" hidden>
+  <header class="topbar">
+    <div class="topbar-in">
+      <div class="brand">
+        <img src="icon-192.png" alt="" class="brand-logo">
+        <div class="brand-text">
+          <strong>에픽영어독일어</strong>
+          <small>무학년제 수업 시간표</small>
+        </div>
+        <span id="modeBadge" class="mode-badge"></span>
+      </div>
+      <div class="top-actions">
+        <button type="button" class="btn" data-act="refresh" title="최신 내용 불러오기" aria-label="새로고침">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><polyline points="21 3 21 9 15 9"/></svg>
+          <span class="bl hide-sm">새로고침</span>
+        </button>
+        <button type="button" class="btn" data-act="print" title="주간 시간표 인쇄 / PDF 저장">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+          <span class="bl">인쇄 / PDF</span>
+        </button>
+        <button type="button" class="btn" data-act="csv" title="수업 배정 CSV 다운로드" aria-label="CSV 다운로드">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <span class="bl hide-sm">CSV</span>
+        </button>
+        <button type="button" class="btn" data-act="open-settings" title="설정" aria-label="설정">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+          <span class="bl hide-sm">설정</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="banner" class="banner" hidden><div class="banner-in" id="bannerIn"></div></div>
+
+  <main class="main">
+    <!-- 요약 -->
+    <div class="summary" id="summaryBar"></div>
+
+    <!-- 검색 · 과목 필터 · 학생 칩 -->
+    <div class="toolbar">
+      <div class="search-row">
+        <div class="search-box">
+          <svg class="sicon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="search" id="searchInput" class="input search" placeholder="학생 이름으로 찾기 — 그 학생 수업만 강조" aria-label="학생 검색" autocomplete="off" list="studentList">
+          <button type="button" class="search-clear" id="clearHl" data-act="clear-highlight" aria-label="검색 지우기" hidden>✕</button>
+        </div>
+        <div class="filterbar" id="subjectChips" role="group" aria-label="과목 필터"></div>
+      </div>
+      <div class="student-strip" id="studentChips" hidden></div>
+      <div class="hl-bar" id="hlBar" hidden></div>
+    </div>
+
+    <!-- 모바일 보기 전환 -->
+    <div class="view-tabs" id="viewTabs" role="tablist" aria-label="보기 방식" hidden>
+      <button type="button" class="vtab active" role="tab" aria-selected="true" data-act="set-mobile-view" data-view="days">요일별 보기</button>
+      <button type="button" class="vtab" role="tab" aria-selected="false" data-act="set-mobile-view" data-view="grid">주간 전체 표</button>
+    </div>
+
+    <!-- 빈 시간표 안내 (미리보기 모드에서만) -->
+    <div id="emptyCta" class="empty-cta" hidden>
+      <b>아직 시간표가 비어 있어요</b>
+      <span>시간 칸을 눌러 첫 학생을 추가해 보세요.</span>
+      <button type="button" class="btn primary" data-act="paste-example" id="exampleBtn">예시 수업으로 채워 보기</button>
+      <small>예시 버튼은 미리보기 모드에서만 보이고, 누르면 이 기기에만 저장돼요.</small>
+    </div>
+
+    <div class="layout">
+      <div class="board">
+        <!-- 모바일: 요일별 보기 -->
+        <section id="daysArea" class="days-area" hidden aria-label="요일별 보기">
+          <div class="mday-tabs" id="mdayTabs" role="tablist" aria-label="요일 선택"></div>
+          <div class="mday-list" id="mdayList"></div>
+        </section>
+
+        <!-- 주간 그리드 (PC 기본 · 모바일 주간 전체 표) -->
+        <section id="gridArea" class="grid-area" aria-label="주간 시간표">
+          <div class="grid-top">
+            <div class="grid-legend" id="gridLegend">
+              <span><i class="ldot s-eng"></i>영어</span>
+              <span><i class="ldot s-ger"></i>독일어</span>
+              <span><i class="ldot s-both"></i>영어·독일어</span>
+              <span><i class="ldot s-etc"></i>기타</span>
+              <span class="tip hide-sm">칸을 누르면 학생 추가 · 학생 칩을 다른 칸으로 끌어서 이동</span>
+            </div>
+          </div>
+          <div class="grid-scroll" id="gridWrap"></div>
+        </section>
+      </div>
+
+      <!-- PC 우측 상세 패널 -->
+      <aside class="side" id="sidePanel" aria-label="선택한 시간대 상세"><div id="sideContent"></div></aside>
+    </div>
+  </main>
+</div>
+
+<!-- ================= 모바일 하단 시트 ================= -->
+<div id="sheetWrap" class="sheet-wrap" hidden>
+  <div class="sheet-backdrop" data-act="close-sheet"></div>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <div class="sheet-grip"></div>
+    <div class="sheet-head">
+      <h3 id="sheetTitle">수업 추가</h3>
+      <button type="button" class="icon-close" data-act="close-sheet" aria-label="닫기">✕</button>
+    </div>
+    <div id="sheetBody" class="sheet-body"></div>
+  </div>
+</div>
+
+<!-- ================= 모달 ================= -->
+<div id="modalRoot"></div>
+
+<!-- ================= 토스트 ================= -->
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<!-- ================= 인쇄 전용 ================= -->
+<div id="printRoot" aria-hidden="true"></div>
+
+<!-- 검색 자동완성용 -->
+<datalist id="studentList"></datalist>
+
+<script src="app.js?v=20261228a"></script>
+</body>
+</html>
