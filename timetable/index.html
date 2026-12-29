@@ -13,7 +13,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="수업 시간표">
-<link rel="stylesheet" href="styles.css?v=20261229a">
+<link rel="stylesheet" href="styles.css?v=20261229b">
 </head>
 <body>
 
@@ -99,6 +99,15 @@
 
     <!-- 검색 · 과목 필터 · 학생 칩 -->
     <div class="toolbar">
+      <div class="month-row" role="group" aria-label="인쇄할 연·월">
+        <div class="month-nav">
+          <button type="button" class="mbtn" id="prevMonthBtn" data-act="prev-month" aria-label="이전 달" title="이전 달">◀</button>
+          <span class="month-label" id="monthLabel" aria-live="polite">2026년 12월</span>
+          <button type="button" class="mbtn" id="nextMonthBtn" data-act="next-month" aria-label="다음 달" title="다음 달">▶</button>
+        </div>
+        <button type="button" class="btn sm" id="goThisMonth" data-act="go-this-month" hidden>이번 달</button>
+        <span class="month-hint hide-sm">인쇄 제목에 들어갈 연·월이에요</span>
+      </div>
       <div class="search-row">
         <div class="search-box">
           <svg class="sicon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
@@ -179,6 +188,6 @@
 <!-- 검색 자동완성용 -->
 <datalist id="studentList"></datalist>
 
-<script src="app.js?v=20261229a"></script>
+<script src="app.js?v=20261229b"></script>
 </body>
 </html>

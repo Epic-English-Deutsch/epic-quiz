@@ -165,6 +165,21 @@ p{margin:0}
 
 /* ---------- 툴바 (검색 · 필터 · 학생 칩) ---------- */
 .toolbar{display:flex;flex-direction:column;gap:8px;margin-bottom:12px}
+.month-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.month-nav{display:inline-flex;align-items:center;gap:2px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px;box-shadow:0 1px 2px rgba(15,23,42,.04)}
+.mbtn{
+  width:36px;height:36px;border-radius:50%;border:0;background:transparent;padding:0;
+  display:inline-flex;align-items:center;justify-content:center;
+  color:var(--teal-dark);font-size:13px;font-weight:900;line-height:1;transition:background .12s;
+}
+.mbtn:hover{background:var(--teal-soft)}
+.mbtn[disabled]{opacity:.35;cursor:default;pointer-events:none}
+.month-label{
+  min-width:92px;text-align:center;padding:0 4px;
+  font-size:16.5px;font-weight:900;letter-spacing:-.02em;color:var(--ink);
+  white-space:nowrap;font-variant-numeric:tabular-nums;
+}
+.month-hint{font-size:12.5px;font-weight:700;color:var(--muted)}
 .search-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .search-box{position:relative;flex:1 1 280px;min-width:200px;display:flex;align-items:center}
 .search-box .sicon{position:absolute;left:13px;width:18px;height:18px;color:var(--muted);pointer-events:none}
@@ -530,6 +545,9 @@ body.sheet-open .toast{bottom:auto;top:14px}
   .sstat .sv{font-size:18px}
   .sstat .sv small{font-size:11px;margin-left:2px}
   .sstat .sa{font-size:11px}
+  .month-nav{padding:2px}
+  .mbtn{width:34px;height:34px;font-size:12px}
+  .month-label{min-width:84px;font-size:15.5px}
   .search-box{flex:1 1 100%}
   .filterbar{flex-wrap:nowrap;overflow-x:auto;width:100%;padding-bottom:2px;-webkit-overflow-scrolling:touch}
   .fchip{min-height:40px;padding:5px 11px;font-size:13.5px;flex:0 0 auto}

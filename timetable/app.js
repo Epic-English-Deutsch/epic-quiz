@@ -17,6 +17,7 @@
   var SESS_KEY = "timetable_session_v1";
   var PREVIEW_ON_KEY = "timetable_preview_on_v1";
   var PREVIEW_DATA_KEY = "timetable_preview_v1";
+  var VIEW_MONTH_KEY = "timetable_view_month_v1";   /* 인쇄용 연·월 (이 기기에만 기억) */
   var MOBILE_QUERY = "(max-width: 1000px)";
 
   /* 표시·정렬 순서: 영어 → 영어·독일어 → 독일어 → 기타 */
@@ -42,6 +43,8 @@
     subjectFilter: "all",
     mobileView: "days",    // 'days' | 'grid' (모바일 전용)
     mobileDay: 1,
+    viewYear: new Date().getFullYear(),   // 인쇄 제목·푸터에 넣을 연·월
+    viewMonth: new Date().getMonth() + 1,
     lastLoadAt: 0
   };
   var sheetOpen = false;
@@ -75,6 +78,39 @@
     return pad2(Math.floor(min / 60)) + ":" + pad2(min % 60);
   }
   function dayOrder(day) { return day === 0 ? 7 : day; }
+
+  /* ----- 인쇄용 연·월 (기본값: 이번 달, 바꾸면 이 기기에 기억) ----- */
+  function currentYm() { var d = new Date(); return { y: d.getFullYear(), m: d.getMonth() + 1 }; }
+  function ymText(y, m) { return y + "년 " + m + "월"; }
+  function loadViewMonth() {
+    var t = currentYm(), y = t.y, m = t.m;
+    try {
+      var mm = /^(\d{4})-(\d{2})$/.exec(localStorage.getItem(VIEW_MONTH_KEY) || "");
+      if (mm) {
+        var yy = Number(mm[1]), mo = Number(mm[2]);
+        if (yy >= 2000 && yy <= 2100 && mo >= 1 && mo <= 12) { y = yy; m = mo; }
+      }
+    } catch (e) {}
+    state.viewYear = y; state.viewMonth = m;
+  }
+  function saveViewMonth() {
+    try { localStorage.setItem(VIEW_MONTH_KEY, state.viewYear + "-" + pad2(state.viewMonth)); } catch (e) {}
+  }
+  function shiftViewMonth(delta) {
+    var y = state.viewYear, m = state.viewMonth + delta;
+    while (m < 1) { m += 12; y -= 1; }
+    while (m > 12) { m -= 12; y += 1; }
+    if (y < 2000 || y > 2100) return;
+    state.viewYear = y; state.viewMonth = m;
+    saveViewMonth();
+    renderMonthBar();
+  }
+  function goThisMonth() {
+    var t = currentYm();
+    state.viewYear = t.y; state.viewMonth = t.m;
+    saveViewMonth();
+    renderMonthBar();
+  }
 
   /* ======================================================================
      설정 · 데이터 정리
@@ -365,6 +401,7 @@
   function renderAll() {
     if (!state.loggedIn) return;
     renderHeader();
+    renderMonthBar();
     renderBanner();
     renderDataViews();
     renderPanel();
@@ -385,6 +422,18 @@
       mb.className = "mode-badge preview";
       mb.innerHTML = "<i></i>미리보기 · 이 기기만";
     }
+  }
+
+  function renderMonthBar() {
+    var lbl = $("monthLabel");
+    if (!lbl) return;
+    lbl.textContent = ymText(state.viewYear, state.viewMonth);
+    var t = currentYm();
+    var reset = $("goThisMonth");
+    if (reset) reset.hidden = (state.viewYear === t.y && state.viewMonth === t.m);
+    var prev = $("prevMonthBtn"), next = $("nextMonthBtn");
+    if (prev) prev.disabled = (state.viewYear <= 2000 && state.viewMonth === 1);
+    if (next) next.disabled = (state.viewYear >= 2100 && state.viewMonth === 12);
   }
 
   function renderBanner() {
@@ -1228,13 +1277,14 @@
 
     var now = new Date();
     var printDate = now.getFullYear() + "년 " + (now.getMonth() + 1) + "월 " + now.getDate() + "일";
+    var ymKo = ymText(state.viewYear || now.getFullYear(), state.viewMonth || (now.getMonth() + 1));
     var busyTxt = busy
       ? (DOW_SHORT[busy.day] + " " + busy.time + " (" + busy.n + "명" + (busy.ties > 1 ? " · 같은 인원 " + (busy.ties - 1) + "곳" : "") + ")")
       : "—";
 
     $("printRoot").innerHTML = '<div class="print-sheet">'
       + '<div class="ph-top"><span>에픽영어독일어 · 무학년제 주간 수업 시간표</span><span>출력일 ' + printDate + "</span></div>"
-      + '<h1 class="ph-title">에픽영어독일어 주간 수업 시간표</h1>'
+      + '<h1 class="ph-title">에픽영어독일어 ' + ymKo + ' 수업 시간표</h1>'
       + '<div class="ph-sum">'
       + "<span>총 수업 <b>" + total + "건</b></span>"
       + "<span>등록 학생 <b>" + names.length + "명</b></span>"
@@ -1248,7 +1298,7 @@
       + '<table class="ptt' + compact + '">' + colgroup + "<thead>" + head + "</thead><tbody>" + body + "</tbody></table>"
       + '<div class="pfoot"><span>' + esc(state.settings.start) + " ~ " + esc(state.settings.end) + " · " + state.settings.step + "분 간격</span>"
       + (state.settings.warnOn ? "<span>주황 = 정원 " + state.settings.capacity + "명 · 빨강 = 정원 초과</span>" : "")
-      + '<span class="spacer"></span><span>에픽영어독일어</span></div>'
+      + '<span class="spacer"></span><span>에픽영어독일어 · ' + ymKo + '</span></div>'
       + "</div>";
   }
 
@@ -1512,6 +1562,9 @@
       }
       case "clear-highlight": setHighlight(""); break;
       case "show-sunday": withBusy(el, turnOnSunday); break;
+      case "prev-month": shiftViewMonth(-1); break;
+      case "next-month": shiftViewMonth(1); break;
+      case "go-this-month": goThisMonth(); break;
       case "print": doPrint(); break;
       case "csv": exportCsv(); break;
       case "refresh": withBusy(el, function () { return doRefresh(true); }); break;
@@ -1665,6 +1718,7 @@
   }
 
   function init() {
+    loadViewMonth();
     bindEvents();
     boot();
   }
