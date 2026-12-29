@@ -19,7 +19,8 @@
   var PREVIEW_DATA_KEY = "timetable_preview_v1";
   var MOBILE_QUERY = "(max-width: 1000px)";
 
-  var SUBJECTS = ["영어", "독일어", "영어·독일어", "기타"];
+  /* 표시·정렬 순서: 영어 → 영어·독일어 → 독일어 → 기타 */
+  var SUBJECTS = ["영어", "영어·독일어", "독일어", "기타"];
   var SUBJ_CLASS = { "영어": "s-eng", "독일어": "s-ger", "영어·독일어": "s-both", "기타": "s-etc" };
   var DOW_SHORT = ["일", "월", "화", "수", "목", "금", "토"];
   var DOW_FULL = ["일요일", "월요일", "화요일", "수요일", "목요일", "금요일", "토요일"];
@@ -136,9 +137,19 @@
     for (var i = 0; i < state.entries.length; i++) if (String(state.entries[i].id) === String(id)) return state.entries[i];
     return null;
   }
+  /* 한 칸 안 정렬: 과목(영어→영어·독일어→독일어→기타) → 이름 가나다순 → id 오름차순 */
+  function compareEntries(a, b) {
+    var sa = SUBJECTS.indexOf(a.subject), sb = SUBJECTS.indexOf(b.subject);
+    if (sa < 0) sa = SUBJECTS.length;
+    if (sb < 0) sb = SUBJECTS.length;
+    if (sa !== sb) return sa - sb;
+    var nc = String(a.student_name || "").localeCompare(String(b.student_name || ""), "ko");
+    if (nc !== 0) return nc;
+    return (Number(a.id) || 0) - (Number(b.id) || 0);
+  }
   function entriesAt(day, time) {
     return state.entries.filter(function (e) { return e.day_of_week === day && e.time_slot === time; })
-      .sort(function (a, b) { return (a.id - b.id); });
+      .sort(compareEntries);
   }
   function studentNames() {
     var seen = {}, out = [];
@@ -404,7 +415,7 @@
     html += '<div class="sstat total"><span class="sl">이번 주 총 수업</span><span class="sv">' + total + '<small>건</small></span>'
       + '<span class="sa">수업 있는 칸 ' + usedN + '개</span></div>';
     var subjText = total
-      ? ("영어 " + sc["영어"] + " · 독일어 " + sc["독일어"] + " · 영어·독일어 " + sc["영어·독일어"] + " · 기타 " + sc["기타"])
+      ? ("영어 " + sc["영어"] + " · 영어·독일어 " + sc["영어·독일어"] + " · 독일어 " + sc["독일어"] + " · 기타 " + sc["기타"])
       : "학생을 추가해 보세요";
     html += '<div class="sstat stu"><span class="sl">등록 학생</span><span class="sv">' + names.length + '<small>명</small></span>'
       + '<span class="sa" title="' + esc(subjText) + '">' + esc(subjText) + '</span></div>';
@@ -650,7 +661,7 @@
       + '<li><b>학생 칩을 다른 칸으로 끌어 놓으면</b> 요일·시간이 바로 옮겨져요. (PC)</li>'
       + '<li><b>학생 칩을 누르면</b> 과목·메모·요일·시간을 바꾸거나 삭제할 수 있어요.</li>'
       + '<li>위 <b>검색·학생 칩</b>으로 이름을 고르면 그 학생이 있는 칸만 강조하고 주간 시간을 요약해 줘요.</li>'
-      + '<li>과목 색상: 영어(파랑) · 독일어(주황) · 영어·독일어(민트) · 기타(보라)</li>'
+      + '<li>과목 색상: 영어(파랑) · 영어·독일어(민트) · 독일어(주황) · 기타(보라)</li>' + '<li>한 칸 안에서는 영어 → 영어·독일어 → 독일어 → 기타 순, 같은 과목은 가나다순으로 정렬돼요.</li>'
       + '</ul>';
   }
 
@@ -1230,8 +1241,8 @@
       + "<span>가장 붐비는 시간 <b>" + esc(busyTxt) + "</b></span>"
       + '<span class="ph-legend">'
       + '<span><i class="ldot s-eng"></i>영어</span>'
-      + '<span><i class="ldot s-ger"></i>독일어</span>'
       + '<span><i class="ldot s-both"></i>영어·독일어</span>'
+      + '<span><i class="ldot s-ger"></i>독일어</span>'
       + '<span><i class="ldot s-etc"></i>기타</span>'
       + "</span></div>"
       + '<table class="ptt' + compact + '">' + colgroup + "<thead>" + head + "</thead><tbody>" + body + "</tbody></table>"
@@ -1257,7 +1268,7 @@
     var sorted = state.entries.slice().sort(function (a, b) {
       return (dayOrder(a.day_of_week) - dayOrder(b.day_of_week))
         || (a.time_slot < b.time_slot ? -1 : a.time_slot > b.time_slot ? 1 : 0)
-        || (a.id - b.id);
+        || compareEntries(a, b);
     });
     sorted.forEach(function (e, i) {
       rows.push([i + 1, DOW_FULL[e.day_of_week], e.time_slot, e.student_name, e.subject, e.note || "", e.created_at || ""]);
