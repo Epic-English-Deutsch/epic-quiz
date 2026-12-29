@@ -1,10 +1,10 @@
 /* 에픽영어독일어 · 무학년제 수업 시간표 — 서비스 워커 (PWA 설치 · 오프라인 껍데기) */
-var CACHE = "timetable-shell-20261229b";
+var CACHE = "timetable-shell-20261229c";
 var SHELL = [
   "./",
   "./index.html",
-  "./styles.css?v=20261229b",
-  "./app.js?v=20261229b",
+  "./styles.css?v=20261229c",
+  "./app.js?v=20261229c",
   "./manifest.json",
   "./icon-192.png",
   "./icon-512.png",

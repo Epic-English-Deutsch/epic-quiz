@@ -1266,10 +1266,14 @@
       days.forEach(function (d) {
         var list = entriesAt(d, t);
         body += '<td class="pcell' + (list.length ? "" : " pempty") + '">';
-        list.forEach(function (e) {
-          body += '<span class="pchip ' + SUBJ_CLASS[e.subject] + '">' + esc(e.student_name)
-            + (e.note ? "<small>" + esc(e.note) + "</small>" : "") + "</span>";
-        });
+        if (list.length) {
+          body += '<div class="pchips">';
+          list.forEach(function (e) {
+            body += '<span class="pchip ' + SUBJ_CLASS[e.subject] + '">' + esc(e.student_name)
+              + (e.note ? "<small>" + esc(e.note) + "</small>" : "") + "</span>";
+          });
+          body += "</div>";
+        }
         body += "</td>";
       });
       body += "</tr>";
