@@ -1,10 +1,10 @@
 /* 에픽영어독일어 · 2027 학원비 달력 — 서비스 워커 (PWA 설치 · 오프라인 껍데기) */
-var CACHE = "tuition-shell-20261228b";
+var CACHE = "tuition-shell-20270102a";
 var SHELL = [
   "./",
   "./index.html",
-  "./styles.css?v=20261228b",
-  "./app.js?v=20261228b",
+  "./styles.css?v=20270102a",
+  "./app.js?v=20270102a",
   "./manifest.json",
   "./icon-192.png",
   "./icon-512.png",

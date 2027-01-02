@@ -228,16 +228,22 @@ p{margin:0}
 .chip{
   display:flex;align-items:center;gap:3px;width:100%;min-width:0;min-height:25px;
   border:1px solid;border-radius:7px;padding:2px 5px;
-  font-size:12.5px;font-weight:800;line-height:1.25;text-align:left;overflow:hidden;
+  font-size:12.5px;font-weight:800;line-height:1.22;text-align:left;
   transition:filter .1s;
 }
 .chip:hover{filter:brightness(.97)}
-.chip .cname{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+/* 이름은 말줄임·잘림 없이 항상 전부 보이게 — 칸이 좁으면 다음 줄로 줄바꿈 */
+.chip .cname{min-width:0;white-space:normal;word-break:break-all;overflow-wrap:anywhere}
 .chip .chk{font-size:10.5px;flex:0 0 auto}
+/* 넓은 화면(1250px 이상)에서 한 날짜에 4명 이상이면 2열 컴팩트 배치 — 칸 높이를 줄여 한눈에 */
+@media (min-width:1250px){
+  .chips.dense{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px 4px;align-content:start}
+  .chips.dense .chip{font-size:11.5px;padding:1px 3px;min-height:22px;gap:2px;letter-spacing:-.02em}
+  .chips.dense .chip .chk{display:none}
+}
 .chip.st-paid{background:var(--paid-bg);border-color:var(--paid-line);color:var(--paid)}
 .chip.st-pending{background:var(--pending-bg);border-color:var(--pending-line);color:var(--pending)}
 .chip.st-overdue{background:var(--overdue-bg);border-color:var(--overdue-line);color:var(--overdue)}
-.more{font-size:11px;font-weight:800;color:var(--muted);padding-left:2px}
 .cal-empty{
   margin-top:12px;border:1px dashed #c3cfde;border-radius:14px;padding:14px;
   font-size:14px;color:var(--muted);font-weight:600;display:flex;align-items:center;gap:10px;flex-wrap:wrap;
@@ -482,10 +488,9 @@ body.sheet-open .toast{bottom:auto;top:14px}
   .clamp{font-size:9px;padding:0 3px}
   .hol{font-size:9px}
   .chips{gap:2px}
-  .chip{font-size:11px;padding:1px 2px;border-radius:5px;min-height:20px;gap:1px}
+  .chip{font-size:11px;padding:1px 2px;border-radius:5px;min-height:20px;gap:1px;line-height:1.15}
   .chip .cname{letter-spacing:-.04em}
   .chip .chk{display:none}
-  .more{font-size:10px;padding-left:1px}
   .cal-legend{font-size:11.5px;gap:8px 12px;margin-top:8px}
   .mobile-list{padding:12px;border-radius:16px;margin-top:10px}
   .panel-head h3{font-size:18px}
@@ -526,8 +531,8 @@ body.sheet-open .toast{bottom:auto;top:14px}
   .pcal th.sun{color:#c00}
   .pcal th.sat{color:#04c}
   .pcal td{
-    border:.35mm solid #333;height:24.5mm;vertical-align:top;padding:1.1mm 1.4mm;
-    font-size:9.5pt;line-height:1.3;overflow:hidden;
+    border:.35mm solid #333;height:21mm;vertical-align:top;padding:1.1mm 1.4mm;
+    font-size:9.5pt;line-height:1.3;
   }
   .pcal td.empty{background:#f7f8fa !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
   .pday{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:.7mm;gap:1mm}
@@ -535,10 +540,19 @@ body.sheet-open .toast{bottom:auto;top:14px}
   .pday .ph{font-size:7.5pt;font-weight:800;color:#b00;white-space:nowrap}
   .pcal td.sun .pn,.pcal td.holiday .pn{color:#b00}
   .pcal td.sat .pn{color:#04c}
-  .pstu{display:flex;align-items:center;gap:1.1mm;font-size:9.5pt;font-weight:800;white-space:nowrap;overflow:hidden}
+  .pstu-list{display:flex;flex-direction:column}
+  /* 이름은 절대 잘리지 않게 — 줄바꿈 허용, overflow 숨김 없음 */
+  .pstu{display:flex;align-items:flex-start;gap:1.1mm;font-size:9.5pt;font-weight:800;line-height:1.34}
   .pstu .box{display:inline-block;width:3.4mm;flex:0 0 auto;text-align:center;font-weight:900}
+  .pstu .pname{min-width:0;white-space:normal;word-break:keep-all;overflow-wrap:anywhere}
   .pstu small{font-size:7pt;font-weight:700;color:#444}
   .pstu.paid .box{color:#000}
+  /* 한 날짜에 5명 이상이면 두 줄 배치로 높이 절약 — A4 가로 1쪽에 모두 담음 */
+  .pcal td.dense .pstu-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:1.1mm;align-content:start}
+  .pcal td.dense .pstu{font-size:8.4pt;gap:.7mm;line-height:1.3}
+  .pcal td.dense .pstu .box{width:2.9mm}
+  .pcal td.dense .pstu small{font-size:6.2pt}
+  .pcal td.dense .pstu .pname{white-space:normal;word-break:break-all}
   .pfoot{display:flex;gap:4mm;flex-wrap:wrap;font-size:8.5pt;font-weight:700;color:#222;margin-top:2mm}
   .pfoot .spacer{flex:1}
 }

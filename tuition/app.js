@@ -469,16 +469,16 @@
       if (h) html += '<span class="hol" title="' + esc(h.f) + '">' + esc(h.s) + "</span>";
       html += "</div>";
       if (items.length) {
-        html += '<div class="chips">';
-        var maxShow = 4;
-        items.slice(0, maxShow).forEach(function (it) {
+        /* 한 날짜에 학생이 많아도 접지 않고 전부 표시한다(+N 접힘 없음).
+           4명 이상이면 dense — 넓은 화면에서는 2열 배치로 컴팩트하게. */
+        html += '<div class="chips' + (items.length >= 4 ? " dense" : "") + '">';
+        items.forEach(function (it) {
           var a = amountOf(it, mStr);
           var tip = it.st.name + " · " + STATUS_LABEL[it.status] + (a != null ? " · " + fmtWon(a) : "");
           html += '<button type="button" class="chip st-' + it.status + '" data-act="open-date" data-date="' + ds + '" title="' + esc(tip) + '">'
             + (it.status === "paid" ? '<span class="chk">✓</span>' : "")
             + '<span class="cname">' + esc(it.st.name) + "</span></button>";
         });
-        if (items.length > maxShow) html += '<div class="more">+' + (items.length - maxShow) + "명</div>";
         html += "</div>";
       }
       html += "</div>";
@@ -1081,13 +1081,19 @@
         if (c === 0) cls.push("sun");
         if (c === 6) cls.push("sat");
         if (h) cls.push("holiday");
-        body += '<td class="' + cls.join(" ") + '"><div class="pday"><span class="pn">' + d + "</span>"
+        var dayList = byDay[d] || [];
+        /* 5명 이상인 날은 두 줄 배치(dense)로 높이를 줄여 A4 가로 1쪽에 모두 담는다 */
+        body += '<td class="' + cls.join(" ") + (dayList.length >= 5 ? " dense" : "") + '"><div class="pday"><span class="pn">' + d + "</span>"
           + (h ? '<span class="ph">' + esc(h.s) + "</span>" : "") + "</div>";
-        (byDay[d] || []).forEach(function (it) {
-          var paidIt = it.status === "paid";
-          body += '<div class="pstu' + (paidIt ? " paid" : "") + '"><span class="box">' + (paidIt ? "✓" : "☐") + "</span>"
-            + esc(it.st.name) + (it.clamped ? "<small>(" + it.st.pay_day + "→" + it.day + ")</small>" : "") + "</div>";
-        });
+        if (dayList.length) {
+          body += '<div class="pstu-list">';
+          dayList.forEach(function (it) {
+            var paidIt = it.status === "paid";
+            body += '<div class="pstu' + (paidIt ? " paid" : "") + '"><span class="box">' + (paidIt ? "✓" : "☐") + "</span>"
+              + '<span class="pname">' + esc(it.st.name) + (it.clamped ? "<small>(" + it.st.pay_day + "→" + it.day + ")</small>" : "") + "</span></div>";
+          });
+          body += "</div>";
+        }
         body += "</td>";
       }
       body += "</tr>";
